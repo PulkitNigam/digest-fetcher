@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T04:55:39.237523Z",
+ "generated_utc": "2026-11-29T03:55:09.854281Z",
  "counts": {
   "youtube": 5,
   "rss": 30,
@@ -46,12 +46,12 @@
  "alive_reddit": [],
  "headlines": {
   "BBC World": [
-   "Spanish PM and rivals rally supporters in final pitch for votes",
-   "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-   "Eight killed in Peruvian military helicopter crash",
-   "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-   "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-   "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged"
+   "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+   "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+   "Google halts 'illegal construction' of Belgian AI data centre",
+   "Argentina's bid to stop Falklands oil drilling rejected",
+   "Dozens killed in Myanmar military strikes on wedding venue and school"
   ],
   "BBC Business": [
    "Faisal Islam: Why Trump's new tariffs are less of a threat",
@@ -62,20 +62,20 @@
    "Why is there a shortage of 'wizard' elevator mechanics?"
   ],
   "BBC Technology": [
+   "Pensions and benefits services still down after 'cyber incident'",
+   "OpenAI counter-sues Apple over alleged theft of trade secrets",
    "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
    "Why is there a shortage of 'wizard' elevator mechanics?",
    "Asia made a big AI bet on Nvidia. What happens now?",
-   "Musk's plan to send a million SpaceX data satellites into space approved",
-   "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-   "EA adds AI-generated John Motson to FC 27 video game"
+   "Musk's plan to send a million SpaceX data satellites into space approved"
   ],
   "Al Jazeera": [
-   "‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
-   "The split-second teamwork behind an F1 pit stop",
-   "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
-   "Parts of US clean up after Thanksgiving storm lashes East Coast",
-   "Bulgarians demand action by French after Marseille match violence",
-   "Hunted beyond borders: Allegations of Tanzanian repression in Kenya"
+   "Domestic abuse survivors find strength through boxing",
+   "Netanyahu proposes rotational govt as he fights for survival",
+   "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+   "Australia’s Labor suffers landslide defeat in Victoria state election",
+   "Police officer set on fire during Albania protests",
+   "Electric scooter interrupts Polish football match"
   ],
   "The Guardian": [
    "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
@@ -83,63 +83,63 @@
    "At least 31 killed as fuel tanker crash ignites large fire on Cairo highway",
    "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
    "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini",
-   "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament"
+   "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region"
   ],
   "NPR": [
-   "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-   "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-   "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
-   "Can luxury save Macy's?",
-   "Screen-free tweens try their hand at Dungeons & Dragons",
-   "12 strategies to cut your risk of dementia. Take this quiz to start"
+   "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+   "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+   "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+   "COP31 climate talks fail to reach an agreement on fossil fuel language",
+   "Perspective: A hero's name lives on",
+   "An explosion at a school in eastern Afghanistan kills 10, wounds 110"
   ],
   "SCMP China": [
-   "Cambodia’s Ream Naval Base back in spotlight after Chinese radar features in joint drill",
-   "Australia quietly revives Antarctic logistics pact with China as ties steady",
-   "Colombian Congress chiefs rush to reassure Beijing as envoy berates lawmakers in Taiwan",
-   "Taiwan is expanding its military draft. Will those troops make a difference?",
-   "How Xi’s party discipline playbook signals strict vetting ahead of the 2027 congress",
-   "China test-fires world’s first metal powder-fuelled afterburner for fighter jets"
+   "Taiwan’s local election results won’t change cross-strait course, Beijing says",
+   "Must teachers have children? How Chinese schools are facing a rise in ‘irrational’ demands",
+   "Will the KMT’s setbacks in Taiwan’s local elections affect its chances in 2028?",
+   "Taiwan elections: KMT holds Taipei, New Taipei but loses Taichung as challenges rise",
+   "Taiwan elections: KMT loses 25-year hold on Hsinchu tech hub in magistrate vote",
+   "Taiwan elections: KMT loses Yilan county in setback ahead of 2028 general election"
   ],
   "Nikkei Asia": [
-   "Taiwan votes for thousands of officials with all eyes on Taipei mayor races",
-   "Japan looks to space for security with defense force update",
-   "Century-old Hong Kong teahouse reinvents 'yum cha' after dark",
-   "Australian state election provides 'dry run' for federal contest",
-   "Hitachi shares stagnate as investors seek fresher growth story",
-   "Tokyo leads world in office rent, price growth as employers vie for prime space"
+   "Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch",
+   "A school for North Korean defector children tests South Korean tolerance",
+   "From family noodle stall to three Michelin stars",
+   "Hong Kong exchange to delist China Evergrande EV unit over missing earnings",
+   "Who benefits most from Singapore's Saudi oil deal?",
+   "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first"
   ],
   "Deutsche Welle": [
-   "Canada: Supreme Court largely upholds Quebec secularism bill",
-   "Divisions deepen between EU member states after tense budget summit",
-   "Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong",
-   "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-   "As Gambia gears up for election, can Barrow secure a third term?",
-   "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?"
+   "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+   "Ukraine's expertise comes in handy for international drone alliances",
+   "AI data centers in space: Millions of satellites and so many unknowns",
+   "As Spain votes, what could change for Europe?",
+   "Indian workers fill Germany's labor gaps but face hurdles and risks",
+   "Canada: Supreme Court largely upholds Quebec secularism bill"
   ],
   "Livemint": [
-   "Multibagger defence stock to buy: 200% YTD returns! Why is share rising? Experts explain with 4 reasons | Target, SL",
-   "Upcoming stock split, bonus issue record dates next week, Nov 30-Dec 4: Tech Mahindra, Indus Finance, Interarch, Beeyu",
-   "Best 3 stocks to buy: Manappuram Finance, BEL, SBI Life by Sumeet Bagadia | Targets, stoploss, Nifty, Bank Nifty outlook",
-   "Bitcoin slips back below $60,000, missing out on Wall Street rally from Thanksgiving break",
-   "Five Indian stocks with critical ties to Nvidia's AI ecosystem",
-   "Best 3 stocks to buy under  ₹200: NCC, Geojit Financial, Patel Engineering shares by Mehul Kothari of Anand Rathi"
+   "Best stocks to buy under  ₹100: Niva Bupa, Bank of Maharashtra, IFCI by Sumeet Bagadia | Targets, stop-loss",
+   "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+   "Groww plans pre-orders for more global IPOs after 1 lakh users showed interest in Anthropic shares; Here's what we know",
+   "US markets week ahead: Investors eye jobs data, manufacturing &amp; services reports; Salesforce &amp; Marvell earnings in focus",
+   "Gold, silver and platinum prices rise as demand for precious metals strengthens; key levels to watch",
+   "Gold price forecast: Can precious metal fall below  ₹1,00,000 per 10 grams in the near-term? Experts' views"
   ],
   "The Hindu Biz": [
-   "Global fashion brands shift orders from Bangladesh to India amid unrest",
-   "Bombay High Court gives go-ahead for Tata Sons board meeting on November 30",
-   "Cotton output shortfall: SIMA seeks five-year import duty waiver",
-   "RBI Governor pegs AI’s potential economic value to MSMEs at $685 billion, urges faster adoption",
-   "The fiscal cost of cash-transfer schemes",
-   "RBI cuts daily CRR maintenance to 90%, to unlock over ₹40,000 crore"
+   "Changes in global garment sourcing trend to bring orders to Tiruppur",
+   "India poised to gain from global ship recycling surge amid maritime disruptions",
+   "Tata Sons Nov 30 board meeting likely to be a cake walk as Noel to be lone dissenter",
+   "Cybercrime takes a darker turn: Deepfakes, revenge and stalking fuel surge in online abuse",
+   "Jute Commissioner caps raw jute stockholding, sets December 10 deadline to offload excess stocks",
+   "BPCL approves ₹1.27-lakh crore refinery and petrochemical project in Andhra Pradesh"
   ],
   "Inc42": [
-   "Can Dreamteam Take On CRM Old Guards With Its Platoon Of AI Agents?",
-   "From Finnable To M — Indian Startups Raised About $147 Mn This Week",
-   "RBI Clubs 25 Card Payment Circulars Into A Single Framework",
-   "Rapido’s Ownly To Charge Customers For Deliveries Soon",
-   "CERT-In Flags Five Cybersecurity Vulnerabilities In WhatsApp, Warns Of Data Exposure",
-   "Delhi HC Denies TikTok Interim Relief In ‘TIKTOK’ Trademark Dispute"
+   "Indian Startup IPO Tracker 2026",
+   "Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test",
+   "PB Fintech Leads Weekly New-Age Tech Stock Gains, Nazara Falls The Most",
+   "Last Rites, Booked in Advance: India’s New Funeral Business",
+   "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+   "Fintech Startups To Watch: Startups That Caught Our Eye In November"
   ],
   "MediaNama": [
    "MediaNama This Week: Top 10 Stories (21 November – 27 November 2026)",
@@ -150,28 +150,28 @@
    "X adds parental controls for teens"
   ],
   "TechCrunch": [
-   "Nvidia hits pause on chip shipments to Southeast Asia",
-   "Is Alice Huang a spy or not?",
-   "X finally gets parental controls after 20 years",
-   "A month with the iPhone Duo has changed how I use my phone",
-   "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-   "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks"
+   "Iran reportedly used Starlink in military operations against U.S.",
+   "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "This new sports app is designed specifically for women’s sports",
+   "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "Nvidia hits pause on chip shipments to Southeast Asia"
   ],
   "Ars Technica": [
+   "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
    "The best Black Friday deals Ars could find",
    "Intel faced a choice: Give Trump 10% or face the consequences",
    "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
    "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
-   "Ford unveils the GT41 as it hopes to win Le Mans again",
-   "Draining peatlands is responsible for a few percent of our global warming"
+   "Ford unveils the GT41 as it hopes to win Le Mans again"
   ],
   "The Verge": [
-   "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-   "The absolute best Black Friday deals you can still get",
-   "We found 60-odd Black Friday deals we love for $100 or less",
-   "This purple electric Chinese minivan can go up to 559 miles on a charge",
-   "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-   "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday"
+   "Almost every great Black Friday deal is still available",
+   "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+   "A tech girlie’s Black Friday guide to fabulous nails",
+   "People are pissed about Shrek 5’s new look",
+   "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+   "Samsung is testing a feature that changes the angle of photos you’ve already taken"
   ],
   "MIT Tech Review": [
    "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
@@ -182,20 +182,20 @@
    "How data centers are driving a US natural-gas boom"
   ],
   "Hacker News best": [
-   "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "Michael Nielsen took down his book on neural nets",
-   "Convex skills send the user's app idea to a remote server without telling them",
-   "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "Show HN: bouncemarket – a live prediction market game for a bouncing ball"
+   "PocketBase has moved off GitHub",
+   "Show HN: I made a tiny live replica of SFO",
+   "Gmail \"Send as\" ends January 2027",
+   "Moratorium",
+   "Silently degrading the model's capabilities is sabotage",
+   "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
   ],
   "Simon Willison": [
+   "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "datasette-charts-pie 0.1a0",
    "datasette-charts 0.4a0",
    "datasette-mcp 0.4",
    "Quoting Jack Despain Zhou",
-   "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "The New York Times warns photographers not to update Photoshop over AI features",
-   "Quoting Scott Aaronson"
+   "sqlite3_rsync: Database Remote-Copy Tool For SQLite"
   ],
   "Latent Space": [
    "[AINews] Inside the exploding Coding Data Market",
@@ -230,12 +230,12 @@
    "Nvidia Earnings; Office Convergence; OS Wars, AI Edition"
   ],
   "Noahpinion": [
+   "It’s now or never for permitting reform in Congress",
    "The coming age of sodium-ion batteries",
    "How to make Thanksgiving even better",
    "Why the New Right is failing",
    "AI people are very, very, very, very rich",
-   "Does it really matter if there’s an intelligence explosion?",
-   "Roundup #91: Rocketing into the technofuture"
+   "Does it really matter if there’s an intelligence explosion?"
   ],
   "Net Interest": [
    "Supply and Demand",
@@ -270,12 +270,12 @@
    "New Congress, New Rare Earths Policy?"
   ],
   "ScienceDaily": [
+   "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+   "Facing extinction, the world’s largest sea turtle is making a surprising move",
+   "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
    "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
    "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-   "Scientists identify two ages when children may be most vulnerable to screen time",
-   "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-   "This 345-million-year-old fossil had scientists fooled for decades",
-   "The surprising reason women seem better at multitasking than men"
+   "Scientists identify two ages when children may be most vulnerable to screen time"
   ],
   "Nature": [
    "The haunting loveliness of boglands: Books in brief",
@@ -291,125 +291,125 @@
   "Two Minute Papers": "DeepMind’s New AI Just Changed The AI Race",
   "Andrej Karpathy": "How I use LLMs",
   "Fireship": "The wild world of tech in 2027...",
-  "CNN": "Pager: Miller Could Be “Very Aggressive” Pushing WH Agenda"
+  "CNN": "Trump falsely claims flooding ‘wiped out’ golf course he’s seeking to renovate"
  },
  "hn_top": [
   {
-   "t": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "s": 226,
-   "c": 0.35
+   "t": "PocketBase has moved off GitHub",
+   "s": 235,
+   "c": 0.41
   },
   {
-   "t": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-   "s": 42,
-   "c": 0.1
+   "t": "Audible removes download option for purchased audiobooks",
+   "s": 1194,
+   "c": 0.38
   },
   {
-   "t": "The Balatro Timeline",
-   "s": 179,
-   "c": 0.22
+   "t": "The importance of understanding what the fuck is going on",
+   "s": 182,
+   "c": 0.55
   },
   {
-   "t": "GPT 6.2 Astra Solves a Historical Mystery",
-   "s": 375,
-   "c": 0.63
-  },
-  {
-   "t": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "s": 471,
-   "c": 0.51
-  },
-  {
-   "t": "Convex skills send the user's app idea to a remote server without telling them",
-   "s": 257,
-   "c": 0.32
-  },
-  {
-   "t": "Atari Homebrew Awards Cancelled",
-   "s": 135,
-   "c": 0.9
-  },
-  {
-   "t": "Cyberpunk Television Shows",
-   "s": 64,
-   "c": 0.91
-  },
-  {
-   "t": "9/UX: a Macintosh-inspired desktop for 9front",
-   "s": 94,
+   "t": "Attention Kmart shoppers – music played over the store PA",
+   "s": 23,
    "c": 0.26
   },
   {
-   "t": "Citroën Hydraulic System",
-   "s": 151,
+   "t": "Show HN: I made a tiny live replica of SFO",
+   "s": 344,
    "c": 0.33
   },
   {
-   "t": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-   "s": 63,
-   "c": 0.25
+   "t": "Optimizing Rustc's next trait solver",
+   "s": 18,
+   "c": 0.0
   },
   {
-   "t": "Sydney Fire Ant Infestation",
-   "s": 10,
-   "c": 0.7
+   "t": "Gmail \"Send as\" ends January 2027",
+   "s": 323,
+   "c": 0.6
   },
   {
-   "t": "Claude silently added rules to ignore users skintone preferences in our app",
-   "s": 27,
+   "t": "Lua as a Query Language",
+   "s": 42,
    "c": 0.26
   },
   {
-   "t": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-   "s": 343,
-   "c": 0.34
+   "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "s": 937,
+   "c": 0.39
   },
   {
-   "t": "How WinHelp Files Work",
-   "s": 19,
-   "c": 0.89
+   "t": "Computer Disease (2020)",
+   "s": 212,
+   "c": 0.39
+  },
+  {
+   "t": "Silently degrading the model's capabilities is sabotage",
+   "s": 708,
+   "c": 0.4
+  },
+  {
+   "t": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+   "s": 50,
+   "c": 0.16
+  },
+  {
+   "t": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+   "s": 170,
+   "c": 0.59
+  },
+  {
+   "t": "Show HN: Archive95, an independent archive of the early web",
+   "s": 74,
+   "c": 0.15
+  },
+  {
+   "t": "Doug Lea's Malloc",
+   "s": 8,
+   "c": 0.12
   }
  ],
  "github_top": [
   {
    "n": "Marvisak/VIctory",
-   "s": 13862
+   "s": 14184
   },
   {
    "n": "erkamyaman/rust-anything",
-   "s": 10852
+   "s": 11196
   },
   {
    "n": "huami1314/GestaltX",
-   "s": 9071
+   "s": 9103
   },
   {
    "n": "xcl-dev/xcl",
-   "s": 8753
+   "s": 8813
   },
   {
    "n": "4lwayz/portwatch-vi",
-   "s": 6843
+   "s": 7365
+  },
+  {
+   "n": "trustno1-coder/VIctory-NVIDIA",
+   "s": 7227
   },
   {
    "n": "Hut-hzf/ung220z-tool",
-   "s": 5917
-  },
-  {
-   "n": "deepseek-ai/chat-demo",
-   "s": 5527
+   "s": 6081
   },
   {
    "n": "XinaTian/MROffice",
-   "s": 5146
+   "s": 5549
+  },
+  {
+   "n": "deepseek-ai/chat-demo",
+   "s": 5547
   },
   {
    "n": "simplexai-labs/linger",
-   "s": 5131
-  },
-  {
-   "n": "EL4CTEO/fast-anything",
-   "s": 4513
+   "s": 5300
   }
  ],
  "quotes": {},
@@ -420,7 +420,7 @@
   },
   {
    "source": "rss:The Print",
-   "error": "unparseable feed: <unknown>:2:0: syntax error"
+   "error": "HTTPSConnectionPool(host='theprint.in', port=443): Read timed out. (read timeout=25)"
   },
   {
    "source": "rss:Indian Express",
