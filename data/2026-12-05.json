@@ -1,0 +1,2864 @@
+{
+ "generated_utc": "2026-12-05T04:41:55.144064Z",
+ "youtube": {
+  "Veritasium": [
+   {
+    "title": "This Rock is Made of Asbestos…",
+    "url": "https://www.youtube.com/shorts/Cg6ROOBmBOk",
+    "published": "2026-12-04T16:12:15+00:00"
+   },
+   {
+    "title": "Why do astronauts on the International Space Station float?",
+    "url": "https://www.youtube.com/shorts/EAuscabJPAk",
+    "published": "2026-12-01T14:00:19+00:00"
+   },
+   {
+    "title": "Can a roll of tape really make X-rays?",
+    "url": "https://www.youtube.com/shorts/t81DrYDi3As",
+    "published": "2026-11-26T15:20:14+00:00"
+   },
+   {
+    "title": "Scientists Said This Wave Was Impossible",
+    "url": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
+    "published": "2026-11-25T14:00:52+00:00"
+   },
+   {
+    "title": "Does adding helium reduce a balloon’s mass?",
+    "url": "https://www.youtube.com/shorts/HZjRoKgDnow",
+    "published": "2026-11-20T14:34:58+00:00"
+   }
+  ],
+  "Two Minute Papers": [
+   {
+    "title": "Claude’s New Discovery Is Not What You Think",
+    "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+    "published": "2026-12-03T09:52:34+00:00"
+   },
+   {
+    "title": "DeepMind Just Showed Us What AI Was Made For",
+    "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+    "published": "2026-12-02T09:36:15+00:00"
+   },
+   {
+    "title": "DeepMind’s New AI Just Changed The AI Race",
+    "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+    "published": "2026-11-27T08:42:30+00:00"
+   },
+   {
+    "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
+    "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
+    "published": "2026-11-25T09:54:23+00:00"
+   },
+   {
+    "title": "Claude AI Solved The Secret Of Black Holes",
+    "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
+    "published": "2026-11-23T07:37:52+00:00"
+   }
+  ],
+  "Andrej Karpathy": [
+   {
+    "title": "How I use LLMs",
+    "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+    "published": "2025-02-27T22:29:56+00:00"
+   },
+   {
+    "title": "Deep Dive into LLMs like ChatGPT",
+    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+    "published": "2025-02-05T18:23:47+00:00"
+   },
+   {
+    "title": "Let's reproduce GPT-2 (124M)",
+    "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+    "published": "2024-06-09T23:31:35+00:00"
+   },
+   {
+    "title": "Let's build the GPT Tokenizer",
+    "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+    "published": "2024-02-20T17:11:35+00:00"
+   },
+   {
+    "title": "[1hr Talk] Intro to Large Language Models",
+    "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+    "published": "2023-11-23T02:27:48+00:00"
+   }
+  ],
+  "Fireship": [
+   {
+    "title": "I tried Amazon's new open-weight model... can it beat China?",
+    "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
+    "published": "2026-12-04T16:48:06+00:00"
+   },
+   {
+    "title": "Did AI just crack the 49 year old math that secures the internet?",
+    "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+    "published": "2026-12-02T19:53:19+00:00"
+   },
+   {
+    "title": "The biggest launch in gaming history has one major flaw...",
+    "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
+    "published": "2026-11-30T20:34:51+00:00"
+   },
+   {
+    "title": "The wild world of tech in 2027...",
+    "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
+    "published": "2026-11-27T16:08:25+00:00"
+   },
+   {
+    "title": "17 million lines of AI slop just cracked a 167-year-old math problem...",
+    "url": "https://www.youtube.com/watch?v=Jatwf_XOncE",
+    "published": "2026-11-25T17:19:51+00:00"
+   }
+  ],
+  "CNN": [
+   {
+    "title": "Influencer who rafted down LA River during storm detained by ICE",
+    "url": "https://www.youtube.com/shorts/5wPgk3sUhgE",
+    "published": "2026-12-05T03:05:15+00:00"
+   },
+   {
+    "title": "Nvidia investigating Huang, delays SEC filing: what we know",
+    "url": "https://www.youtube.com/watch?v=qpoaVf2asMw",
+    "published": "2026-12-05T03:00:03+00:00"
+   },
+   {
+    "title": "NYT Reporter: Nvidia’s ‘weak oversight’ admission signals major shift",
+    "url": "https://www.youtube.com/shorts/-nDgB64AkKc",
+    "published": "2026-12-05T02:55:51+00:00"
+   },
+   {
+    "title": "New Huang transcripts, Nvidia chips train cyberattacks & more | Primetime Roundup",
+    "url": "https://www.youtube.com/watch?v=ShIxlfw-dw0",
+    "published": "2026-12-05T02:30:12+00:00"
+   },
+   {
+    "title": "Nvidia Chips Linked to Blacklisted Chinese AI Firm Tied to Hacking",
+    "url": "https://www.youtube.com/watch?v=bXBj9aIazow",
+    "published": "2026-12-05T02:38:21+00:00"
+   }
+  ]
+ },
+ "rss": {
+  "BBC World": {
+   "updated": "Sat, 05 Dec 2026 04:41:51 GMT",
+   "items": [
+    {
+     "title": "Five killed in explosion at Russian nuclear centre, officials say",
+     "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 18:19:52 GMT"
+    },
+    {
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 05 Dec 2026 02:34:15 GMT"
+    },
+    {
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 05 Dec 2026 03:48:08 GMT"
+    },
+    {
+     "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+     "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+     "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 19:02:19 GMT"
+    },
+    {
+     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+     "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 18:34:47 GMT"
+    },
+    {
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 21:14:42 GMT"
+    },
+    {
+     "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+     "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+     "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 14:55:25 GMT"
+    },
+    {
+     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+     "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 20:54:46 GMT"
+    },
+    {
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "summary": "Economists had expected the economy to add 90,000 in the month.",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 14:59:42 GMT"
+    },
+    {
+     "title": "Trump posthumously pardons jazz legend Billie Holiday",
+     "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+     "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 21:55:57 GMT"
+    },
+    {
+     "title": "Number of billionaires hits record high, banking giant says",
+     "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 01:51:56 GMT"
+    },
+    {
+     "title": "Young Africans increasingly keen to study and work in China, report shows",
+     "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
+     "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 09:59:28 GMT"
+    }
+   ]
+  },
+  "BBC Business": {
+   "updated": "Sat, 05 Dec 2026 04:41:46 GMT",
+   "items": [
+    {
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 21:14:42 GMT"
+    },
+    {
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 05 Dec 2026 02:34:15 GMT"
+    },
+    {
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "summary": "Economists had expected the economy to add 90,000 in the month.",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 14:59:42 GMT"
+    },
+    {
+     "title": "Wall Street to launch all-night share trading",
+     "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+     "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 13:26:00 GMT"
+    },
+    {
+     "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+     "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+     "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 12:17:21 GMT"
+    },
+    {
+     "title": "Why people see totally different social media comments",
+     "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+     "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 00:14:54 GMT"
+    },
+    {
+     "title": "State pension and child maintenance sites back online after cyber-attack",
+     "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 19:29:18 GMT"
+    },
+    {
+     "title": "Chancellor confirms £1.2bn miners' pension cash move",
+     "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 20:51:29 GMT"
+    },
+    {
+     "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
+     "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+     "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 00:09:49 GMT"
+    },
+    {
+     "title": "The biggest revelations of Jensen Huang's week in Washington",
+     "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 05 Dec 2026 02:08:26 GMT"
+    },
+    {
+     "title": "Bitcoin hits two-year low over AI encryption fears",
+     "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 10:09:32 GMT"
+    },
+    {
+     "title": "Number of billionaires hits record high, banking giant says",
+     "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 01:51:56 GMT"
+    }
+   ]
+  },
+  "BBC Technology": {
+   "updated": "Sat, 05 Dec 2026 04:41:49 GMT",
+   "items": [
+    {
+     "title": "The biggest revelations of Jensen Huang's week in Washington",
+     "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+     "published": "Sat, 05 Dec 2026 02:08:26 GMT"
+    },
+    {
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 21:14:42 GMT"
+    },
+    {
+     "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+     "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 18:26:00 GMT"
+    },
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 12:41:08 GMT"
+    },
+    {
+     "title": "Game companies told to do more to protect children from loot boxes",
+     "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
+     "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 10:31:29 GMT"
+    },
+    {
+     "title": "Bitcoin hits two-year low over AI encryption fears",
+     "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 10:09:32 GMT"
+    },
+    {
+     "title": "Why people see totally different social media comments",
+     "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+     "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+     "published": "Fri, 04 Dec 2026 00:14:54 GMT"
+    },
+    {
+     "title": "China seeks to regulate relationships between humans and robots",
+     "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 18:53:03 GMT"
+    },
+    {
+     "title": "What is the threat to online security and how worried should we be?",
+     "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 17:33:59 GMT"
+    },
+    {
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 14:55:41 GMT"
+    },
+    {
+     "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+     "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+     "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 00:52:38 GMT"
+    },
+    {
+     "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+     "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+     "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+     "published": "Thu, 03 Dec 2026 00:31:07 GMT"
+    }
+   ]
+  },
+  "Al Jazeera": {
+   "updated": "Sat, 05 Dec 2026 03:48:59 +0000",
+   "items": [
+    {
+     "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+     "summary": "Transcript shows Jensen Huang said &#039;I don&#039;t recall&#039; and &#039;I don’t know&#039; at least 200 times during closed-door testimony.",
+     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+     "published": "Sat, 05 Dec 2026 03:48:59 +0000"
+    },
+    {
+     "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+     "summary": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province&#039;s chief minister says.",
+     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
+     "published": "Sat, 05 Dec 2026 03:10:28 +0000"
+    },
+    {
+     "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+     "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+     "published": "Sat, 05 Dec 2026 03:04:37 +0000"
+    },
+    {
+     "title": "ICC hears testimony linking ex-Philippines president to death squads",
+     "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+     "published": "Sat, 05 Dec 2026 02:27:54 +0000"
+    },
+    {
+     "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+     "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "published": "Sat, 05 Dec 2026 02:14:48 +0000"
+    },
+    {
+     "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+     "summary": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+     "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+     "published": "Sat, 05 Dec 2026 01:21:19 +0000"
+    },
+    {
+     "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+     "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+     "published": "Sat, 05 Dec 2026 00:00:00 +0000"
+    },
+    {
+     "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+     "summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+     "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+     "published": "Fri, 04 Dec 2026 23:47:16 +0000"
+    },
+    {
+     "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+     "summary": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+     "published": "Fri, 04 Dec 2026 23:45:38 +0000"
+    },
+    {
+     "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+     "summary": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+     "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+     "published": "Fri, 04 Dec 2026 23:02:12 +0000"
+    },
+    {
+     "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+     "summary": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
+     "published": "Fri, 04 Dec 2026 21:50:58 +0000"
+    },
+    {
+     "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+     "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+     "published": "Fri, 04 Dec 2026 21:35:44 +0000"
+    }
+   ]
+  },
+  "The Guardian": {
+   "updated": "2026-12-05T04:41:34Z",
+   "items": [
+    {
+     "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+     "summary": "<p>Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year<br /></p><p>One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.</p><p>Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endange",
+     "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+     "published": "Fri, 04 Dec 2026 07:00:39 GMT"
+    },
+    {
+     "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+     "summary": "<p>Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections</p><p>The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January.</p><p>Daniel Ojukwu, a reporter with the Foundation for Investi",
+     "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+     "published": "Thu, 03 Dec 2026 16:13:15 GMT"
+    },
+    {
+     "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+     "summary": "<p>System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency</p><p>In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 ",
+     "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+     "published": "Thu, 03 Dec 2026 05:00:42 GMT"
+    },
+    {
+     "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+     "summary": "<p>Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist</p><p>The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years.</p><p>Mahama, whose work",
+     "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+     "published": "Thu, 03 Dec 2026 00:01:35 GMT"
+    },
+    {
+     "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+     "summary": "<p>Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan</p><p>The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s ",
+     "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+     "published": "Wed, 02 Dec 2026 16:56:00 GMT"
+    },
+    {
+     "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+     "summary": "<p>Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm</p><p>Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s north coast.</p><p>The Cuban governm",
+     "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+     "published": "Fri, 04 Dec 2026 18:38:47 GMT"
+    },
+    {
+     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+     "summary": "<p>The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest</p><p>Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain.</p><p>The 77-year-old former diplomat <a href=\"https://www.theguardian.c",
+     "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+     "published": "Fri, 04 Dec 2026 14:14:50 GMT"
+    },
+    {
+     "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+     "summary": "<p>Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’</p><p>Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten.</p><p>But this was no ",
+     "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
+     "published": "Fri, 04 Dec 2026 14:00:55 GMT"
+    },
+    {
+     "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+     "summary": "<p>President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’</p><p>France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”.</p><p>After 134 years in France, the remains of ",
+     "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+     "published": "Fri, 04 Dec 2026 13:55:17 GMT"
+    },
+    {
+     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+     "summary": "<p>Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations</p><p></p><p>Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations.</p><p>The prime minister said on Thursday that the previous climat",
+     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+     "published": "Fri, 04 Dec 2026 05:24:32 GMT"
+    },
+    {
+     "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+     "summary": "<p>Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration</p><p>Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said.</p><p>Violence erupted in Papua and elsewhere in the country on Tuesday and Wednesday after an attack",
+     "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+     "published": "Fri, 04 Dec 2026 14:46:45 GMT"
+    },
+    {
+     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+     "summary": "<p>The verdict comes nearly four years after the discovery of parts of her dismembered body in the city</p><p>A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city.</p><p>Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and ",
+     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+     "published": "Fri, 04 Dec 2026 05:24:48 GMT"
+    }
+   ]
+  },
+  "NPR": {
+   "updated": "Fri, 04 Dec 2026 23:36:52 -0500",
+   "items": [
+    {
+     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+     "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+     "published": "Fri, 04 Dec 2026 22:49:54 -0500"
+    },
+    {
+     "title": "Federal court allows Kennedy Center's main building to close for renovations",
+     "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+     "published": "Fri, 04 Dec 2026 15:55:52 -0500"
+    },
+    {
+     "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+     "summary": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.<br /><br />",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+     "published": "Fri, 04 Dec 2026 14:43:17 -0500"
+    },
+    {
+     "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+     "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+     "published": "Fri, 04 Dec 2026 14:33:51 -0500"
+    },
+    {
+     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+     "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+     "published": "Fri, 04 Dec 2026 12:45:22 -0500"
+    },
+    {
+     "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+     "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+     "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+     "published": "Fri, 04 Dec 2026 12:42:40 -0500"
+    },
+    {
+     "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+     "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+     "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+     "published": "Fri, 04 Dec 2026 11:21:45 -0500"
+    },
+    {
+     "title": "Remembering Oscar-winning actor Michael Caine",
+     "summary": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including <em>Alfie, The Ipcress File</em> and <em>The Dark Knight </em>Batman films.<em> Originally broadcast in 1992 and 2010.</em>",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+     "published": "Fri, 04 Dec 2026 10:33:28 -0500"
+    },
+    {
+     "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+     "summary": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+     "published": "Fri, 04 Dec 2026 09:25:02 -0500"
+    },
+    {
+     "title": "How confidence hurts you (in sports betting)",
+     "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+     "published": "Fri, 04 Dec 2026 07:00:00 -0500"
+    }
+   ]
+  },
+  "SCMP China": {
+   "updated": "",
+   "items": [
+    {
+     "title": "How Chinese suppliers are helping African countries develop domestic defence industries",
+     "summary": "African governments are increasingly turning to Chinese military suppliers to help develop their defence industries, with deals ranging from maintenance plants, producing ammunition and equipment to plans for building warships.\nBut some analysts have warned that despite the push to localise their defence industries, African countries risked becoming overreliant on Chinese designs, components and t",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376887/how-chinese-suppliers-are-helping-african-countries-develop-domestic-defence-industries",
+     "published": "Sat, 05 Dec 2026 04:00:11 +0000"
+    },
+    {
+     "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
+     "summary": "Twenty-six people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province late on Friday, according to state broadcaster CCTV.\nThe accident occurred at about 11.50pm inside the Jikeng Tunnel on the Shenyang-Haikou Expressway in Fuding city.\nThe truck was travelling from Fuding city towards Xiapu county in Ningde city when it caught fire, filling the tunnel wit",
+     "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+     "published": "Sat, 05 Dec 2026 01:44:43 +0000"
+    },
+    {
+     "title": "New chief of outlying Taiwanese island Quemoy wastes no time in reaching out to Beijing",
+     "summary": "A Taiwanese lawmaker travelled to Beijing just two days after she was elected as head of a small island near the Chinese mainland to meet senior officials and pitch an economic wish list.\nWhen most Taiwanese politicians were still processing the results and thanking voters, Chen Yu-jen, a member of the opposition Kuomintang who was elected as Quemoy’s magistrate, was already shaking hands in Beiji",
+     "url": "https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing",
+     "published": "Sat, 05 Dec 2026 01:00:13 +0000"
+    },
+    {
+     "title": "ICE releases Chinese Princeton PhD student Eva Yi Xie after judge’s ruling",
+     "summary": "A Chinese neuroscience researcher at Princeton University has been released from US Immigration and Customs Enforcement (ICE) custody after a federal judge’s ruling on Thursday.\nEva Yi Xie, a third-year PhD student at the New Jersey-based university, was released at around midnight, her lawyer Kerry Doyle said in a press release.\n“We are incredibly pleased for Eva Yi Xie that she will be released ",
+     "url": "https://www.scmp.com/news/us/article/3376942/chinese-princeton-phd-student-released-ice-custody-after-judges-ruling",
+     "published": "Fri, 04 Dec 2026 22:14:40 +0000"
+    },
+    {
+     "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC), the world’s biggest artificial intelligence chipmaker, announced an additional US$100 billion investment in the US on Friday as Washington seeks to onshore chipmaking, the technology underpinning its AI race with China.\n“Whoever wins the superintelligence wins, and we have a good lead,” US President Donald Trump said while attending a groundbreaki",
+     "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+     "published": "Fri, 04 Dec 2026 21:52:05 +0000"
+    },
+    {
+     "title": "A misread paper, a market panic and the real question: is encryption still safe?",
+     "summary": "A misinterpretation of cryptography research and the speculation that followed helped wipe 10 per cent off the value of a major cryptocurrency and prompted a rare “migrate immediately” warning from the US National Security Agency.\nThe panic was built on a misunderstanding – but the technical claim underneath it deserves serious scrutiny.\nOn November 30, the US artificial intelligence company Anthr",
+     "url": "https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe",
+     "published": "Fri, 04 Dec 2026 18:42:53 +0000"
+    },
+    {
+     "title": "Why a former US Air Force chief is reassessing America’s edge over China’s sixth-gen jets",
+     "summary": "Nearly two years after China stunned the world with two next-generation combat aircraft, the US Air Force chief at the time has offered a more guarded assessment of America’s technological edge over its fast-advancing rival.\nFrank Kendall, who served as US Air Force secretary until January 2025, said China’s two tailless designs, unofficially dubbed the J-36 and J-50/J-XDS, would challenge the Uni",
+     "url": "https://www.scmp.com/news/china/military/article/3376866/why-former-us-air-force-chief-reassessing-americas-edge-over-chinas-sixth-gen-jets",
+     "published": "Fri, 04 Dec 2026 14:00:12 +0000"
+    },
+    {
+     "title": "China tests alien-like hollow aircraft resembling UFO flight in Pentagon files",
+     "summary": "A mysterious craft described in UFO files released by the US government appears similar in design to a compact aircraft unveiled by Chinese researchers.\nAccording to the files, the object climbed vertically without tilting and hovered before accelerating silently away at the speed of a fighter jet.\nWitness accounts of the encounter between federal agents and the unidentified flying object in the w",
+     "url": "https://www.scmp.com/news/china/science/article/3376668/china-tests-alien-hollow-aircraft-resembling-ufo-flight-pentagon-files",
+     "published": "Fri, 04 Dec 2026 13:00:13 +0000"
+    },
+    {
+     "title": "Looted bronzes handed back to China after being pulled from Bonhams auction in Paris",
+     "summary": "Three ancient bronzes that were pulled from sale in Paris have been officially handed over to the Chinese embassy after investigators confirmed they had been looted.\nThe National Cultural Heritage Administration said on Friday that they had been handed over “permanently, unconditionally and free of charge” the previous day.\nInternational auction house Bonhams agreed to pull the items from its Dece",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376915/looted-bronzes-handed-back-china-after-being-pulled-bonhams-auction-paris",
+     "published": "Fri, 04 Dec 2026 12:42:19 +0000"
+    },
+    {
+     "title": "The Western media of malice and the real axis of menace",
+     "summary": "There is a new “axis of malice”, at least according to The Economist. Its November 21 cover carries that phrase, obviously meant to evoke the “axis of evil”, the old and discredited term US president George W. Bush used to justify his disastrous war in Iraq.\nThe subtitle reads “The four spoilers menacing the West”, and the graphic depicts four attack drones bearing the flags of North Korea, China,",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3376576/western-media-malice-and-real-axis-menace",
+     "published": "Fri, 04 Dec 2026 12:30:10 +0000"
+    },
+    {
+     "title": "What Kim’s trip to a Chinese dairy factory reveals about his economic priorities",
+     "summary": "North Korean leader Kim Jong-un focused on industry and technology during his first state visit to China, visiting a dairy plant and a major port in Tianjin this week as Pyongyang pushes to upgrade its economy.\nKim returned by armoured train at dawn on Friday after wrapping up his roughly two-day tour in China, according to the official Korean Central News Agency (KCNA).\nBefore leaving Tianjin for",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376891/what-kims-trip-chinese-dairy-factory-reveals-about-his-economic-priorities",
+     "published": "Fri, 04 Dec 2026 12:00:17 +0000"
+    },
+    {
+     "title": "China pursues ethnic unity despite ‘multiple risks’ such as foreign interference: official",
+     "summary": "China’s top ethnic affairs official has warned that mounting foreign pushback over so-called ethnic issues is complicating Beijing’s efforts to secure long-term stability in its border regions, despite major anti-separatist gains.\nIn an article published on Friday in Study Times, Chen Ruifeng, vice-minister of the United Front Work Department and head of the National Ethnic Affairs Commission, out",
+     "url": "https://www.scmp.com/news/china/politics/article/3376896/china-pursues-ethnic-unity-despite-headwinds-such-foreign-interference-official",
+     "published": "Fri, 04 Dec 2026 10:09:24 +0000"
+    }
+   ]
+  },
+  "Nikkei Asia": {
+   "updated": "",
+   "items": [
+    {
+     "title": "Kobe passes vacancy tax on condos, marking Japan's first such law",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/property/kobe-passes-vacancy-tax-on-condos-marking-japan-s-first-such-law2",
+     "published": ""
+    },
+    {
+     "title": "Flower power: How to see Chiang Mai in full bloom",
+     "summary": "",
+     "url": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom",
+     "published": ""
+    },
+    {
+     "title": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen",
+     "published": ""
+    },
+    {
+     "title": "Nvidia probes Taiwan shipments, delays earnings filing",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing",
+     "published": ""
+    },
+    {
+     "title": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing",
+     "published": ""
+    },
+    {
+     "title": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end",
+     "published": ""
+    },
+    {
+     "title": "China AI companies scramble for domestic chips as US clamps down",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+     "published": ""
+    },
+    {
+     "title": "Ask the chatbot: How AI is taking over China's education",
+     "summary": "",
+     "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education",
+     "published": ""
+    },
+    {
+     "title": "Japan plans homegrown atomic-clock network for economic security",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security",
+     "published": ""
+    },
+    {
+     "title": "Osaka Expo failed to save records on building cost hikes: audit",
+     "summary": "",
+     "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit",
+     "published": ""
+    },
+    {
+     "title": "Sharp's once-famed LCD plant to fetch unexpectedly high price from Renesas",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/business-deals/sharp-s-once-famed-lcd-plant-to-fetch-unexpectedly-high-price-from-renesas",
+     "published": ""
+    },
+    {
+     "title": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
+     "published": ""
+    }
+   ]
+  },
+  "Deutsche Welle": {
+   "updated": "2026-12-05T04:41:27Z",
+   "items": [
+    {
+     "title": "Pakistan: Separatists seize hostages at Canadian-run mine",
+     "summary": "At least two Australians are among the hostages seized at a Canadian-run mining project in Pakistan, while two other captives appear to be South African.",
+     "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-05T04:04:00Z"
+    },
+    {
+     "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+     "summary": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
+     "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-05T00:33:00Z"
+    },
+    {
+     "title": "Russia: What really happened at the nuclear research center blast?",
+     "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
+     "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T23:59:00Z"
+    },
+    {
+     "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+     "summary": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.",
+     "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T20:03:00Z"
+    },
+    {
+     "title": "Crete: Protests as more and more refugees arrive from Libya",
+     "summary": "Crete has increasingly become a hub for migration out of Libya. Politicians and residents are at odds over the establishment of new reception centers on the island.",
+     "url": "https://www.dw.com/en/crete-protests-as-more-and-more-refugees-arrive-from-libya/a-80144661?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T18:33:00Z"
+    },
+    {
+     "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+     "summary": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
+     "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T17:30:00Z"
+    },
+    {
+     "title": "Why more Sri Lankans choose Germany for vocational training",
+     "summary": "Germany's shortage of skilled workers is creating new opportunities for young Sri Lankans through vocational training programs that combine education with paid work.",
+     "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T13:14:00Z"
+    },
+    {
+     "title": "Looking at Afghanistan's failed 'Bonn Agreement' 25 years later",
+     "summary": "In 2001, an agreement envisioning a post-Taliban political order in Afghanistan led to optimism for the future. Twenty-five years later, DW looks at what went wrong.",
+     "url": "https://www.dw.com/en/looking-at-afghanistan-s-failed-bonn-agreement-25-years-later/a-80141222?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T13:01:00Z"
+    },
+    {
+     "title": "Faced with overcrowded prisons, Europe is releasing inmates early",
+     "summary": "Overcrowded prisons are forcing countries across Europe to release inmates before the end of their sentences. But the decision has raised concerns about public safety, victims' rights and the risk of re-offending.",
+     "url": "https://www.dw.com/en/faced-with-overcrowded-prisons-europe-is-releasing-inmates-early/a-80108393?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T09:09:00Z"
+    },
+    {
+     "title": "New hope in DRC after introduction of trial Ebola vaccine",
+     "summary": "The development of vaccines targeting the Bundibugyo virus marks a new step in the fight against Ebola, which has left communities in DR Congo devastated. Survivors say the research is giving them hope.",
+     "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T08:21:00Z"
+    },
+    {
+     "title": "Will UAE diplomat, accused of denying war crimes, be UN's next boss?",
+     "summary": "An Emirati diplomat, who denied UN reports about UAE ties to war crimes in Sudan, is in the running to become the UN's next Secretary General. If she gets the job, will Lana Nusseibeh work for the UAE or the world?",
+     "url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-04T07:40:00Z"
+    },
+    {
+     "title": "What's behind Israel's warning about chemical weapons in Iran?",
+     "summary": "As Netanyahu ally Israel Katz warns of a new chemical weapons threat from Iran, experts tell DW the allegations deserve scrutiny but do not yet prove an imminent danger.",
+     "url": "https://www.dw.com/en/what-s-behind-israel-s-warning-about-chemical-weapons-in-iran/a-80130691?maca=en-rss-en-world-4025-rdf",
+     "published": "2026-12-03T15:26:00Z"
+    }
+   ]
+  },
+  "Livemint": {
+   "updated": "",
+   "items": [
+    {
+     "title": "Upcoming dividend, stock split, bonus issue record dates next week, Dec 7-11: Patanjali Foods, JOJO, CKK Retail, more",
+     "summary": "Several companies have corporate actions scheduled for December 8–11, 2026, including CKK Retail Mart’s 5:1 bonus issue, a Sukhjit Starch buyback, dividends from Steel City Securities and Patanjali Foods, stock splits, and Hindware’s demerger and merger.&amp;nbsp;",
+     "url": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html",
+     "published": "Sat, 05 Dec 2026 09:58:32 +0530"
+    },
+    {
+     "title": "Four large-cap stocks with strong revenue growth in Q2FY27",
+     "summary": "Looking for largecap stocks to watch? These four companies from the BSE LargeCap index reported strong revenue growth in the September 2026 quarter.",
+     "url": "https://www.livemint.com/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
+     "published": "Sat, 05 Dec 2026 07:00:22 +0530"
+    },
+    {
+     "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
+     "summary": "Razorpay plans to use 63% of its  ₹2,700 crore IPO proceeds on technology and operating expenses, even as its profitable core business funds loss-making growth bets.",
+     "url": "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
+     "published": "Sat, 05 Dec 2026 06:00:38 +0530"
+    },
+    {
+     "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers",
+     "summary": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped propel the entire asset class into the mainstream.",
+     "url": "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
+     "published": "Sat, 05 Dec 2026 01:53:15 +0530"
+    },
+    {
+     "title": "Dollar drops after jobs report but set for weekly gain",
+     "summary": "GLOBAL-FOREX/ (UPDATE 5, GRAPHICS):FOREX-Dollar drops after jobs report but set for weekly gain",
+     "url": "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html",
+     "published": "Sat, 05 Dec 2026 01:21:27 +0530"
+    },
+    {
+     "title": "Oil falls after US employment declines, crude inventories build",
+     "summary": "GLOBAL-OIL:Oil falls after US employment declines, crude inventories build",
+     "url": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html",
+     "published": "Sat, 05 Dec 2026 01:03:08 +0530"
+    },
+    {
+     "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+     "summary": "GLOBAL-PRECIOUS:Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+     "url": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
+     "published": "Sat, 05 Dec 2026 00:54:50 +0530"
+    },
+    {
+     "title": "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
+     "summary": "Chip stocks fell sharply on Friday, with Nvidia, Broadcom and AMD each losing about 14%, after reports that OpenAI was missing revenue targets heightened concerns about AI companies’ returns on heavy spending.&amp;nbsp;",
+     "url": "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html",
+     "published": "Fri, 04 Dec 2026 23:47:40 +0530"
+    },
+    {
+     "title": "AI breakthrough rattles Bitcoin: Why are fears over post-quantum cryptography triggering a sell-off?",
+     "summary": "Bitcoin fell sharply amid concerns that advances in AI could eventually threaten encryption standards used by cryptocurrencies. Officials say there is no immediate widespread risk, while Bitcoin developers and other blockchain networks are exploring post-quantum security solutions.",
+     "url": "https://www.livemint.com/market/stock-market-news/ai-breakthrough-rattles-bitcoin-why-are-fears-over-post-quantum-cryptography-triggering-a-selloff-11796398396627.html",
+     "published": "Fri, 04 Dec 2026 23:04:57 +0530"
+    },
+    {
+     "title": "Flipkart ESOP liquidity: Walmart allows employees to cash out 5-8% of vested options at  ₹713.40, says report",
+     "summary": "Walmart will reportedly let eligible Flipkart employees sell 5–8% of their vested stock options at  ₹713.40 per option, the same price as the previous programme. Payments are expected by January 31, 2027, subject to offer conditions.",
+     "url": "https://www.livemint.com/market/stock-market-news/flipkart-esop-liquidity-walmart-allows-employees-to-cash-out-5-8-of-vested-options-at-rs-713-40-says-report-11796400007788.html",
+     "published": "Fri, 04 Dec 2026 22:49:04 +0530"
+    },
+    {
+     "title": "Bitcoin falls below $52,000 as crypto market value slips under $2 trillion: Quantum fears explained",
+     "summary": "The drop has renewed focus on both near-term selling pressure and longer-term questions about encryption security.",
+     "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-falls-below-52-000-as-crypto-market-value-slips-under-2-trillion-quantum-fears-explained-11796401958967.html",
+     "published": "Fri, 04 Dec 2026 22:39:13 +0530"
+    },
+    {
+     "title": "Pulse of the Street: Stocks shrug off RBI’s sharp 50-bps hike, post weekly gains",
+     "summary": "The Nifty50 rose 0.2% to close at 25,698.90, while the 30-share Sensex gained 0.5% to 83,796.94, led by banking stocks. For the week, the Sensex rose 0.55% and the Nifty 0.36%, recovering some of the losses from the previous week, when a four-week rally came to an end.",
+     "url": "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html",
+     "published": "Fri, 04 Dec 2026 21:17:51 +0530"
+    }
+   ]
+  },
+  "The Hindu Biz": {
+   "updated": "Sat, 5 Dec 2026 07:29:48 +0530",
+   "items": [
+    {
+     "title": "IDFC First Bank to raise ₹ 7,500 crore",
+     "summary": "At the time of allotment, the Bank will receive approximately 61% of the total proposed investment of ₹7,500 crore",
+     "url": "https://www.thehindu.com/business/idfc-first-bank-to-raise-7500-crore/article71777540.ece",
+     "published": "Sat, 05 Dec 2026 07:28:56 +0530"
+    },
+    {
+     "title": "Loans to turn costlier as RBI raises repo rate to 6%",
+     "summary": "Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor says outlook for GDP growth is ‘brighter’ at 7.5%",
+     "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
+     "published": "Sat, 05 Dec 2026 01:10:52 +0530"
+    },
+    {
+     "title": "The case for a better bargain on AI investments in India",
+     "summary": "India could become a major global computing hub, but the value it retains will depend on the cost in power, water and public support",
+     "url": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece",
+     "published": "Sat, 05 Dec 2026 00:12:59 +0530"
+    },
+    {
+     "title": "SpiceJet announces ‘temporary pause’ in flight services",
+     "summary": "In the interim, the airline will continue to operate charter flights every day",
+     "url": "https://www.thehindu.com/news/national/spicejet-announces-temporary-pause-in-flight-services/article71778440.ece",
+     "published": "Fri, 04 Dec 2026 23:13:35 +0530"
+    },
+    {
+     "title": "RBI eases investment norms for FPIs, simplifies access to Indian debt markets",
+     "summary": "Announcing the Monetary Policy Committee’s decisions, RBI Governor Sanjay Malhotra said banks would now be permitted to raise funds through general-purpose bonds issued in India",
+     "url": "https://www.thehindu.com/business/Industry/rbi-eases-investment-norms-for-fpis-simplifies-access-to-indian-debt-markets/article71776113.ece",
+     "published": "Fri, 04 Dec 2026 21:37:55 +0530"
+    },
+    {
+     "title": "RBI sees no systemic risk in gold loans; flags stress at aggressive NBFCs",
+     "summary": "",
+     "url": "https://www.thehindu.com/business/rbi-sees-no-systemic-risk-in-gold-loans-flags-stress-at-aggressive-nbfcs/article71777523.ece",
+     "published": "Fri, 04 Dec 2026 21:02:53 +0530"
+    },
+    {
+     "title": "Craftsman Automation invests ₹200 crore in Coimbatore",
+     "summary": "",
+     "url": "https://www.thehindu.com/news/cities/Coimbatore/craftsman-automation-invests-200-crore-in-coimbatore/article71777055.ece",
+     "published": "Fri, 04 Dec 2026 20:10:40 +0530"
+    },
+    {
+     "title": "Nifty Bank Index surges over 1% following RBI’s 50 bps repo rate hike",
+     "summary": "All constituents, barring AU Small Finance Bank, Yes Bank and IndusInd Bank, traded sharply higher after the announcement",
+     "url": "https://www.thehindu.com/business/markets/nifty-bank-index-surges-over-1-following-rbis-50-bps-repo-rate-hike/article71776205.ece",
+     "published": "Fri, 04 Dec 2026 20:08:19 +0530"
+    },
+    {
+     "title": "Textile industry reiterates demand for removal of customs duty on cotton",
+     "summary": "",
+     "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-reiterates-demand-for-removal-of-customs-duty-on-cotton/article71777038.ece",
+     "published": "Fri, 04 Dec 2026 20:06:14 +0530"
+    },
+    {
+     "title": "Illegal gold rush: seizures of smuggled gold jump after duty hike",
+     "summary": "A new government report found that gold smuggling fell drastically up to March 2026 following a 2024 customs duty cut, but that trend then reversed, coinciding with the customs duty hike in May 2026",
+     "url": "https://www.thehindu.com/business/illegal-gold-rush-seizures-of-smuggled-gold-jump-after-duty-hike/article71777072.ece",
+     "published": "Fri, 04 Dec 2026 20:05:36 +0530"
+    },
+    {
+     "title": "Henkel opens new warehouse in Bengaluru to strengthen supply chain for aerospace, defence sectors",
+     "summary": "German firm that supplies specialised adhesives, composites, sealants, coatings, and surface treatments to the aerospace and defence sector sees huge market opportunity in Karnataka",
+     "url": "https://www.thehindu.com/news/national/karnataka/henkel-opens-new-warehouse-in-bengaluru-tostrengthen-supply-chain-for-aerospace-defence-sectors/article71776632.ece",
+     "published": "Fri, 04 Dec 2026 19:54:43 +0530"
+    },
+    {
+     "title": "Starlink claims security norms met, but India launch awaits spectrum and approvals",
+     "summary": "The Elon Musk-led company says it has no outstanding queries from Indian authorities after demonstrating compliance with security requirements in October 2025; Musk had earlier accused business interests of blocking its entry into India",
+     "url": "https://www.thehindu.com/business/starlink-claims-security-norms-met-but-india-launch-awaits-spectrum-and-approvals/article71776941.ece",
+     "published": "Fri, 04 Dec 2026 19:26:10 +0530"
+    }
+   ]
+  },
+  "Inc42": {
+   "updated": "Fri, 04 Dec 2026 20:07:08 +0000",
+   "items": [
+    {
+     "title": "From Astrobase To Secret Alchemist  — Indian Startups Raised About $219 Mn This Week",
+     "summary": "<img alt=\"From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Funding-Galore_Dec-04-Ftr-100.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />After a relatively muted November, Indian startup funding ",
+     "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/",
+     "published": "Sat, 05 Dec 2026 03:30:05 +0000"
+    },
+    {
+     "title": "Flipkart Seeks RBI Nod To Transfer Lending Business To PhonePe: Report",
+     "summary": "<img alt=\"PhonePe Revives IPO Plans, Eyes March 2027 Listing At Up To $15 Bn Valuation\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/09/phonepe-outage-featured.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Flipkart has reportedly approached the Reserve Bank of India (RBI) to t",
+     "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/",
+     "published": "Fri, 04 Dec 2026 15:24:51 +0000"
+    },
+    {
+     "title": "Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap",
+     "summary": "<img alt=\"Shalimar Paints Receive Exchanges Nod For Infra.Market Share Swap\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/08/Infra-Market-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Building materials unicorn Infra.Market moved a step closer to entering the public market",
+     "url": "https://inc42.com/buzz/shalimar-paints-receive-exchanges-nod-for-infra-market-share-swap/",
+     "published": "Fri, 04 Dec 2026 15:16:02 +0000"
+    },
+    {
+     "title": "Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable",
+     "summary": "<img alt=\"Razorpay Eyes International, Consumer Business Expansion After Core B2B Turns Profitable\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Razorpay-FollowUp-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />IPO-bound fintech unicorn Razorpay is looking to expand its i",
+     "url": "https://inc42.com/buzz/razorpay-eyes-international-consumer-business-expansion-after-core-b2b-turns-profitable/",
+     "published": "Fri, 04 Dec 2026 14:18:55 +0000"
+    },
+    {
+     "title": "Govt Puts Aadhaar, NPCI On Cybersecurity Alert, Pushes For PQC Adoption",
+     "summary": "<img alt=\"Cybersecurity\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/10/cybersecurity_ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />The Central government has reportedly put key digital public infrastructure (DPI) platforms, including Aadhaar and the NPCI, on alert for&#8",
+     "url": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/",
+     "published": "Fri, 04 Dec 2026 12:18:57 +0000"
+    },
+    {
+     "title": "[Update] Travelstack IPO Subscribed 15% On Day 1",
+     "summary": "<img alt=\"Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2025/12/Travel-Plus-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Update &#124; December 4, 20:00 Travelstack&#8217;s IPO received only 15% subscription on firs",
+     "url": "https://inc42.com/buzz/travelstack-ipo-subscribed-15-on-day-1-till-now/",
+     "published": "Fri, 04 Dec 2026 10:50:22 +0000"
+    },
+    {
+     "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+     "summary": "<img alt=\"Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation _\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Jio-Accenture-FT-1.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Unacademy cofounder Gaurav Munjal has secured $11 Mn (about ₹102 Cr) fo",
+     "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+     "published": "Fri, 04 Dec 2026 09:56:31 +0000"
+    },
+    {
+     "title": "OYO Parent PRISM To Launch IPO Next Week",
+     "summary": "<img alt=\"OYO Parent PRISM To File IPO Papers Next Week\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"675\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Oyo-soc-1-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1200\" />PRISM, the parent company of hospitality unicorn OYO, plans on launching its much awaited initial public offering (",
+     "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/",
+     "published": "Fri, 04 Dec 2026 08:52:28 +0000"
+    },
+    {
+     "title": "RBI To Expand Account Aggregator Framework To Joint Accounts",
+     "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/rbigov_ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />The RBI plans to expand its account aggregator (AA) framework to enable sharing of financial information from deposit accounts held&#8230;",
+     "url": "https://inc42.com/buzz/rbi-to-expand-account-aggregator-framework-to-joint-legal-entity-accounts/",
+     "published": "Fri, 04 Dec 2026 08:37:03 +0000"
+    },
+    {
+     "title": "Starlink Says It Meets India’s Security Norms, Awaits Approvals For Launch",
+     "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/starlink-India-featured.jpeg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Elon Musk-led satellite internet company Starlink has said it has demonstrated compliance with all security conditions imposed by the Indian&#8230",
+     "url": "https://inc42.com/buzz/starlink-says-it-meets-indias-security-norms-awaits-approvals-for-launch/",
+     "published": "Fri, 04 Dec 2026 07:51:35 +0000"
+    },
+    {
+     "title": "Inside Razorpay’s IPO: Major Shareholders, Stake Sales, And Leadership",
+     "summary": "<img alt=\"razorpay shareholding\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Razorpay-Shareholding-Pattern-ftr.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1360\" />Fintech major Razorpay has filed its updated draft red herring prospectus (UDRHP-I) for its proposed initial public ",
+     "url": "https://inc42.com/buzz/razorpay-files-udrhp-i-for-%e2%82%b92700-cr-ipo-tiger-global-to-sell-11-45-cr-shares/",
+     "published": "Fri, 04 Dec 2026 07:34:19 +0000"
+    },
+    {
+     "title": "ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report",
+     "summary": "<img alt=\"ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1020\" src=\"https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2022/09/Vahdam-Expansion_Feature-Image-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1361\" />FMCG major ITC is in advanced talks to acquire premium tea and",
+     "url": "https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/",
+     "published": "Fri, 04 Dec 2026 07:13:59 +0000"
+    }
+   ]
+  },
+  "MediaNama": {
+   "updated": "Sat, 05 Dec 2026 03:30:08 +0000",
+   "items": [
+    {
+     "title": "MediaNama This Week: Top 10 Stories (28 November – 4 December 2026)",
+     "summary": "<p>The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning. India’s insurance&#8230;</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-28-november-4-december-2026/\">MediaNama This Week: Top 10 Stories (28 November – 4 December 2026)</a> appeared first on <a href=\"https://www.medianama.com\"",
+     "url": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-28-november-4-december-2026/",
+     "published": "Sat, 05 Dec 2026 03:30:08 +0000"
+    },
+    {
+     "title": "Meta failed to protect users from  scam ads: EU regulator preliminary finding",
+     "summary": "<p>The European Commission has preliminarily found that Meta may have breached the Digital Services Act by failing to adequately assess and mitigate the risks posed by scam ads on Facebook and Instagram</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-meta-eu-regulator-preliminary-finding/\">Meta failed to protect users from  scam ads: EU regulator preliminary finding</a> appeared fir",
+     "url": "https://www.medianama.com/2026/12/223-meta-eu-regulator-preliminary-finding/",
+     "published": "Fri, 04 Dec 2026 12:30:39 +0000"
+    },
+    {
+     "title": "Supreme Court reserves verdict on app developers’ challenge to Google Play billing policy",
+     "summary": "<p>The Supreme Court reserved its verdict on whether app developers can challenge Google's Play Store billing policies in civil courts, despite the Competition Act providing a separate dispute mechanism.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-supreme-court-google-play-billing-policy/\">Supreme Court reserves verdict on app developers’ challenge to Google Play billing policy<",
+     "url": "https://www.medianama.com/2026/12/223-supreme-court-google-play-billing-policy/",
+     "published": "Fri, 04 Dec 2026 12:06:03 +0000"
+    },
+    {
+     "title": "Bhashini expands dialect data collection; CEO says consent mechanisms and guardrails will fall into place over time at GTS 2026",
+     "summary": "<p>Bhashini's expansion into Indian dialects raises questions about consent, voice data privacy and the ownership of AI training datasets.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-bhashini-dialect-data-collection-consent/\">Bhashini expands dialect data collection; CEO says consent mechanisms and guardrails will fall into place over time at GTS 2026</a> appeared first on <a hr",
+     "url": "https://www.medianama.com/2026/12/223-bhashini-dialect-data-collection-consent/",
+     "published": "Fri, 04 Dec 2026 11:41:38 +0000"
+    },
+    {
+     "title": "Razorpay takes Rs 77 cr hit from cyber breach in India, Malaysia",
+     "summary": "<p>Razorpay's IPO filing revealed a loss of Rs 76.9 cr in two cyberattacks across India and Malaysia in October and November 2026 along with undisclosed financial losses from glitches on its UPI app Pop in December 2025. </p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia/\">Razorpay takes Rs 77 cr hit from cyber breach in India, Malaysia</a> app",
+     "url": "https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia/",
+     "published": "Fri, 04 Dec 2026 11:32:48 +0000"
+    },
+    {
+     "title": "India “has not done anything” on testing AI where it is used, IIT Madras’s Ravindran says at GTS",
+     "summary": "<p>The head of Wadhwani School of Data Science &#038; AI at IIT Madras argued at the GTS that India \"don't really have evals in context\" and there is no testing of what happens when a model is rolled out and no benchmark for \"evaluating how well these models do\"</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-india-not-done-anything-testing-ai-ravindran-gts/\">India &#8220;has not do",
+     "url": "https://www.medianama.com/2026/12/223-india-not-done-anything-testing-ai-ravindran-gts/",
+     "published": "Fri, 04 Dec 2026 11:01:30 +0000"
+    },
+    {
+     "title": "US National Security Agency urges ‘immediate transition’ to post-quantum cryptography, tech giants back push",
+     "summary": "<p>The NSA has outlined steps for organisations to identify vulnerable systems and adopt quantum-resistant encryption.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory/\">US National Security Agency urges ‘immediate transition’ to post-quantum cryptography, tech giants back push</a> appeared first on <a href=\"https://www.medianama.com\">MEDIANAMA<",
+     "url": "https://www.medianama.com/2026/12/223-nsa-post-quantum-cryptography-advisory/",
+     "published": "Fri, 04 Dec 2026 10:21:17 +0000"
+    },
+    {
+     "title": "From UPI MDR uncertainty to cyber heists and an SFIO case against founders: Key risks in Razorpay’s IPO",
+     "summary": "<p>Razorpay's updated IPO prospectus flags financial losses, cybersecurity breaches, an SFIO case against its founders and uncertainty over UPI MDR sharing.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors/\">From UPI MDR uncertainty to cyber heists and an SFIO case against founders: Key risks in Razorpay&#8217;s IPO</a> appeared first on <a href=\"https://www",
+     "url": "https://www.medianama.com/2026/12/223-razorpay-ipo-risk-factors/",
+     "published": "Fri, 04 Dec 2026 09:37:40 +0000"
+    },
+    {
+     "title": "Snap received a record 705,319 in-app reports in India in October; enforcements reached 279,066",
+     "summary": "<p>Snap received a record 705,319 user reports in India in October 2026, up 81.5% year-on-year. Enforcements rose 142.9% to 279,066, with sexual content accounting for nearly 67% of all enforcement actions.</p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-snap-record-app-reports-october-enforcements/\">Snap received a record 705,319 in-app reports in India in October; enforcements rea",
+     "url": "https://www.medianama.com/2026/12/223-snap-record-app-reports-october-enforcements/",
+     "published": "Fri, 04 Dec 2026 09:32:51 +0000"
+    },
+    {
+     "title": "RBI issues final model risk management guidelines, with specific safeguards for agentic AI",
+     "summary": "<p>Speaking about the finalised guidelines including the agentic AI safeguards, the RBI said \"where such tools processes, methods or systems are material to its business an RE should apply appropriate risk management and governance processes for them\". </p>\n<p>The post <a href=\"https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/\">RBI issues final model risk manag",
+     "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/",
+     "published": "Fri, 04 Dec 2026 09:28:08 +0000"
+    }
+   ]
+  },
+  "TechCrunch": {
+   "updated": "Sat, 05 Dec 2026 02:05:55 +0000",
+   "items": [
+    {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "published": "Sat, 05 Dec 2026 01:29:08 +0000"
+    },
+    {
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "published": "Sat, 05 Dec 2026 00:14:47 +0000"
+    },
+    {
+     "title": "Yo is back to remind us of a time when the internet was fun",
+     "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+     "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+     "published": "Fri, 04 Dec 2026 22:22:13 +0000"
+    },
+    {
+     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "published": "Fri, 04 Dec 2026 22:07:35 +0000"
+    },
+    {
+     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "published": "Fri, 04 Dec 2026 21:02:42 +0000"
+    },
+    {
+     "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+     "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+     "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+     "published": "Fri, 04 Dec 2026 20:51:06 +0000"
+    },
+    {
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "published": "Fri, 04 Dec 2026 18:52:15 +0000"
+    },
+    {
+     "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+     "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+     "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+     "published": "Fri, 04 Dec 2026 14:29:53 +0000"
+    },
+    {
+     "title": "Data centers and startups face big changes with new permitting bill",
+     "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+     "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+     "published": "Fri, 04 Dec 2026 14:14:01 +0000"
+    },
+    {
+     "title": "The biggest obstacle to runaway AI is paying for compute",
+     "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+     "published": "Fri, 04 Dec 2026 13:00:00 +0000"
+    },
+    {
+     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+     "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
+     "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+     "published": "Fri, 04 Dec 2026 08:50:43 +0000"
+    },
+    {
+     "title": "T. Rowe Price raises $880M for late-stage startups",
+     "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+     "published": "Fri, 04 Dec 2026 00:38:56 +0000"
+    }
+   ]
+  },
+  "Ars Technica": {
+   "updated": "Fri, 04 Dec 2026 22:53:15 +0000",
+   "items": [
+    {
+     "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+     "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+     "published": "Fri, 04 Dec 2026 22:52:03 +0000"
+    },
+    {
+     "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+     "summary": "LA used 100+ people and 2 helicopters in search for man.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+     "published": "Fri, 04 Dec 2026 22:14:15 +0000"
+    },
+    {
+     "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+     "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+     "published": "Fri, 04 Dec 2026 21:12:07 +0000"
+    },
+    {
+     "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+     "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+     "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "published": "Fri, 04 Dec 2026 20:37:49 +0000"
+    },
+    {
+     "title": "Chrome will stop trusting popular HTTPS certificates in March",
+     "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+     "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "published": "Fri, 04 Dec 2026 20:09:20 +0000"
+    },
+    {
+     "title": "Ars Live: How to make sure AI benefits society",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "published": "Fri, 04 Dec 2026 19:48:39 +0000"
+    },
+    {
+     "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+     "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+     "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+     "published": "Fri, 04 Dec 2026 19:39:23 +0000"
+    },
+    {
+     "title": "The European Space Agency is seeking its own human spaceflight program",
+     "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+     "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+     "published": "Fri, 04 Dec 2026 18:27:06 +0000"
+    },
+    {
+     "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+     "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+     "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+     "published": "Fri, 04 Dec 2026 17:37:42 +0000"
+    },
+    {
+     "title": "Research roundup: 6 cool science stories we almost missed",
+     "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+     "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+     "published": "Fri, 04 Dec 2026 17:10:18 +0000"
+    },
+    {
+     "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+     "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+     "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+     "published": "Fri, 04 Dec 2026 16:16:49 +0000"
+    },
+    {
+     "title": "An unprecedented El Niño is making a bad climate situation worse",
+     "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+     "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+     "published": "Fri, 04 Dec 2026 14:59:01 +0000"
+    }
+   ]
+  },
+  "The Verge": {
+   "updated": "2026-12-05T03:41:46+00:00",
+   "items": [
+    {
+     "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+     "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
+     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+     "published": "2026-12-04T18:32:35-05:00"
+    },
+    {
+     "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
+     "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+     "published": "2026-12-04T17:57:28-05:00"
+    },
+    {
+     "title": "Drugs aren’t good for everyone",
+     "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]",
+     "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+     "published": "2026-12-04T17:57:14-05:00"
+    },
+    {
+     "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+     "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and [&#8230;]",
+     "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+     "published": "2026-12-04T16:42:36-05:00"
+    },
+    {
+     "title": "The Verge’s 2026 holiday gift guide",
+     "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
+     "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+     "published": "2026-12-04T14:27:07-05:00"
+    },
+    {
+     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+     "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+     "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "published": "2026-12-04T13:45:03-05:00"
+    },
+    {
+     "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+     "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [&#8230;]",
+     "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+     "published": "2026-12-04T12:53:03-05:00"
+    },
+    {
+     "title": "Sonos adds iPhone home screen widgets to its iOS app",
+     "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos [&#8230;]",
+     "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+     "published": "2026-12-04T11:00:12-05:00"
+    },
+    {
+     "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+     "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film [&#8230;]",
+     "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+     "published": "2026-12-04T11:00:00-05:00"
+    },
+    {
+     "title": "Jensen Huang’s testimony does not compute",
+     "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
+     "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+     "published": "2026-12-04T10:03:43-05:00"
+    }
+   ]
+  },
+  "MIT Tech Review": {
+   "updated": "Fri, 04 Dec 2026 12:32:52 +0000",
+   "items": [
+    {
+     "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+     "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+     "published": "Fri, 04 Dec 2026 13:10:00 +0000"
+    },
+    {
+     "title": "Here’s how AI is hijacking the drug industry from the inside",
+     "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+     "published": "Fri, 04 Dec 2026 10:00:00 +0000"
+    },
+    {
+     "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+     "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+     "published": "Fri, 04 Dec 2026 10:00:00 +0000"
+    },
+    {
+     "title": "Rethinking governance for AI at scale",
+     "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+     "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+    },
+    {
+     "title": "Building for two complementary modes of AI work",
+     "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+     "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+    },
+    {
+     "title": "The Download: A renewables power couple and encryption alarm bells",
+     "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+     "published": "Thu, 03 Dec 2026 13:10:00 +0000"
+    },
+    {
+     "title": "How renewables can work together for cheaper power",
+     "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+     "published": "Wed, 02 Dec 2026 17:01:00 +0000"
+    },
+    {
+     "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+     "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+     "published": "Wed, 02 Dec 2026 13:10:00 +0000"
+    },
+    {
+     "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+     "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look&#8230;",
+     "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+     "published": "Wed, 02 Dec 2026 10:00:00 +0000"
+    },
+    {
+     "title": "Building the next cognitive network",
+     "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently ",
+     "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+     "published": "Tue, 01 Dec 2026 15:00:00 +0000"
+    }
+   ]
+  },
+  "Hacker News best": {
+   "updated": "Sat, 05 Dec 2026 03:58:44 +0000",
+   "items": [
+    {
+     "title": "Into which trinitarian heresy hath ye fallen?",
+     "summary": "<p>Article URL: <a href=\"https://blesswrong.com\">https://blesswrong.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764235\">https://news.ycombinator.com/item?id=50764235</a></p>\n<p>Points: 401</p>\n<p># Comments: 309</p>",
+     "url": "https://blesswrong.com",
+     "published": "Fri, 04 Dec 2026 17:48:54 +0000"
+    },
+    {
+     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+     "summary": "<p>Article URL: <a href=\"https://an.dywa.ng/ecc.html\">https://an.dywa.ng/ecc.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762585\">https://news.ycombinator.com/item?id=50762585</a></p>\n<p>Points: 807</p>\n<p># Comments: 571</p>",
+     "url": "https://an.dywa.ng/ecc.html",
+     "published": "Fri, 04 Dec 2026 16:00:11 +0000"
+    },
+    {
+     "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+     "summary": "<p>Article URL: <a href=\"https://cleanyour.tv\">https://cleanyour.tv</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762368\">https://news.ycombinator.com/item?id=50762368</a></p>\n<p>Points: 441</p>\n<p># Comments: 160</p>",
+     "url": "https://cleanyour.tv",
+     "published": "Fri, 04 Dec 2026 15:44:29 +0000"
+    },
+    {
+     "title": "Richest 0.01% of Americans now hold more than in 1929",
+     "summary": "<p>Article URL: <a href=\"https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j\">https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50761388\">https://news.ycombinator.com/item?id=50761388</a></p>\n<p>Points: 562</p>\n<p># Comments: 426</p>",
+     "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+     "published": "Fri, 04 Dec 2026 14:37:23 +0000"
+    },
+    {
+     "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+     "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\">https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50760520\">https://news.ycombinator.com/item?id=50760520</a></p>\n<p>Points: 581</p>\n<p># Comments: 323",
+     "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+     "published": "Fri, 04 Dec 2026 13:35:38 +0000"
+    },
+    {
+     "title": "Why aren't we working less?",
+     "summary": "<p>Article URL: <a href=\"https://teodordermendzhiev.com/writing/why-arent-we-working-less/\">https://teodordermendzhiev.com/writing/why-arent-we-working-less/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50760374\">https://news.ycombinator.com/item?id=50760374</a></p>\n<p>Points: 344</p>\n<p># Comments: 482</p>",
+     "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+     "published": "Fri, 04 Dec 2026 13:21:58 +0000"
+    },
+    {
+     "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+     "summary": "<p>Article URL: <a href=\"https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/\">https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50759957\">https://news.ycombinator.com/item?id=50759957</a></p>\n<p>Points: 674</p>\n<p># Comments: 2",
+     "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+     "published": "Fri, 04 Dec 2026 12:37:52 +0000"
+    },
+    {
+     "title": "How I almost found the eMudhra d=4 Private Key",
+     "summary": "<p>Article URL: <a href=\"https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html\">https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50758376\">https://news.ycombinator.com/item?id=50758376</a></p>\n<p>Points: 353</p>\n<p># Comments: 75</p>",
+     "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+     "published": "Fri, 04 Dec 2026 09:15:31 +0000"
+    },
+    {
+     "title": "Avoiding embarrassment is getting expensive",
+     "summary": "<p>Article URL: <a href=\"https://tornikeo.com/avoiding-embarrassment/\">https://tornikeo.com/avoiding-embarrassment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757548\">https://news.ycombinator.com/item?id=50757548</a></p>\n<p>Points: 460</p>\n<p># Comments: 259</p>",
+     "url": "https://tornikeo.com/avoiding-embarrassment/",
+     "published": "Fri, 04 Dec 2026 07:29:18 +0000"
+    },
+    {
+     "title": "Intellectual Debt After Generative AI",
+     "summary": "<p>Article URL: <a href=\"https://www.noemamag.com/intellectual-debt-after-generative-ai/\">https://www.noemamag.com/intellectual-debt-after-generative-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757517\">https://news.ycombinator.com/item?id=50757517</a></p>\n<p>Points: 511</p>\n<p># Comments: 358</p>",
+     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+     "published": "Fri, 04 Dec 2026 07:24:44 +0000"
+    },
+    {
+     "title": "Keeping HTTPS Connections Safe in Chrome",
+     "summary": "<p>Article URL: <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756729\">https://news.ycombinator.com/item?id=50756729</a></p>\n<p>Points: 510</p>\n<p># Comments: 278</p>",
+     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+     "published": "Fri, 04 Dec 2026 05:16:56 +0000"
+    },
+    {
+     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+     "summary": "<p>Article URL: <a href=\"https://futurism.com/artificial-intelligence/openai-financial-trouble\">https://futurism.com/artificial-intelligence/openai-financial-trouble</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756365\">https://news.ycombinator.com/item?id=50756365</a></p>\n<p>Points: 360</p>\n<p># Comments: 324</p>",
+     "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+     "published": "Fri, 04 Dec 2026 04:14:12 +0000"
+    }
+   ]
+  },
+  "Simon Willison": {
+   "updated": "2026-12-04T23:54:46+00:00",
+   "items": [
+    {
+     "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+     "summary": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Dat",
+     "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+     "published": "2026-12-04T23:54:46+00:00"
+    },
+    {
+     "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+     "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video int",
+     "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+     "published": "2026-12-04T23:34:10+00:00"
+    },
+    {
+     "title": "November sponsors-only newsletter",
+     "summary": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p>\n<ul>\n<li>LLM inflection points at AIE Code Summit</li>\n<li>Engineering impact of LLMs on Lenny's P",
+     "url": "https://simonwillison.net/2026/Dec/4/november/",
+     "published": "2026-12-04T18:48:52+00:00"
+    },
+    {
+     "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+     "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p>\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (<a href=\"https://docs",
+     "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+     "published": "2026-12-03T23:59:21+00:00"
+    },
+    {
+     "title": "datasette-graphql 3.1a0",
+     "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p>\n        <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p>\n<ul>\n<li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a coo",
+     "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+     "published": "2026-12-03T19:04:57+00:00"
+    },
+    {
+     "title": "Quoting Matthew Prince",
+     "summary": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitt",
+     "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+     "published": "2026-12-03T05:06:41+00:00"
+    },
+    {
+     "title": "Datasette Charts: Datasette Advent Day 2",
+     "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p>\n<a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>\n<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using ",
+     "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+     "published": "2026-12-02T23:59:03+00:00"
+    },
+    {
+     "title": "datasette 1.0a47",
+     "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p>\n        <p>Several neat new features in today's Datasette alpha:</p>\n<ul>\n<li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li>\n<li>You can no",
+     "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+     "published": "2026-12-02T20:09:05+00:00"
+    },
+    {
+     "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+     "summary": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p>\nMy open source project Datasette has accumulated a <em>lot</em> of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a shor",
+     "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+     "published": "2026-12-01T23:59:01+00:00"
+    },
+    {
+     "title": "datasette 1.0a46",
+     "summary": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a46\">datasette 1.0a46</a></p>\n        <p>The big new feature in this alpha is large CSV imports, which I demonstrate in <a href=\"https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/\">the first video</a> in a new advent calendar series that I'm planning on running up to C",
+     "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+     "published": "2026-12-01T23:08:10+00:00"
+    },
+    {
+     "title": "ty 1.0",
+     "summary": "<p><strong><a href=\"https://astral.sh/blog/ty-1.0\">ty 1.0</a></strong></p>\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".</p>\n<blockquote>\n<p><a href=\"https://github.com/astral-sh/ty\">ty</a> is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating t",
+     "url": "https://simonwillison.net/2026/Dec/1/ty/",
+     "published": "2026-12-01T21:53:09+00:00"
+    },
+    {
+     "title": "AT Protocol: The Spaces Public Beta is Now Live",
+     "summary": "<p><strong><a href=\"https://atproto.com/blog/the-spaces-public-beta-is-now-live\">AT Protocol: The Spaces Public Beta is Now Live</a></strong></p>\nHuge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for privat",
+     "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+     "published": "2026-12-01T20:48:54+00:00"
+    }
+   ]
+  },
+  "Latent Space": {
+   "updated": "Sat, 05 Dec 2026 02:53:58 GMT",
+   "items": [
+    {
+     "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+     "summary": "December 4, 2026 — Is this loss?",
+     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+     "published": "Sat, 05 Dec 2026 02:53:58 GMT"
+    },
+    {
+     "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+     "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+     "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+     "published": "Fri, 04 Dec 2026 19:48:56 GMT"
+    },
+    {
+     "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+     "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+     "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+     "published": "Fri, 04 Dec 2026 18:24:42 GMT"
+    },
+    {
+     "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+     "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+     "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+     "published": "Fri, 04 Dec 2026 04:47:10 GMT"
+    },
+    {
+     "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+     "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+     "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+     "published": "Fri, 04 Dec 2026 04:16:07 GMT"
+    },
+    {
+     "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+     "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+     "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+     "published": "Thu, 03 Dec 2026 06:03:43 GMT"
+    },
+    {
+     "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+     "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+     "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+     "published": "Thu, 03 Dec 2026 02:15:24 GMT"
+    },
+    {
+     "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+     "summary": "December 1, 2026 — Amazon, the open frontier lab?",
+     "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+     "published": "Wed, 02 Dec 2026 00:02:51 GMT"
+    },
+    {
+     "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+     "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+     "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+     "published": "Tue, 01 Dec 2026 20:18:12 GMT"
+    },
+    {
+     "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+     "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+     "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+     "published": "Mon, 30 Nov 2026 22:02:40 GMT"
+    },
+    {
+     "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+     "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+     "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+     "published": "Mon, 30 Nov 2026 18:51:36 GMT"
+    },
+    {
+     "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+     "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+     "url": "https://latent.space/p/canva/",
+     "published": "Mon, 30 Nov 2026 15:00:00 GMT"
+    }
+   ]
+  },
+  "Interconnects": {
+   "updated": "Sat, 05 Dec 2026 04:05:02 GMT",
+   "items": [
+    {
+     "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+     "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+     "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+     "published": "Wed, 02 Dec 2026 19:56:47 GMT"
+    },
+    {
+     "title": "My recent talks on the state of post-training & open models",
+     "summary": "Some things I&#8217;ve spent a lot of time on in the last few months.",
+     "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+     "published": "Mon, 30 Nov 2026 14:15:28 GMT"
+    },
+    {
+     "title": "Open-source AI without Jensen",
+     "summary": "A decapitation. It&#8217;s time to rebuild.",
+     "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+     "published": "Sat, 14 Nov 2026 12:23:15 GMT"
+    },
+    {
+     "title": "How big is the open model economy today?",
+     "summary": "Our first open model economy research note for paid subscribers.",
+     "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+     "published": "Wed, 04 Nov 2026 16:35:44 GMT"
+    },
+    {
+     "title": "Was I wrong about open models & cyber risks?",
+     "summary": "Last week coined the term &#8220;Black October&#8220; after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materialize.",
+     "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
+     "published": "Fri, 30 Oct 2026 17:36:56 GMT"
+    },
+    {
+     "title": "Artificial Analysis v5 and the benchmarker's dilemma",
+     "summary": "A sort of review of the benchmarking industry and what's missing.",
+     "url": "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers",
+     "published": "Wed, 28 Oct 2026 12:58:39 GMT"
+    },
+    {
+     "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
+     "summary": "#20",
+     "url": "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
+     "published": "Sun, 25 Oct 2026 11:49:00 GMT"
+    },
+    {
+     "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
+     "summary": "Western open models strike back",
+     "url": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek",
+     "published": "Tue, 20 Oct 2026 17:04:21 GMT"
+    },
+    {
+     "title": "Meta shakes up the frontiers, open and closed",
+     "summary": "US open weights are back!",
+     "url": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
+     "published": "Sat, 17 Oct 2026 14:06:54 GMT"
+    },
+    {
+     "title": "I expect rapid progress but not towards general superintelligence",
+     "summary": "I&#8217;ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn&#8217;t really know why I doubted it.",
+     "url": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
+     "published": "Fri, 09 Oct 2026 21:33:47 GMT"
+    },
+    {
+     "title": "The Cyber Risk Discourse is Broken",
+     "summary": "Open-weights, ideology, and acknowledging trade-offs.",
+     "url": "https://www.interconnects.ai/p/the-cyber-risk-discourse-is-broken",
+     "published": "Tue, 06 Oct 2026 14:22:41 GMT"
+    },
+    {
+     "title": "Debating RSI, the US-China Gap, and Jaggedness with JS Denain of Epoch AI",
+     "summary": "Podcast #19",
+     "url": "https://www.interconnects.ai/p/debating-rsi-the-us-china-gap-and",
+     "published": "Tue, 22 Sep 2026 13:37:45 GMT"
+    }
+   ]
+  },
+  "AI Snake Oil": {
+   "updated": "Sat, 05 Dec 2026 04:00:40 GMT",
+   "items": [
+    {
+     "title": "Management consulting is not a thin wrapper on intelligence",
+     "summary": "Consulting as a test case for AI's impact on knowledge work",
+     "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+     "published": "Mon, 23 Nov 2026 20:12:32 GMT"
+    },
+    {
+     "title": "The missing quadrant in responses to AI",
+     "summary": "Announcing STABL: Societal Transformation and AI Bottlenecks Lab",
+     "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+     "published": "Tue, 10 Nov 2026 18:37:42 GMT"
+    },
+    {
+     "title": "New paper: Emerging trends in AI agent evaluation",
+     "summary": "Understanding the methods, questions, and ecosystem for evaluation",
+     "url": "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+     "published": "Mon, 19 Oct 2026 20:11:55 GMT"
+    },
+    {
+     "title": "Steering AI Beyond Automation",
+     "summary": "A Research Agenda and Plan for Action",
+     "url": "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+     "published": "Wed, 14 Oct 2026 19:56:44 GMT"
+    },
+    {
+     "title": "A big-tent or small-tent AI safety movement?",
+     "summary": "The unstated disagreement that underpins safety debates",
+     "url": "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+     "published": "Thu, 01 Oct 2026 16:34:51 GMT"
+    },
+    {
+     "title": "AI existential risk probabilities are (still) too unreliable to inform policy",
+     "summary": "How speculation gets laundered through pseudo-quantification",
+     "url": "https://www.normaltech.ai/p/p-doom",
+     "published": "Mon, 28 Sep 2026 11:13:47 GMT"
+    },
+    {
+     "title": "The AI-as-Normal-Technology view of loss-of-control incidents",
+     "summary": "A middle ground between the cybersecurity and AI safety communities",
+     "url": "https://www.normaltech.ai/p/the-ai-as-normal-technology-view",
+     "published": "Mon, 14 Sep 2026 10:30:14 GMT"
+    },
+    {
+     "title": "AI agents can't yet do open-ended AI research",
+     "summary": "Early evidence from two case studies",
+     "url": "https://www.normaltech.ai/p/ai-agents-cant-yet-do-open-ended",
+     "published": "Wed, 05 Aug 2026 13:49:19 GMT"
+    },
+    {
+     "title": "What will be left for us to work on?",
+     "summary": "My keynote at ICML 2026",
+     "url": "https://www.normaltech.ai/p/what-will-be-left-for-us-to-work",
+     "published": "Mon, 13 Jul 2026 18:47:06 GMT"
+    },
+    {
+     "title": "Up the Stack: How AI’s Escape From the Commodity Trap Risks Enterprise Lock-in",
+     "summary": "Critics and boosters are both looking in the wrong place",
+     "url": "https://www.normaltech.ai/p/up-the-stack-how-ais-escape-from",
+     "published": "Thu, 09 Jul 2026 22:29:33 GMT"
+    },
+    {
+     "title": "Why AI hasn’t replaced software engineers, and won’t",
+     "summary": "Coding agents as normal technology",
+     "url": "https://www.normaltech.ai/p/why-ai-hasnt-replaced-software-engineers",
+     "published": "Thu, 11 Jun 2026 02:29:51 GMT"
+    },
+    {
+     "title": "Did Google’s AI agents really build an operating system for $916?",
+     "summary": "The importance of independent evaluation",
+     "url": "https://www.normaltech.ai/p/did-googles-ai-agents-really-build",
+     "published": "Fri, 22 May 2026 22:24:18 GMT"
+    }
+   ]
+  },
+  "Stratechery": {
+   "updated": "Fri, 04 Dec 2026 17:04:20 +0000",
+   "items": [
+    {
+     "title": "2026.49: Agent Questions",
+     "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+     "url": "https://stratechery.com/2026/agent-questions/",
+     "published": "Fri, 04 Dec 2026 18:00:00 +0000"
+    },
+    {
+     "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+     "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+     "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+     "published": "Fri, 04 Dec 2026 11:34:51 +0000"
+    },
+    {
+     "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+     "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+     "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+     "published": "Thu, 03 Dec 2026 11:00:00 +0000"
+    },
+    {
+     "title": "AWS re:Invent, Structural Security, Ergo",
+     "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+     "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+     "published": "Wed, 02 Dec 2026 11:00:00 +0000"
+    },
+    {
+     "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+     "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+     "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+     "published": "Tue, 01 Dec 2026 11:00:00 +0000"
+    },
+    {
+     "title": "Agentic Commerce and Cart Construction",
+     "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
+     "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+     "published": "Mon, 30 Nov 2026 11:00:00 +0000"
+    },
+    {
+     "title": "The Individual Exception",
+     "summary": "Jensen Huang has been granted an exception from managerial oversight; in the age of AI, he won't be the last.",
+     "url": "https://stratechery.com/2026/the-individual-exception/",
+     "published": "Tue, 24 Nov 2026 11:00:00 +0000"
+    },
+    {
+     "title": "Amazon Earnings, The Chip Question, About Agents",
+     "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
+     "url": "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
+     "published": "Mon, 23 Nov 2026 11:00:00 +0000"
+    },
+    {
+     "title": "2026.47: Down in DC",
+     "summary": "The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo.",
+     "url": "https://stratechery.com/2026/down-in-dc/",
+     "published": "Fri, 20 Nov 2026 19:09:57 +0000"
+    },
+    {
+     "title": "Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo",
+     "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+     "url": "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/",
+     "published": "Fri, 20 Nov 2026 11:00:00 +0000"
+    }
+   ]
+  },
+  "Noahpinion": {
+   "updated": "Sat, 05 Dec 2026 04:37:11 GMT",
+   "items": [
+    {
+     "title": "AI biosecurity: What can we do?",
+     "summary": "More thoughts about the scariest thing on Earth.",
+     "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do",
+     "published": "Fri, 04 Dec 2026 08:01:56 GMT"
+    },
+    {
+     "title": "Democrats must reject degrowth",
+     "summary": "The Long 1970s are over, and the anti-development mindset has to go.",
+     "url": "https://www.noahpinion.blog/p/democrats-must-reject-degrowth",
+     "published": "Thu, 03 Dec 2026 09:03:47 GMT"
+    },
+    {
+     "title": "Humanity was hitting a wall before AI came",
+     "summary": "We had to roll the dice one more time.",
+     "url": "https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before",
+     "published": "Tue, 01 Dec 2026 02:07:08 GMT"
+    },
+    {
+     "title": "Why rabbits?",
+     "summary": "A repost.",
+     "url": "https://www.noahpinion.blog/p/why-rabbits-0d2",
+     "published": "Mon, 30 Nov 2026 01:01:33 GMT"
+    },
+    {
+     "title": "It’s now or never for permitting reform in Congress",
+     "summary": "A guest post by Alec Stapp of the Institute for Progress",
+     "url": "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform",
+     "published": "Sat, 28 Nov 2026 17:17:22 GMT"
+    },
+    {
+     "title": "The coming age of sodium-ion batteries",
+     "summary": "A guest post by Alex Shoer",
+     "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
+     "published": "Fri, 27 Nov 2026 19:42:40 GMT"
+    },
+    {
+     "title": "How to make Thanksgiving even better",
+     "summary": "A few ideas.",
+     "url": "https://www.noahpinion.blog/p/how-to-make-thanksgiving-even-better",
+     "published": "Wed, 25 Nov 2026 19:23:28 GMT"
+    },
+    {
+     "title": "Why the New Right is failing",
+     "summary": "To be clear, I&#8217;m glad it&#8217;s failing.",
+     "url": "https://www.noahpinion.blog/p/why-the-new-right-is-failing",
+     "published": "Tue, 24 Nov 2026 06:42:26 GMT"
+    },
+    {
+     "title": "AI people are very, very, very, very rich",
+     "summary": "What should we think about that?",
+     "url": "https://www.noahpinion.blog/p/ai-people-are-very-very-very-very",
+     "published": "Sun, 22 Nov 2026 06:27:25 GMT"
+    },
+    {
+     "title": "Does it really matter if there’s an intelligence explosion?",
+     "summary": "Maybe this is the wrong frame for the AI safety discussion.",
+     "url": "https://www.noahpinion.blog/p/does-it-really-matter-if-theres-an",
+     "published": "Fri, 20 Nov 2026 10:13:06 GMT"
+    },
+    {
+     "title": "Roundup #91: Rocketing into the technofuture",
+     "summary": "Teen happiness; AI capabilities; Inflation; Inclusionary zoning; Cloud laws; Pronatalism; The Democrats",
+     "url": "https://www.noahpinion.blog/p/roundup-91-rocketing-into-the-technofuture",
+     "published": "Wed, 18 Nov 2026 09:50:29 GMT"
+    },
+    {
+     "title": "Bumbition",
+     "summary": "An alternative route to success in life.",
+     "url": "https://www.noahpinion.blog/p/bumbition",
+     "published": "Mon, 16 Nov 2026 09:52:30 GMT"
+    }
+   ]
+  },
+  "Net Interest": {
+   "updated": "Sat, 05 Dec 2026 04:26:11 GMT",
+   "items": [
+    {
+     "title": "Zero Balance",
+     "summary": "What Happens When a Bank Loses its Ledger",
+     "url": "https://www.netinterest.co/p/zero-balance",
+     "published": "Fri, 04 Dec 2026 17:30:14 GMT"
+    },
+    {
+     "title": "Bye Bye Buffett",
+     "summary": "A Recap of Some of My Best Buffett Bits",
+     "url": "https://www.netinterest.co/p/bye-bye-buffett",
+     "published": "Wed, 02 Dec 2026 11:34:54 GMT"
+    },
+    {
+     "title": "Supply and Demand",
+     "summary": "Finding Equilibrium Inside the AI Economy",
+     "url": "https://www.netinterest.co/p/supply-and-demand",
+     "published": "Mon, 23 Nov 2026 15:38:25 GMT"
+    },
+    {
+     "title": "A Banker’s Guide to Anthropic",
+     "summary": "Why the IPO is a credit event",
+     "url": "https://www.netinterest.co/p/a-bankers-guide-to-anthropic",
+     "published": "Fri, 13 Nov 2026 18:00:43 GMT"
+    },
+    {
+     "title": "The Insatiable Demand for Alpha",
+     "summary": "Why a market shakedown could leave the biggest pod shops stronger",
+     "url": "https://www.netinterest.co/p/the-insatiable-demand-for-alpha",
+     "published": "Fri, 06 Nov 2026 17:59:24 GMT"
+    },
+    {
+     "title": "Follow the Money",
+     "summary": "What six years and 300+ posts of Net Interest say about where finance is heading",
+     "url": "https://www.netinterest.co/p/follow-the-money-ece",
+     "published": "Fri, 30 Oct 2026 17:48:55 GMT"
+    },
+    {
+     "title": "Capital Wars",
+     "summary": "CoreWeave and the Economics of a Data Center Build",
+     "url": "https://www.netinterest.co/p/capital-wars",
+     "published": "Fri, 23 Oct 2026 16:24:17 GMT"
+    },
+    {
+     "title": "Me and My Agents",
+     "summary": "Unleashing AI Agents on Bank Earnings",
+     "url": "https://www.netinterest.co/p/me-and-my-agents",
+     "published": "Fri, 16 Oct 2026 16:39:55 GMT"
+    },
+    {
+     "title": "When Saturday Comes",
+     "summary": "Football as an Asset Class",
+     "url": "https://www.netinterest.co/p/when-saturday-comes",
+     "published": "Sat, 10 Oct 2026 12:42:20 GMT"
+    },
+    {
+     "title": "The Art of Doing Financial Engineering",
+     "summary": "AI Financing at the Frontier",
+     "url": "https://www.netinterest.co/p/the-art-of-doing-financial-engineering",
+     "published": "Sat, 03 Oct 2026 11:57:49 GMT"
+    },
+    {
+     "title": "Agents Revolt",
+     "summary": "What happens to finance when customers start paying attention",
+     "url": "https://www.netinterest.co/p/the-agents-revolt",
+     "published": "Fri, 25 Sep 2026 17:33:27 GMT"
+    },
+    {
+     "title": "Brookfield of Dreams",
+     "summary": "Inside Brookfield&#8217;s Plan to Double Again",
+     "url": "https://www.netinterest.co/p/brookfield-of-dreams",
+     "published": "Sat, 19 Sep 2026 15:05:47 GMT"
+    }
+   ]
+  },
+  "Money & Macro": {
+   "updated": "",
+   "items": [
+    {
+     "title": "Who will pay for a 100 million Boomer pensions?",
+     "summary": "When baby boomers started working, about 5 of them had to work to provide for every pensioner. Today, this number has gone down to around three workers per pensioner in OECD countries. And this will only get worse based in the OECD projections, thirty years from now there will be...",
+     "url": "https://www.moneymacro.rocks/2026-04-21-pensions/",
+     "published": "Tue, 21 Apr 2026 00:00:00 +0200"
+    },
+    {
+     "title": "Why inequality may not be as bad as we thought",
+     "summary": "From politicians to Youtubers, from the pope to Nobel Prize–winning economists, voices across the spectrum agree on one thing: inequality is rising, AND it’s VERY VERY dangerous. But, what if the EVIDENCE to back up those statements is actually far weaker than we previously thought? That would be strange right?...",
+     "url": "https://www.moneymacro.rocks/2026-04-02-inequality/",
+     "published": "Thu, 02 Apr 2026 00:00:00 +0200"
+    },
+    {
+     "title": "How bad will the Hormuz energy crisis get?",
+     "summary": "This is the Persian Gulf, where roughly 20% of the world’s oil and 20% of the world’s natural gas comes from. Iraq, Kuwait, Bahrain, Qatar, Saudi and the UAE, almost all of their oil and gas has to pass through THIS narrow strait. The strait of Hormuz, which is currently...",
+     "url": "https://www.moneymacro.rocks/2026-03-27-Hormuz-energy/",
+     "published": "Fri, 27 Mar 2026 00:00:00 +0200"
+    },
+    {
+     "title": "What happens if the Dollar falls?",
+     "summary": "History tells us that no currency remains at the top forever. First, it was the Dutch Guilder, then the British Pound, and now, the world is asking if the U.S. Dollar is next. A SO-CALLED SELL AMERICA TRADE the American currency by the way slipped to its lowest level against...",
+     "url": "https://www.moneymacro.rocks/2026-03-19-dollar/",
+     "published": "Thu, 19 Mar 2026 00:00:00 +0200"
+    },
+    {
+     "title": "Are immigrants actually making Europe much less safe",
+     "summary": "According to the American government, Europe faces the real and stark prospect of civilizational erasure. The main reason… American leaders like JD Vance are quite clear: “””The greatest threat in Europe is that the leaders of the West decided they should send millions and millions of unvetted foreign migrants into...",
+     "url": "https://www.moneymacro.rocks/2026-02-23-migration/",
+     "published": "Mon, 23 Feb 2026 00:00:00 +0200"
+    },
+    {
+     "title": "The new world order, explained",
+     "summary": "The president of the United States recently shared this photoshopped image on social media, showing NATO leaders a map where the US has taken control of Venezuela, but more shockingly, territory from loyal NATO allies that helped the US fight several wars in the past decades: Denmark and Canada. To...",
+     "url": "https://www.moneymacro.rocks/2026-02-05-world-order/",
+     "published": "Thu, 05 Feb 2026 00:00:00 +0200"
+    },
+    {
+     "title": "Why pop culture is so boring now (according to economic science)",
+     "summary": "Ok, it’s official. 2025 was the year creativity ‘seemingly’ died. The best selling movies -like Zootopia 2, Jurasic World, and Mission Impossible 8- were all sequels, OR they were remasters like Lilo &amp; Stich and How to train your dragon. Similarly, the best selling video games: -Battlefield 6, Borderlands 4,...",
+     "url": "https://www.moneymacro.rocks/2026-01-20-pop-culture/",
+     "published": "Tue, 20 Jan 2026 00:00:00 +0200"
+    },
+    {
+     "title": "The 5 megatrends that will dominate 2026",
+     "summary": "2025 was dominated by Trump and his tariffs. And, 2026.. well that will be the year that China will DOMINATE the global economy, more and more governments will hit a debt limit, the A.I. bubble will NOT pop and China will blockade Taiwan. Hey, I’m Joeri, I have a PhD...",
+     "url": "https://www.moneymacro.rocks/2025-12-20-predictions/",
+     "published": "Sat, 20 Dec 2025 00:00:00 +0200"
+    },
+    {
+     "title": "How scientists radically reduced violence in America (no gun ban)",
+     "summary": "America has a massive gun violence problem. Compared to other wealthy countries, the US murder rate is extremely high, and behind most of those deaths is the pull of a trigger. The obvious solution is to ban guns. But, yeah, this is unlikely to happen. Luckily , I have some...",
+     "url": "https://www.moneymacro.rocks/2025-12-15-guns/",
+     "published": "Mon, 15 Dec 2025 00:00:00 +0200"
+    },
+    {
+     "title": "How the West could break the Chinese mineral monopoly",
+     "summary": "China has weaponized it critical minerals monopoly on which the entire Western industrial base depends. According to European Council of Foreign relations expert dr. Tobias Gherke, this dependency is even worse than Europe’s 2021 dependence on Russian gas, which led to a massive energy crisis in 2022. So, if China...",
+     "url": "https://www.moneymacro.rocks/2025-12-08-mineral-monopoly/",
+     "published": "Mon, 08 Dec 2025 00:00:00 +0200"
+    },
+    {
+     "title": "Why you cannot find a job right now",
+     "summary": "Someone tell me, someone tell me and explain to me what is going on what’s going on with the job market recently! Okay.. okay, I’ll do it. As you’ve just seen, to a lot of, especially young people, it feels like it’s really difficult to get a job right now....",
+     "url": "https://www.moneymacro.rocks/2025-12-02-job-crisis/",
+     "published": "Tue, 02 Dec 2025 00:00:00 +0200"
+    },
+    {
+     "title": "Why humanity will shrink far faster than you think",
+     "summary": "The UN predicts that we will reach peak humanity by 2083. But now, more and more economists like University of Pennsylvania professor Jesús Fernández-Villaverde are saying that this UN prediction is ,actually, far too optimistic. Instead, he argues that 2055 will be the year of peak humanity in size, and...",
+     "url": "https://www.moneymacro.rocks/2025-11-30-fertility/",
+     "published": "Sun, 30 Nov 2025 00:00:00 +0200"
+    }
+   ]
+  },
+  "Huberman Lab": {
+   "updated": "",
+   "items": [
+    {
+     "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+     "summary": "In this episode of Huberman Lab Essentials, my guest is Dr. Andy Galpin, PhD, Executive Director of the Human Performance Center at Parker University and an expert in exercise physiology and optimizing athletic performance. We discuss the science of endurance training and practical strategies to improve cardiovascular fitness and metabolic flexibility. We explain how to select exercises and incorp",
+     "url": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
+     "published": "Thu, 03 Dec 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+     "summary": "Dr. Larry Cahill, PhD, is a Professor of Neurobiology and Behavior at the University of California, Irvine, and an expert on male versus female differences in memory formation and recall and on the roles that stress and hormones play in those differences. We discuss how men and women remember the same events differently, and how estrogen, testosterone and other hormones shift what gets remembered ",
+     "url": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",
+     "published": "Mon, 30 Nov 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
+     "summary": "In this episode of Huberman Lab Essentials, my guest is Tim Ferriss, a bestselling author, technology investor, and host of The Tim Ferriss Show podcast. We discuss Tim’s approach to exploration, self-experimentation, and mastery, as well as his own experiences with depression, suicidal thoughts, and childhood trauma. We also explore practical strategies to build meaningful professional relationsh",
+     "url": "https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss",
+     "published": "Thu, 26 Nov 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
+     "summary": "Eckhart Tolle is a world-revered spiritual teacher and author known for sharing practical tools that allow people to experience life more richly. We discuss, and Eckhart demonstrates, how you can access greater inner peace, authenticity, creativity, and connection in your everyday life. Eckhart also shares tools for quieting compulsive thinking, accessing inner stillness, and adopting a helpful me",
+     "url": "https://www.hubermanlab.com/episode/access-the-power-of-now-to-experience-life-more-fully-eckhart-tolle",
+     "published": "Mon, 23 Nov 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Essentials: Nicotine's Effects on the Brain & Body & How to Quit Smoking or Vaping",
+     "summary": "In this Huberman Lab Essentials episode, I explain how nicotine affects the brain and body, including how it increases dopamine, acetylcholine and norepinephrine to boost motivation, focus and alertness, suppresses appetite and raises heart rate and blood pressure. I distinguish nicotine itself from its delivery methods — smoking, vaping, dipping and snuffing — and explain their serious health ris",
+     "url": "https://www.hubermanlab.com/episode/essentials-nicotines-effects-on-the-brain-and-body-and-how-to-quit-smoking-or-vaping",
+     "published": "Thu, 19 Nov 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Mushrooms for the Mind & Immune System | Paul Stamets",
+     "summary": "Paul Stamets is widely regarded as the father of modern applied mycology for his work on fungi and their applications in human health. We discuss how mushrooms and other fungi affect, and can improve, our immune system; how certain non-psychedelic mushrooms can enhance cognition and brain plasticity; and the use of psilocybin for depression, anxiety, and other mental health conditions, as well as ",
+     "url": "https://www.hubermanlab.com/episode/mushrooms-for-the-mind-and-immune-system-paul-stamets",
+     "published": "Mon, 16 Nov 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Essentials: How Emotions & Social Factors Impact Learning | Dr. Mary Helen Immordino-Yang",
+     "summary": "In this Huberman Lab Essentials episode, my guest is Dr. Mary Helen Immordino-Yang, EdD, a professor of education and psychology at the University of Southern California (USC) and director of the USC Center for Affective Neuroscience, Development, Learning and Education (CANDLE). We discuss how emotions, stories and culture shape the way we perceive the world, learn and build a sense of self. We a",
+     "url": "https://www.hubermanlab.com/episode/essentials-how-emotions-and-social-factors-impact-learning-mary-helen-immordino-yang",
+     "published": "Thu, 12 Nov 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Overcome Addictions & Obsessions of All Kinds | Dr. Anna Lembke",
+     "summary": "Dr. Anna Lembke, MD, is chief of the Addiction Medicine Dual Diagnosis Clinic at Stanford and a leading expert in how to overcome addictions of all kinds. We discuss dopamine dynamics in the brain and how they impact risk-taking, mental obsession, and compulsive behaviors. We also discuss the most common addiction of all—people’s addiction to control—and how prayer and spiritual practices can open",
+     "url": "https://www.hubermanlab.com/episode/overcome-addictions-and-obsessions-of-all-kinds-anna-lembke",
+     "published": "Mon, 09 Nov 2026 13:42:00 -0000"
+    },
+    {
+     "title": "Essentials: Cold & Heat Exposure for Metabolic Health | Dr. Susanna Søberg",
+     "summary": "In this Huberman Lab Essentials episode, my guest is Dr. Susanna Søberg, PhD, a metabolic scientist who trained at the University of Copenhagen and an expert in the effects of cold and heat exposure on human health. Dr. Søberg explains how brief, deliberate cold exposure improves insulin sensitivity, promotes metabolic health and physiological resilience. We also discuss the cold shock response an",
+     "url": "https://www.hubermanlab.com/episode/essentials-cold-and-heat-exposure-for-metabolic-health-susanna-soberg",
+     "published": "Thu, 05 Nov 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Access the Sublime & Live Your Best Life | Robert Greene",
+     "summary": "Robert Greene is a bestselling author on human nature, individual expression and growth. He explains the sublime and how to access it: in relationships, work, through observation, expression and more. What emerges is a larger conversation about human consciousness perception and ensuring your life is lived and experienced to the fullest.\n\nRead the episode show notes at hubermanlab.com.\n\nThank you ",
+     "url": "https://www.hubermanlab.com/episode/access-the-sublime-and-live-your-best-life-robert-greene",
+     "published": "Mon, 02 Nov 2026 09:00:00 -0000"
+    },
+    {
+     "title": "Essentials: How Smells Influence Our Hormones, Health & Behavior | Dr. Noam Sobel",
+     "summary": "In this Huberman Lab Essentials episode, my guest is Dr. Noam Sobel, PhD, a Professor of Neurobiology at the Weizmann Institute of Science and an expert on the human sense of smell. We discuss how the brain processes odors and how smell shapes our lives more than we realize, influencing everything from who we become friends with to how we experience emotions, hormones and aggression. Dr. Sobel als",
+     "url": "https://www.hubermanlab.com/episode/essentials-how-smells-influence-our-hormones-health-and-behavior-noam-sobel",
+     "published": "Thu, 29 Oct 2026 08:00:00 -0000"
+    },
+    {
+     "title": "Unlocking Persistent Motivation & Extreme Resilience | Ross Edgley",
+     "summary": "Ross Edgley is a British ultra-endurance athlete and author known for completing extraordinary athletic feats by tapping into diverse sources of motivation and resilience. We discuss the psychological and biological forces that allow people to persevere through extreme challenges. Then we cover how to dynamically update your sense of purpose, emotions, philosophy, and personal narratives to expand",
+     "url": "https://www.hubermanlab.com/episode/unlocking-persistent-motivation-and-extreme-resilience-ross-edgley",
+     "published": "Mon, 26 Oct 2026 08:00:00 -0000"
+    }
+   ]
+  },
+  "ChinaTalk": {
+   "updated": "Sat, 05 Dec 2026 04:15:45 GMT",
+   "items": [
+    {
+     "title": "Why the US May Never Feel Comfortable Pacing",
+     "summary": "The &#8220;But China&#8221; Bundle, and why no lead will feel large enough",
+     "url": "https://www.chinatalk.media/p/why-the-us-may-never-feel-comfortable",
+     "published": "Fri, 04 Dec 2026 11:02:29 GMT"
+    },
+    {
+     "title": "If US AI slows down, what happens to Chinese AI?",
+     "summary": "Maybe the &#8220;but China&#8221; dilemma isn&#8217;t such a dilemma",
+     "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+     "published": "Thu, 03 Dec 2026 10:58:26 GMT"
+    },
+    {
+     "title": "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
+     "summary": "Anthropic bans access to Claude from China. Sellers trek through Indonesian villages by motorcycle to find people willing to open accounts for Chinese users, for pay.",
+     "url": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
+     "published": "Wed, 02 Dec 2026 10:50:26 GMT"
+    },
+    {
+     "title": "Winners from the ChinaTalk Essay Contest!",
+     "summary": "+ DC meetup tmrw",
+     "url": "https://www.chinatalk.media/p/winners-from-the-chinatalk-essay",
+     "published": "Tue, 01 Dec 2026 11:58:28 GMT"
+    },
+    {
+     "title": "The Gunpowder Age",
+     "summary": "+ relaunching personal classifieds!",
+     "url": "https://www.chinatalk.media/p/the-gunpowder-age",
+     "published": "Mon, 30 Nov 2026 11:36:33 GMT"
+    },
+    {
+     "title": "The Remote Access Rule Buys Six Months of Compute Lead",
+     "summary": "If Lutnick enforces it...",
+     "url": "https://www.chinatalk.media/p/the-remote-access-rule-will-slow",
+     "published": "Tue, 24 Nov 2026 10:58:57 GMT"
+    },
+    {
+     "title": "Jensen Returns",
+     "summary": "With Chris McGuire and Peter Harrell",
+     "url": "https://www.chinatalk.media/p/jensen-returns",
+     "published": "Tue, 24 Nov 2026 01:41:25 GMT"
+    },
+    {
+     "title": "The Agentic State",
+     "summary": "How AI can transform government for the better",
+     "url": "https://www.chinatalk.media/p/the-agentic-state",
+     "published": "Mon, 23 Nov 2026 11:58:38 GMT"
+    },
+    {
+     "title": "AI and The Ethnic Unity Law",
+     "summary": "&#19968;&#20999;&#20026;&#20102;&#23454;&#29616;&#27665;&#26063;&#22242;&#32467;",
+     "url": "https://www.chinatalk.media/p/the-role-of-ai-in-enforcing-chinas",
+     "published": "Sun, 22 Nov 2026 11:38:55 GMT"
+    },
+    {
+     "title": "Robots Still Suck",
+     "summary": "A CoRL Trip Report",
+     "url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots",
+     "published": "Fri, 20 Nov 2026 16:21:55 GMT"
+    },
+    {
+     "title": "New Congress, New Rare Earths Policy?",
+     "summary": "Congress Should Build Upon, Not Replace, Trump&#8217;s Rare Earths Policy",
+     "url": "https://www.chinatalk.media/p/new-congress-new-rare-earths-policy",
+     "published": "Thu, 19 Nov 2026 11:56:28 GMT"
+    },
+    {
+     "title": "BIS Takes on Compute Leakage",
+     "summary": "Is the era of compute leakage over?",
+     "url": "https://www.chinatalk.media/p/bis-finally-takes-a-stand",
+     "published": "Tue, 17 Nov 2026 11:03:33 GMT"
+    }
+   ]
+  },
+  "ScienceDaily": {
+   "updated": "Fri, 04 Dec 2026 18:21:01 EST",
+   "items": [
+    {
+     "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+     "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+     "published": "Fri, 04 Dec 2026 13:28:02 EST"
+    },
+    {
+     "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+     "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+     "published": "Thu, 03 Dec 2026 14:37:21 EST"
+    },
+    {
+     "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+     "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+     "published": "Fri, 04 Dec 2026 02:36:17 EST"
+    },
+    {
+     "title": "Scientists discover fish from the 1800s still swimming in an American river",
+     "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+     "published": "Fri, 04 Dec 2026 12:53:21 EST"
+    },
+    {
+     "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+     "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring t",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+     "published": "Tue, 01 Dec 2026 22:25:23 EST"
+    },
+    {
+     "title": "New drug burns fat even on a diet packed with fat and sugar",
+     "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discovery could lead to new treatments for obesity, fatty liver disease, and related me",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+     "published": "Tue, 01 Dec 2026 07:56:20 EST"
+    },
+    {
+     "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+     "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+     "published": "Fri, 04 Dec 2026 18:09:11 EST"
+    },
+    {
+     "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+     "summary": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreciated connection between breathing and the mind that could have important medical implications.",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+     "published": "Fri, 04 Dec 2026 11:48:15 EST"
+    },
+    {
+     "title": "One of the world’s largest insects is making an incredible comeback",
+     "summary": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+     "published": "Fri, 04 Dec 2026 17:35:33 EST"
+    },
+    {
+     "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+     "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bonds and do not always share the rewards of their teamwork.",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+     "published": "Thu, 03 Dec 2026 23:21:49 EST"
+    },
+    {
+     "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+     "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+     "published": "Thu, 03 Dec 2026 04:34:08 EST"
+    },
+    {
+     "title": "A star exploded nearly 850 years ago but somehow survived",
+     "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing ",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+     "published": "Tue, 01 Dec 2026 08:26:31 EST"
+    }
+   ]
+  },
+  "Nature": {
+   "updated": "",
+   "items": [
+    {
+     "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11503-6\">doi:10.1038/s41586-026-11503-6</a></p>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+     "url": "https://www.nature.com/articles/s41586-026-11503-6",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "What’s going on with AI and Internet encryption?",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03989-x\">doi:10.1038/d41586-026-03989-x</a></p>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
+     "url": "https://www.nature.com/articles/d41586-026-03989-x",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "A rare runaway pulsar hurtles away from home",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03915-1\">doi:10.1038/d41586-026-03915-1</a></p>A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+     "url": "https://www.nature.com/articles/d41586-026-03915-1",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03930-2\">doi:10.1038/d41586-026-03930-2</a></p>Race to develop engineered tissue for damaged hearts heats up.",
+     "url": "https://www.nature.com/articles/d41586-026-03930-2",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Why AI alone can’t end language inequality in science",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03959-3\">doi:10.1038/d41586-026-03959-3</a></p>Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
+     "url": "https://www.nature.com/articles/d41586-026-03959-3",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "What the world’s biggest AI research conference reveals about the future of the field",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-02726-8\">doi:10.1038/d41586-026-02726-8</a></p>As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+     "url": "https://www.nature.com/articles/d41586-026-02726-8",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03759-9\">doi:10.1038/d41586-026-03759-9</a></p>Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
+     "url": "https://www.nature.com/articles/d41586-026-03759-9",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03976-2\">doi:10.1038/d41586-026-03976-2</a></p>The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
+     "url": "https://www.nature.com/articles/d41586-026-03976-2",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "The suns of Jupiter",
+     "summary": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03526-w\">doi:10.1038/d41586-026-03526-w</a></p>Gas pressure.",
+     "url": "https://www.nature.com/articles/d41586-026-03526-w",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+     "summary": "<p>Nature, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11476-6\">doi:10.1038/s41586-026-11476-6</a></p>Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+     "url": "https://www.nature.com/articles/s41586-026-11476-6",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "A drug to help keep common breast tumours at bay",
+     "summary": "<p>Nature, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03902-6\">doi:10.1038/d41586-026-03902-6</a></p>The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
+     "url": "https://www.nature.com/articles/d41586-026-03902-6",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "Photochemical isomerization of alkyl pyridines",
+     "summary": "<p>Nature, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11500-9\">doi:10.1038/s41586-026-11500-9</a></p>Photochemical isomerization of alkyl pyridines",
+     "url": "https://www.nature.com/articles/s41586-026-11500-9",
+     "published": "2026-12-03"
+    }
+   ]
+  }
+ },
+ "reddit": {},
+ "hackernews": [
+  {
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "score": 339,
+   "comments": 140,
+   "hn_url": "https://news.ycombinator.com/item?id=50768834",
+   "controversy": 0.41
+  },
+  {
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "score": 120,
+   "comments": 71,
+   "hn_url": "https://news.ycombinator.com/item?id=50769342",
+   "controversy": 0.59
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "score": 819,
+   "comments": 579,
+   "hn_url": "https://news.ycombinator.com/item?id=50762585",
+   "controversy": 0.71
+  },
+  {
+   "title": "Tinybrowser: A browser running directly in the browser",
+   "url": "https://tinybrowser.ericc.ch/",
+   "score": 58,
+   "comments": 32,
+   "hn_url": "https://news.ycombinator.com/item?id=50769304",
+   "controversy": 0.55
+  },
+  {
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "score": 178,
+   "comments": 66,
+   "hn_url": "https://news.ycombinator.com/item?id=50767789",
+   "controversy": 0.37
+  },
+  {
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "score": 121,
+   "comments": 17,
+   "hn_url": "https://news.ycombinator.com/item?id=50767519",
+   "controversy": 0.14
+  },
+  {
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "score": 453,
+   "comments": 164,
+   "hn_url": "https://news.ycombinator.com/item?id=50762368",
+   "controversy": 0.36
+  },
+  {
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com",
+   "score": 414,
+   "comments": 312,
+   "hn_url": "https://news.ycombinator.com/item?id=50764235",
+   "controversy": 0.75
+  },
+  {
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "score": 331,
+   "comments": 187,
+   "hn_url": "https://news.ycombinator.com/item?id=50764475",
+   "controversy": 0.56
+  },
+  {
+   "title": "The Demise of Deno",
+   "url": "https://kitsonkelly.com/posts/demise-of-deno",
+   "score": 10,
+   "comments": 2,
+   "hn_url": "https://news.ycombinator.com/item?id=50748207",
+   "controversy": 0.2
+  },
+  {
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "score": 226,
+   "comments": 69,
+   "hn_url": "https://news.ycombinator.com/item?id=50764364",
+   "controversy": 0.31
+  },
+  {
+   "title": "Our next chapter: Thunderbird Technologies Corporation",
+   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "score": 194,
+   "comments": 117,
+   "hn_url": "https://news.ycombinator.com/item?id=50764602",
+   "controversy": 0.6
+  },
+  {
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "score": 13,
+   "comments": 9,
+   "hn_url": "https://news.ycombinator.com/item?id=50769052",
+   "controversy": 0.69
+  },
+  {
+   "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+   "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+   "score": 19,
+   "comments": 10,
+   "hn_url": "https://news.ycombinator.com/item?id=50739109",
+   "controversy": 0.53
+  },
+  {
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "score": 520,
+   "comments": 361,
+   "hn_url": "https://news.ycombinator.com/item?id=50757517",
+   "controversy": 0.69
+  },
+  {
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "score": 158,
+   "comments": 73,
+   "hn_url": "https://news.ycombinator.com/item?id=50765700",
+   "controversy": 0.46
+  },
+  {
+   "title": "Open Source Volumetric Capture",
+   "url": "https://ritmps.github.io/chumps/",
+   "score": 139,
+   "comments": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50764457",
+   "controversy": 0.01
+  },
+  {
+   "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+   "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+   "score": 6,
+   "comments": 5,
+   "hn_url": "https://news.ycombinator.com/item?id=50770069",
+   "controversy": 0.83
+  },
+  {
+   "title": "I just heard from a reliable source that ECC P-256 was broken",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "score": 342,
+   "comments": 154,
+   "hn_url": "https://news.ycombinator.com/item?id=50767100",
+   "controversy": 0.45
+  },
+  {
+   "title": "The spectrum between coding and vibe coding",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "score": 170,
+   "comments": 103,
+   "hn_url": "https://news.ycombinator.com/item?id=50763084",
+   "controversy": 0.61
+  },
+  {
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "score": 310,
+   "comments": 140,
+   "hn_url": "https://news.ycombinator.com/item?id=50758542",
+   "controversy": 0.45
+  },
+  {
+   "title": "Got PQC?",
+   "url": "https://www.gotpqc.com",
+   "score": 319,
+   "comments": 159,
+   "hn_url": "https://news.ycombinator.com/item?id=50759568",
+   "controversy": 0.5
+  },
+  {
+   "title": "Rust (game) is being rewritten in C#",
+   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+   "score": 98,
+   "comments": 118,
+   "hn_url": "https://news.ycombinator.com/item?id=50765213",
+   "controversy": 1.2
+  },
+  {
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "score": 245,
+   "comments": 109,
+   "hn_url": "https://news.ycombinator.com/item?id=50762625",
+   "controversy": 0.44
+  },
+  {
+   "title": "Wax: A User-Friendly Syntax for WebAssembly",
+   "url": "https://tarides.com/blog/2026-11-26-wax/",
+   "score": 191,
+   "comments": 45,
+   "hn_url": "https://news.ycombinator.com/item?id=50761885",
+   "controversy": 0.24
+  }
+ ],
+ "github": [
+  {
+   "name": "erkamyaman/rust-anything",
+   "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+   "stars": 14091,
+   "created": "2026-11-16T12:10:36Z",
+   "lang": "Rust",
+   "url": "https://github.com/erkamyaman/rust-anything"
+  },
+  {
+   "name": "4lwayz/portwatch-vi",
+   "desc": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+   "stars": 8475,
+   "created": "2026-11-21T23:16:41Z",
+   "lang": "JavaScript",
+   "url": "https://github.com/4lwayz/portwatch-vi"
+  },
+  {
+   "name": "wrong-nebula/forma",
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "stars": 8004,
+   "created": "2026-12-02T18:09:07Z",
+   "lang": "Rust",
+   "url": "https://github.com/wrong-nebula/forma"
+  },
+  {
+   "name": "Hut-hzf/ung220z-tool",
+   "desc": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+   "stars": 7285,
+   "created": "2026-11-15T11:16:46Z",
+   "lang": "Python",
+   "url": "https://github.com/Hut-hzf/ung220z-tool"
+  },
+  {
+   "name": "nvdriver/nvdriver",
+   "desc": null,
+   "stars": 6687,
+   "created": "2026-11-27T20:42:34Z",
+   "lang": "Rust",
+   "url": "https://github.com/nvdriver/nvdriver"
+  },
+  {
+   "name": "EL4CTEO/fast-anything",
+   "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+   "stars": 6499,
+   "created": "2026-11-21T14:40:27Z",
+   "lang": "Rust",
+   "url": "https://github.com/EL4CTEO/fast-anything"
+  },
+  {
+   "name": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "desc": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+   "stars": 6255,
+   "created": "2026-11-16T19:28:29Z",
+   "lang": "C++",
+   "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor"
+  },
+  {
+   "name": "alesha-pro/llm.asm",
+   "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+   "stars": 5869,
+   "created": "2026-11-25T07:28:51Z",
+   "lang": "Assembly",
+   "url": "https://github.com/alesha-pro/llm.asm"
+  },
+  {
+   "name": "AFK-surf/xnulinux",
+   "desc": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+   "stars": 5641,
+   "created": "2026-11-20T10:18:31Z",
+   "lang": "C",
+   "url": "https://github.com/AFK-surf/xnulinux"
+  },
+  {
+   "name": "nexu-io/opengame",
+   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "stars": 5506,
+   "created": "2026-11-25T10:35:45Z",
+   "lang": "TypeScript",
+   "url": "https://github.com/nexu-io/opengame"
+  },
+  {
+   "name": "Reukix/Reloc",
+   "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "stars": 4859,
+   "created": "2026-11-25T17:29:48Z",
+   "lang": "Swift",
+   "url": "https://github.com/Reukix/Reloc"
+  },
+  {
+   "name": "WhiteBr1ck/agy-powertools",
+   "desc": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+   "stars": 4674,
+   "created": "2026-11-16T21:35:31Z",
+   "lang": "JavaScript",
+   "url": "https://github.com/WhiteBr1ck/agy-powertools"
+  },
+  {
+   "name": "gary23w/f-ck_data_brokers",
+   "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "stars": 4586,
+   "created": "2026-11-26T17:53:07Z",
+   "lang": "Python",
+   "url": "https://github.com/gary23w/f-ck_data_brokers"
+  },
+  {
+   "name": "RMvdesi/obsidian-prism",
+   "desc": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+   "stars": 4534,
+   "created": "2026-11-17T02:50:21Z",
+   "lang": "JavaScript",
+   "url": "https://github.com/RMvdesi/obsidian-prism"
+  },
+  {
+   "name": "DeadInternetStudios/100x-engineer-skill",
+   "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "stars": 4299,
+   "created": "2026-11-23T11:06:07Z",
+   "lang": "JavaScript",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+  },
+  {
+   "name": "INK-Q/agy-fast",
+   "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+   "stars": 4030,
+   "created": "2026-11-19T04:58:46Z",
+   "lang": "TypeScript",
+   "url": "https://github.com/INK-Q/agy-fast"
+  },
+  {
+   "name": "pierridotite/mobile-agent-testers",
+   "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+   "stars": 3525,
+   "created": "2026-11-16T19:11:44Z",
+   "lang": "Python",
+   "url": "https://github.com/pierridotite/mobile-agent-testers"
+  },
+  {
+   "name": "mxhm11cr/WSM",
+   "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+   "stars": 3302,
+   "created": "2026-12-02T08:36:55Z",
+   "lang": "C++",
+   "url": "https://github.com/mxhm11cr/WSM"
+  },
+  {
+   "name": "iamajmeena/neonclipping",
+   "desc": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+   "stars": 3278,
+   "created": "2026-11-19T10:00:43Z",
+   "lang": "Python",
+   "url": "https://github.com/iamajmeena/neonclipping"
+  },
+  {
+   "name": "sybil-solutions/inference-optimisation-skill",
+   "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+   "stars": 3229,
+   "created": "2026-11-16T18:40:04Z",
+   "lang": "Python",
+   "url": "https://github.com/sybil-solutions/inference-optimisation-skill"
+  }
+ ],
+ "quotes": {},
+ "fx": {
+  "amount": 1.0,
+  "base": "USD",
+  "date": "2026-12-04",
+  "rates": {
+   "INR": 92.98
+  }
+ },
+ "errors": [
+  {
+   "source": "rss:AP Top",
+   "error": "403 Client Error: Forbidden for url: https://rsshub.app/apnews/topics/apf-topnews"
+  },
+  {
+   "source": "rss:The Print",
+   "error": "unparseable feed: <unknown>:2:0: syntax error"
+  },
+  {
+   "source": "rss:Indian Express",
+   "error": "403 Client Error: Forbidden for url: https://indianexpress.com/section/business/feed/"
+  },
+  {
+   "source": "rss:Business Standard",
+   "error": "403 Client Error: Forbidden for url: https://www.business-standard.com/rss/markets-106.rss"
+  },
+  {
+   "source": "rss:Entrackr",
+   "error": "404 Client Error: Not Found for url: https://entrackr.com/feed/"
+  },
+  {
+   "source": "rss:Moneycontrol",
+   "error": "403 Client Error: Forbidden for url: https://www.moneycontrol.com/rss/business.xml"
+  },
+  {
+   "source": "rss:Import AI",
+   "error": "403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+  },
+  {
+   "source": "rss:Chartbook",
+   "error": "403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
+  },
+  {
+   "source": "reddit:LocalLLaMA",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/LocalLLaMA/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:MachineLearning",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/MachineLearning/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:AI_Agents",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/AI_Agents/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:IndiaInvestments",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/IndiaInvestments/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:india",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/india/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:IndianStreetBets",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/IndianStreetBets/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:investing",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/investing/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:geopolitics",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/geopolitics/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:credibledefense",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/credibledefense/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:ExperiencedDevs",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/ExperiencedDevs/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:AskHistorians",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/AskHistorians/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:hyderabad",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/hyderabad/new.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:indore",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/indore/new.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:developersIndia",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/developersIndia/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "reddit:ValueInvesting",
+   "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/ValueInvesting/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
+  },
+  {
+   "source": "quotes",
+   "error": "ALPHAVANTAGE_KEY not set — skipped"
+  }
+ ]
+}
