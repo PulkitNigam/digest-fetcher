@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-06T04:15:37.118857Z",
+ "generated_utc": "2026-12-07T04:32:54.358488Z",
  "counts": {
   "youtube": 5,
-  "rss": 30,
+  "rss": 33,
   "reddit": 0,
   "hackernews": 25,
   "github": 20,
@@ -18,11 +18,14 @@
   "BBC Business",
   "BBC Technology",
   "BBC World",
+  "Chartbook",
   "ChinaTalk",
   "Deutsche Welle",
   "Hacker News best",
   "Huberman Lab",
+  "Import AI",
   "Inc42",
+  "Indian Express",
   "Interconnects",
   "Latent Space",
   "Livemint",
@@ -46,36 +49,36 @@
  "alive_reddit": [],
  "headlines": {
   "BBC World": [
-   "US military executes Fort Hood attacker by firing squad",
-   "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-   "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-   "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "Hezbollah says it is launching political movement to defend its existence"
+   "Eisenkot says he's ready to form Israeli government",
+   "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "One year on from Bondi Beach shooting, Australia remembers",
+   "New 23-hour-a-day Wall Street trading kicks off in Asia",
+   "New Yorkers march to honour immigrant chef killed in subway attack",
+   "Iran says women can ride motorcycles - but only if they wear a hijab"
   ],
   "BBC Business": [
-   "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "Wall Street to launch all-night share trading",
-   "OECD upgrades UK growth outlook but  says inflation risks remain",
-   "Why people see totally different social media comments"
+   "New 23-hour-a-day Wall Street trading kicks off in Asia",
+   "Will more budget airlines go bankrupt and ticket prices go up?",
+   "Dodging rounds and ditching impulse buys – three ways to save in December",
+   "Business secretary warns against laws to slow AI development",
+   "The powerful figures and detail behind Man City deception - over 958 pages",
+   "India's chipmaking ambitions are taking off, but the real challenge is ahead"
   ],
   "BBC Technology": [
+   "India's chipmaking ambitions are taking off, but the real challenge is ahead",
    "Hits, misses and hidden gems - the games that made 2026",
    "OpenAI and Anthropic say their discovery prompted US encryption warning",
    "Keep AI under human control or risk extinction, Anthropic investor warns",
    "Anthropic investor warns of 'human extinction' threat from AI",
-   "Meet the face behind a viral AI chatbot",
-   "The biggest revelations of Jensen Huang's week in Washington"
+   "Meet the face behind a viral AI chatbot"
   ],
   "Al Jazeera": [
-   "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-   "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-   "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-   "Grenade injures Lebanese security forces during Hezbollah protests",
-   "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-   "Why are Israeli quadcopters dropping cigarettes on Gaza?"
+   "Ecuador arrests former Chilean police major over dictatorship-era murders",
+   "US admits F-16 shot down by ‘friendly fire’",
+   "Hezbollah retreats from airport road on 6th night of Beirut protests",
+   "Search for missing Malaysia Airlines Flight MH370 resumes",
+   "Death toll in central Nigeria village attacks rises to 98",
+   "American detained by Israel, US Embassy refused to help"
   ],
   "The Guardian": [
    "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
@@ -86,60 +89,68 @@
    "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana"
   ],
   "NPR": [
-   "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-   "Young Nigerians going off campus and getting online as social media industry booms",
-   "What you need to know about new White House press secretary Mike Waltz",
-   "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-   "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "Communities in Atlanta are still recovering from the storm that hit Florida's coast"
+   "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+   "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+   "Israeli strike kills Hamas military chief in Gaza",
+   "California could be the first state to require standards for powerful AI models",
+   "​Democratic leader Chuck Schumer to retire at the end of 2028",
+   "Could a new treatment for West Nile and dengue come from… iguanas?"
   ],
   "SCMP China": [
-   "China’s living heritage model praised in wake of Apec soft power cultural boost",
-   "KMT chair Cheng’s post-election checklist: cross-strait policy divide, party leadership",
-   "Old allies, new terms: why the Philippines is caught between Donald Trump and China",
-   "China’s interest in trimaran warships deepens as satellite spots new vessel",
-   "China’s Tianwen-2 probe collects first samples from near-Earth asteroid 2016 HO3",
-   "Chef’s New York subway killing sparks widespread grief and anger on Chinese social media"
+   "Chinese arms makers rebound from corruption probes as global revenues hit record",
+   "China sends mice into orbit for world-first wireless brain experiment",
+   "Ex-public security official Meng Qingfeng, who led Operation Fox Hunt, under investigation",
+   "Diehard desert lichen gene boosts wheat yield by one-third in western China trial",
+   "What will a future China look like?",
+   "China’s upgraded DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says"
   ],
   "Nikkei Asia": [
-   "Shanghai-style rice cakes find fans in Japan after Korean makeover",
-   "Bean-to-bar chocolate booms in New Zealand",
-   "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
-   "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
-   "Japanese sake brewer Dassai targets US heartland with production boost",
-   "Japan's Watami bets on Subway expansion in pivot away from pubs"
+   "Central Asia's online credit boom keeps regulators on toes",
+   "Mitsui Fudosan bets on top-tier hotel to capture demand for luxury stays",
+   "Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers",
+   "Brookfield eyes more deals to manage insurers' assets in Japan, Asia",
+   "Bangladesh businesses delay investment amid uncertainty, weak demand",
+   "Nikon's new chipmaking tools to feature patterning tech from US company"
   ],
   "Deutsche Welle": [
+   "Some scientists have linked tear gas to reproduction issues",
+   "Germany is desperately seeking its fighter jet of the future",
+   "Barrow seeking third term in Gambia's presidential election",
    "Pakistan: 3 foreign nationals among 8 killed in mine attack",
    "Armenia's draft equality law leaves queer citizens skeptical",
-   "'Act now' on AI weapons threat, warns UK spy chief",
-   "Barrow seeking third term in Gambia's presidential election",
-   "US: Trump appoints UN ambassador Mike Waltz as press secretary",
-   "US F-16 fighter jet goes down near Strait of Hormuz"
+   "'Act now' on AI weapons threat, warns UK spy chief"
   ],
   "Livemint": [
-   "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
-   "Best 3 stocks to buy under  ₹100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss",
-   "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-   "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
-   "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
-   "Gold rallies $352 in eight days as Bitcoin tumbles towards $50,000: Can the precious metal hit $5,000 by 2027?"
+   "Gold, silver prices today, 7 December: How may US Fed rate hike affect gold, silver rates in India on MCX? Explained",
+   "Bitcoin price rebounds 7.5% to $47,000 after sharp sell-off; still down 37% in one month | Will  rally continue? Target",
+   "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
+   "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "Weak pricing power remains cement sector’s Achilles heel",
+   "Stock recommendations for 7 December from MarketSmith India"
   ],
   "The Hindu Biz": [
-   "Berkshire Hathaway | The power of compounding",
-   "Industry flags gaps in India’s electronics manufacturing push",
-   "IRDAI imposes ₹3 crore penalty on Cholamandalam MS General Insurance",
-   "Reliance to grow product lineup for Brylcreem, the  hair-styling brand introduced in 1928",
-   "Dr. Reddy’s gets U.S. FDA nod for two biosimilars",
-   "Textile sector sees revival of investments"
+   "Textile Minister calls upon textile machinery manufacturers to go in for joint ventures with foreign companies",
+   "Indian Oil approves projects worth ₹16,649 crore for green ammonia, petrochemicals",
+   "FPIs invest ₹12,733 crore in Indian equities in first four trading days of December",
+   "Bank of America's former India CEO Kaku Nakhate dies",
+   "ITC plans to unlock more value from ₹3,500 cr CPP acquisition",
+   "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister"
+  ],
+  "Indian Express": [
+   "SpiceJet auditors say can’t vouch for airline’s financial health, flag uncertainty over its survival",
+   "‘Inflation not a worry, but have to work on it’: FM Sitharaman",
+   "Banks will have to give little space to gold loan borrowers: FM Sitharaman",
+   "Nirmala Sitharaman urges warring Tata factions to settle differences ‘amicably at the earliest’",
+   "Working on resolving India-UK bulk scotch imports issue: Nirmala Sitharaman",
+   "On India’s AI law agenda: Should foreign firms face additional obligations?"
   ],
   "Inc42": [
-   "Passing The Baton: Top Founder And CEO Exits In 2026",
-   "Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26",
-   "After Tiger Global Ruling, Can Revised Tax Treaty Rules Ease Investor Concerns?",
-   "Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow",
-   "Groww, PhysicsWallah Gain As New-Age Tech Stocks Add $4 Bn In M-Cap This Week",
-   "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More"
+   "Atomberg’s IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr",
+   "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
+   "Travelstack’s FabHotels Vs SaaS Conundrum",
+   "A Year Of Pink Slips: Startups And Global Tech Giants Trim Their Teams In 2026",
+   "The Microdrama Script In 2026, Weekly Funding Rundown & More",
+   "Invest Tech Trackk Raises $8 Mn To Fuel Expansion"
   ],
   "MediaNama": [
    "MediaNama This Week: Top 10 Stories (28 November – 4 December 2026)",
@@ -150,28 +161,28 @@
    "India “has not done anything” on testing AI where it is used, IIT Madras’s Ravindran says at GTS"
   ],
   "TechCrunch": [
-   "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
-   "Jensen Huang does not recall",
-   "Pebble’s $75 ring puts AI agents at your fingertips",
-   "8 more iPhone Duo apps that put its foldable screen to good use"
+   "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+   "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "Done obsessing over Spotify Wrapped? Meet the copycats"
   ],
   "Ars Technica": [
+   "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "Steam's canceled Next Fest leaves indie developers scrambling to survive",
    "US official: China tested a new kind of space weapon nobody else has",
    "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
    "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-   "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-   "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-   "Robo-soldier startup imploding after co-founder firing, missed payrolls"
+   "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt"
   ],
   "The Verge": [
-   "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "Yo, one of the most pointless apps ever, is back",
-   "Fortnite launches its ‘next era’ with a new way to play",
-   "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-   "Hallmark’s PlayStation ornament is a great console replica for just $20"
+   "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+   "Apple could build an App Store for AI agents",
+   "The uncredited father of the CD has died",
+   "YouTube is demonetizing AI music",
+   "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+   "There are too many yearly app recaps"
   ],
   "MIT Tech Review": [
    "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -182,28 +193,36 @@
    "The Download: A renewables power couple and encryption alarm bells"
   ],
   "Hacker News best": [
-   "RSS Still Works",
-   "Anthropic is not living up to its ideals",
-   "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "Mistral Vibe: The coding agent for chonky codebases",
-   "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "Your Attention Costs $100k"
+   "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "Cracking the cryptogram in a Zürich law firm's window",
+   "Making open-source models reliable research assistants for mathematicians",
+   "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "LLM UI smells and how to avoid them"
   ],
   "Simon Willison": [
-   "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
    "datasette-llm 0.2a0",
    "Quoting Joint statement from OpenAI and Anthropic",
    "Quoting Lawrence Lessig",
-   "Talk Python: Hello Python 3.15, now we can use 3.11",
-   "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)"
+   "Talk Python: Hello Python 3.15, now we can use 3.11"
+  ],
+  "Import AI": [
+   "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+   "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+   "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+   "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means"
   ],
   "Latent Space": [
+   "The Case for AI Systems Engineering",
+   "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
    "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
    "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
    "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-   "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-   "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-   "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now"
+   "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!"
   ],
   "Interconnects": [
    "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
@@ -230,12 +249,20 @@
    "Agentic Commerce and Cart Construction"
   ],
   "Noahpinion": [
+   "A requiem for Bitcoin",
    "AI biosecurity: What can we do?",
    "Democrats must reject degrowth",
    "Humanity was hitting a wall before AI came",
    "Why rabbits?",
-   "It’s now or never for permitting reform in Congress",
-   "The coming age of sodium-ion batteries"
+   "It’s now or never for permitting reform in Congress"
+  ],
+  "Chartbook": [
+   "Top Links 1307 The labyrinth of trade. China dominance. Dogs named for comfort food & Vita Nova.",
+   "Top Links 1306 Snubbing Bretton Woods. Betting on gold in Ebola-country. Le carburant des Halles & Renegade Kautsky.",
+   "Top Links 1305 The political economy of England’s higher education exports. Louisiana French & wholesome habits.",
+   "Top Links 1304: Tech sector margins. Karp & Liechtenstein. Hayek and Keynes as firewardens. Caine & the Sex Pistols.",
+   "Top Links 1303 Economic strategy and cotton Linters. How a Dutch billionaire snagged the UK’s fishing quotas & “Possible Love”.",
+   "Top Links 1302 Selling VW to China. Battery explosion. Graduating Laos & a king’s self-portrait."
   ],
   "Net Interest": [
    "Zero Balance",
@@ -262,20 +289,20 @@
    "Mushrooms for the Mind & Immune System | Paul Stamets"
   ],
   "ChinaTalk": [
+   "BookTalk: The Social History of the Machine Gun",
    "Why the US May Never Feel Comfortable Pacing",
    "If US AI slows down, what happens to Chinese AI?",
    "The Indonesians Paid $1 to Open Claude Accounts for Chinese Strangers",
    "Winners from the ChinaTalk Essay Contest!",
-   "The Gunpowder Age",
-   "The Remote Access Rule Buys Six Months of Compute Lead"
+   "The Gunpowder Age"
   ],
   "ScienceDaily": [
    "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+   "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
    "Eagles hunting human-sized baboons could rewrite the story of our evolution",
    "Nearly 10,000 patients reveal what really works for knee arthritis pain",
    "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-   "An extinct human species survived where scientists thought it couldn’t",
-   "Scientists discover fish from the 1800s still swimming in an American river"
+   "An extinct human species survived where scientists thought it couldn’t"
   ],
   "Nature": [
    "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
@@ -291,125 +318,125 @@
   "Two Minute Papers": "Claude’s New Discovery Is Not What You Think",
   "Andrej Karpathy": "How I use LLMs",
   "Fireship": "I tried Amazon's new open-weight model... can it beat China?",
-  "CNN": "Miley Cyrus accepts CNN Hero Legacy Award for Dolly Parton"
+  "CNN": "New White House press secretary says Trump wants a ‘fighter’ in the briefing room"
  },
  "hn_top": [
   {
-   "t": "Owls in Towels",
-   "s": 304,
-   "c": 0.11
-  },
-  {
-   "t": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "s": 977,
-   "c": 0.71
-  },
-  {
-   "t": "The bitter lesson for agent memory",
-   "s": 172,
-   "c": 0.33
-  },
-  {
-   "t": "Open Music Theory",
-   "s": 54,
-   "c": 0.19
-  },
-  {
-   "t": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-   "s": 81,
-   "c": 0.26
-  },
-  {
-   "t": "I gave Claude a $100 drone and some instructions",
-   "s": 85,
-   "c": 0.24
-  },
-  {
-   "t": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-   "s": 32,
-   "c": 1.06
-  },
-  {
-   "t": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "s": 27,
-   "c": 0.04
-  },
-  {
-   "t": "OpenBridge, a modern standard for industrial UIs",
-   "s": 225,
-   "c": 0.18
-  },
-  {
-   "t": "Your Attention Costs $100k",
-   "s": 1091,
+   "t": "Anonymous Lean proof of resolution of singularities",
+   "s": 187,
    "c": 0.42
   },
   {
-   "t": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-   "s": 19,
+   "t": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+   "s": 53,
+   "c": 0.23
+  },
+  {
+   "t": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+   "s": 44,
+   "c": 0.16
+  },
+  {
+   "t": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "s": 38,
+   "c": 0.55
+  },
+  {
+   "t": "Making open-source models reliable research assistants for mathematicians",
+   "s": 825,
+   "c": 0.36
+  },
+  {
+   "t": "Hardware design rules you should never break",
+   "s": 23,
+   "c": 0.13
+  },
+  {
+   "t": "FreeCAD 26.3 released, moving to three releases a year",
+   "s": 10,
    "c": 0.0
   },
   {
-   "t": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "s": 581,
-   "c": 0.5
+   "t": "NSA weighing restrictions on AI-powered cryptography work",
+   "s": 222,
+   "c": 0.91
   },
   {
-   "t": "Mistral Vibe: The coding agent for chonky codebases",
-   "s": 351,
+   "t": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+   "s": 135,
+   "c": 0.29
+  },
+  {
+   "t": "Cracking the cryptogram in a Zürich law firm's window",
+   "s": 460,
+   "c": 0.17
+  },
+  {
+   "t": "I randomly started caring about coconut water",
+   "s": 381,
+   "c": 0.66
+  },
+  {
+   "t": "LLM UI smells and how to avoid them",
+   "s": 842,
    "c": 0.35
   },
   {
-   "t": "The need for at least a third mobile OS option",
-   "s": 162,
-   "c": 0.75
+   "t": "The Arraylist That Never Moves",
+   "s": 17,
+   "c": 0.18
   },
   {
-   "t": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-   "s": 188,
-   "c": 0.16
+   "t": "Show HN: German Enigma Machine Walkthrough",
+   "s": 94,
+   "c": 0.1
+  },
+  {
+   "t": "Style in body is now valid HTML",
+   "s": 51,
+   "c": 0.45
   }
  ],
  "github_top": [
   {
-   "n": "erkamyaman/rust-anything",
-   "s": 14437
-  },
-  {
    "n": "wrong-nebula/forma",
-   "s": 10040
+   "s": 11503
   },
   {
    "n": "4lwayz/portwatch-vi",
-   "s": 8578
+   "s": 8701
   },
   {
    "n": "nvdriver/nvdriver",
-   "s": 7099
+   "s": 7375
   },
   {
    "n": "EL4CTEO/fast-anything",
-   "s": 6685
-  },
-  {
-   "n": "krisgfx9/Wireless-Device-Battery-Monitor",
-   "s": 6328
+   "s": 6840
   },
   {
    "n": "alesha-pro/llm.asm",
-   "s": 6156
+   "s": 6428
   },
   {
-   "n": "AFK-surf/xnulinux",
-   "s": 5732
+   "n": "larpcity/larp",
+   "s": 6401
   },
   {
    "n": "nexu-io/opengame",
-   "s": 5671
+   "s": 5871
+  },
+  {
+   "n": "AFK-surf/xnulinux",
+   "s": 5840
   },
   {
    "n": "Reukix/Reloc",
-   "s": 4925
+   "s": 4999
+  },
+  {
+   "n": "DeadInternetStudios/100x-engineer-skill",
+   "s": 4893
   }
  ],
  "quotes": {},
@@ -423,10 +450,6 @@
    "error": "unparseable feed: <unknown>:2:0: syntax error"
   },
   {
-   "source": "rss:Indian Express",
-   "error": "403 Client Error: Forbidden for url: https://indianexpress.com/section/business/feed/"
-  },
-  {
    "source": "rss:Business Standard",
    "error": "403 Client Error: Forbidden for url: https://www.business-standard.com/rss/markets-106.rss"
   },
@@ -437,14 +460,6 @@
   {
    "source": "rss:Moneycontrol",
    "error": "403 Client Error: Forbidden for url: https://www.moneycontrol.com/rss/business.xml"
-  },
-  {
-   "source": "rss:Import AI",
-   "error": "403 Client Error: Forbidden for url: https://importai.substack.com/feed"
-  },
-  {
-   "source": "rss:Chartbook",
-   "error": "403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
   },
   {
    "source": "reddit:LocalLLaMA",
