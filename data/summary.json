@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-11T12:17:28.201153Z",
+ "generated_utc": "2026-12-12T12:26:53.623785Z",
  "counts": {
   "youtube": 5,
-  "rss": 30,
+  "rss": 33,
   "reddit": 0,
   "hackernews": 25,
   "github": 20,
   "quotes": 0
  },
  "fx": {
-  "INR": 92.78
+  "INR": 92.42
  },
  "alive_rss": [
   "AI Snake Oil",
@@ -18,11 +18,14 @@
   "BBC Business",
   "BBC Technology",
   "BBC World",
+  "Chartbook",
   "ChinaTalk",
   "Deutsche Welle",
   "Hacker News best",
   "Huberman Lab",
+  "Import AI",
   "Inc42",
+  "Indian Express",
   "Interconnects",
   "Latent Space",
   "Livemint",
@@ -46,172 +49,188 @@
  "alive_reddit": [],
  "headlines": {
   "BBC World": [
-   "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-   "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-   "India-Bangladesh water treaty set to expire with no deal in sight",
-   "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-   "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-   "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales"
+   "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "Napoleon sword sells for €3.16m but must remain permanently in France"
   ],
   "BBC Business": [
+   "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "Jensen Huang was unsure if he had security clearance. How is that possible?",
    "UK economy stalls in October but overall growth robust",
    "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
    "From Christmas parties to leaving dos: Should you always go to work socials?",
    "Why packaging is becoming collectable"
   ],
   "BBC Technology": [
-   "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "Jensen Huang was unsure if he had security clearance. How is that possible?",
    "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-   "Who is Time Person of The Year Dario Amodei?",
-   "Why packaging is becoming collectable",
-   "AI firms want Australia to change copyright laws - artists are crying foul",
-   "ChatGPT spots man is having stroke in chat about tech support"
+   "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+   "Acorn Computers co-founder Chris Curry dies aged 80",
+   "Oil price falls to lowest since August on US-Iran war peace hopes"
   ],
   "Al Jazeera": [
-   "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
-   "Sections of huge medieval church are unearthed in Sudan",
-   "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-   "In Gaza, I dream of tomatoes and baby clothes",
-   "Russian strikes kill at least 16, target key infrastructure across Ukraine",
-   "Reframing Morocco: Fatna’s Story"
+   "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+   "The daily struggle of Sudanese families to access safe drinking water",
+   "Exiled Catalan separatist leader returns to Spain",
+   "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
+   "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+   "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain"
   ],
   "The Guardian": [
+   "Eritrea condemns UK’s visa ban after clash over migrant returns",
    "Home Office bans all Eritreans from visiting UK in unprecedented move",
    "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-   "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
    "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-   "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+   "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
    "US shipped more than half a billion in cash to Venezuela after Maduro seizure"
   ],
   "NPR": [
-   "Will this law lower your electricity bill?",
-   "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-   "Life-changing advice from NPR's most popular self-help stories of 2026",
-   "Can the lessons of 1929 help us avert another economic crisis?",
-   "Trump administration turns to AI to screen civil rights complaints",
-   "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself"
+   "Data centers are eyesores. Better design could help more than just their looks",
+   "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+   "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+   "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+   "What we know about the Milwaukee Islamic center shooting",
+   "For nine days, millions of Americans have been locked out of their retirement accounts"
   ],
   "SCMP China": [
-   "Zhuhai air show: CASIC offers full coastal defence package – from space to missiles",
-   "Top materials chemist Dai Liming joins elite university in China from Australia",
-   "Pacific power play? China gifts drones to Tonga police days after Japan FM’s visit",
-   "Chinese leader Xi Jinping to set out stance on economic growth at Miami G20 summit",
-   "China urges Europe to negotiate over trade as France warns of ‘unsustainable’ deficit",
-   "‘Historical necessity’: China joins ranks of WTO countries in 2001 – SCMP archive"
+   "China’s first dynasty rose from a climate shock that toppled ancient civilisations",
+   "Why first footage of No 3 catapult launch marks key milestone for China’s Fujian carrier",
+   "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+   "China and Britain hold diplomatic and military talks as ties thaw ahead of G20",
+   "Why Niger is targeting China’s CNPC with sanctions in US$5 billion oil stand-off",
+   "From deep space to the deep seas, how China is exploring new diplomatic frontiers"
   ],
   "Nikkei Asia": [
-   "Japan Tobacco to make takeover bid for Imperial Brands with Marlboro owner",
-   "India's tech hub courts Japanese chip investment at Semicon event",
-   "Indonesia's top assembly names Agriculture Minister Sulaiman as new VP",
-   "Changi Airport data breach raises risks beyond flight operations",
-   "I was wrong: Japan now needs nuclear-powered submarines",
-   "Itochu-led Japan group to buy Singapore shipper, eyeing ammonia"
+   "US-China AI safety talks falter under fresh chip export curbs",
+   "Hong Kong activist investor files $2.7bn suit against ex-Nidec executives",
+   "Takaichi's use of conspiracy YouTuber raises questions over democracy",
+   "BYD's Racco struggles to break into Japan's EV market",
+   "Viral Chinese app lets users crowdsource opinions on impulse buys",
+   "Five day trips from Kyoto to escape the crowds"
   ],
   "Deutsche Welle": [
-   "What is a US government shutdown?",
-   "Ursula von der Leyen rules out third term as EU chief",
-   "Can India's rare earth industry challenge China's dominance?",
-   "How China's WTO membership changed global trade forever",
-   "EU reaches key agreement on digital euro",
-   "Nvidia chief Jensen Huang's salary slashed to $1"
+   "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+   "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
+   "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+   "How Indian migration patterns are shaped by gender",
+   "How strong is Hamas in Gaza after years of war?",
+   "Myanmar genocide ruling exposes limits of international law"
   ],
   "Livemint": [
-   "Did you buy Vedanta shares for dividend income? Chairman Anil Agarwal says always want my company to be dividend-paying",
-   "Norges, IFC and others queue up for Svatantra Microfin’s  ₹650-crore anchor book",
-   "Silver price crashes 64% from record high! Will 2026 be worst year for white metal since 1981? Experts' views, target",
-   "93% rally in 2026 so far! Navin Fluorine International announces stock split | Check ratio, record date, other details",
-   "Defence stocks to buy: HAL, BEL, Mazagon Dock, Astra Microwave - Antique Broking lists 4 shares for up to 42% returns",
-   "IPO-bound PhonePe's lending business grows 143% to  ₹901 crore in H1 FY27: How lending emerged as a new growth engine?"
+   "OYO IPO: Siddharth Malhotra to Ashish Kacholia - Check star-studded investor club backing Ritesh Agarwal-led PRISM",
+   "Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels",
+   "After 58% wealth erosion in 2026 YTD: BofA Securities downgrades PI Industries | Check share price target, rationale",
+   "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
+   "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
+   "Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech"
   ],
   "The Hindu Biz": [
-   "Why are multinationals selling their India GCCs to IT service companies? | Explained",
-   "Rupee rises by 28 paise to 92.45 against US dollar on softer crude oil prices",
-   "India’s spirit of entrepreneurship soars as Gen Z drives 383% surge in new founders: LinkedIn",
-   "Digital disruption knocks on the door of India’s $100-bn home services market: Redseer",
-   "Tata Sons submits listing plan schedule to RBI, says will comply with directive in 180 days post AGM nod",
-   "India’s voice AI market set to touch ₹7,000 crore by 2030: Everest Group"
+   "What was behind the 13-year long RIL’s dispute with ONGC at KG Basin? | Explained",
+   "Women own just 15.8% of food enterprises in India, says study",
+   "India-Australia trade surges, but investment ties offer bigger opportunity: Philip Green",
+   "In Bihar, everyone feels the pinch of inflation",
+   "SEBI probes SpiceJet as airline fights for survival",
+   "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity"
+  ],
+  "Indian Express": [
+   "European aircraft manufacturer ATR wants to make planes in India, seeks regional aviation policy push",
+   "Tata Sons writes to RBI, says listing plan subject to shareholders’ approval",
+   "Government eases SIM-binding mandate amid pushback",
+   "India, UK working to resolve bulk Scotch dispute soon: Official",
+   "TVS assets case: Venu, Sudarshan decline mediation in Lakshmi Venu’s partition suit",
+   "Railways to bring piped gas to 3 lakh staff quarters after West Asia war scare"
   ],
   "Inc42": [
-   "Sachin Bansal Challenges Fresh ED Notice Over Flipkart’s Myntra Acquisition",
-   "[Update] Atomberg’s IPO Oversubscribed 2X On Day 1",
-   "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
-   "Fibe IPO Subscribed 33% On Day 2 So Far, QIB Quota Fully Booked",
-   "PRISM IPO: Issue Subscribed 20% On Day 1 So Far",
-   "InCred IPO Subscribed 1.12X On Final Day So Far, QIBs Lead Demand"
+   "Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing",
+   "Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed",
+   "InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues",
+   "Founders, Feuds And Fallout: Startup Controversies That Defined 2026",
+   "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
+   "Meesho’s Year Of New Tricks"
   ],
   "MediaNama": [
+   "MediaNama This Week: Top 10 Stories (5 December – 11 December 2026)",
+   "BookMyShow raises Rs 350 cr from KKR’s Broadway Asia at $662 mn valuation",
    "Explained: Where industry bodies agree and differ on TRAI’s draft telecom AI guidelines",
    "I4C arrests 49 across eight states over fake Android APK apps",
    "Watch: How Zoho’s Arattai has implemented DoT’s SIM binding mandate",
-   "Explained: What RBI’s voluntary AI guidance says about agentic AI, human oversight and customer protection",
-   "CERT-In flags vulnerabilities on Navi’s web portal ahead of IPO",
-   "DoT softens SIM binding only for existing users, directs graded implementation"
+   "Explained: What RBI’s voluntary AI guidance says about agentic AI, human oversight and customer protection"
   ],
   "TechCrunch": [
-   "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-   "Nvidia’s stock gives back its Huang bump entirely",
-   "It shouldn’t be this easy to launch an online smear campaign",
-   "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-   "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman"
+   "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+   "Threads gets its own version of Instagram’s ‘Close Friends’",
+   "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "Sex, drugs, and security clearances: The trouble with nationalizing AI"
   ],
   "Ars Technica": [
-   "The passport data of world leaders was exposed by flaws in border systems",
-   "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-   "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-   "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-   "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-   "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser"
+   "For sale: Custom space program, ready to launch",
+   "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+   "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+   "Discord is ditching Electron for a new Rust-based client",
+   "Ars is looking to hire a senior AI reporter—apply if that's you!",
+   "VMware now requires “entitlement-verified logins” to access support articles"
   ],
   "The Verge": [
-   "2026 was a year for the film nerds",
-   "After outcry, Chamberlain decides it doesn’t own your data",
-   "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-   "Fallout season 3 streams in the summer",
-   "The next BioShock is a new shooter called Memento Mori",
-   "The Game Awards 2026: All the biggest news and trailers"
+   "AI fan films have none of their low-budget predecessors’ human charm",
+   "Google’s SynthID Detector is checking for C2PA metadata now",
+   "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+   "Matic is making a robot with arms",
+   "The Verge’s 2026 holiday gift guide",
+   "Resident Evil Requiem is half off for the first time for a few more hours"
   ],
   "MIT Tech Review": [
+   "Why dim software factories are the way forward",
+   "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
    "Four not-quite-breakthroughs that will shape 2027",
    "AI is infiltrating IVF. We don’t know if it’s actually helping.",
    "The Download: An AI doomsday forecast and the end of gas stations",
-   "The EV transition is coming. What happens to gas stations?",
-   "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-   "A landmark report forecast AI doom by 2030. We checked if it’s on track"
+   "The EV transition is coming. What happens to gas stations?"
   ],
   "Hacker News best": [
-   "Is your son an open source AI hacker?",
-   "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "Bring back netbooks please",
-   "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
-   "GitLab pushes a prompt injection to every instance",
-   "Attention really is all you need"
+   "Portable Markdown – A PDF Alternative",
+   "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "IBM banning communications about HashiCorp incident",
+   "GPT-6.3 Astra",
+   "Jank is being renamed to ClojureNative",
+   "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead"
   ],
   "Simon Willison": [
+   "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "GPT-6.3 Astra",
+   "datasette-graphql 3.2a0",
    "Unpatched critical vulnerabilities in orjson",
    "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-   "sqlite-utils 4.3",
-   "Quoting Claude Model 4",
-   "PSF Fundraiser campaign for 2026",
-   "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
+   "sqlite-utils 4.3"
+  ],
+  "Import AI": [
+   "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+   "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+   "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4"
   ],
   "Latent Space": [
+   "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "[AINews] TRACE Act tracks Open Weights Downloads",
    "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
    "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
    "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-   "[AINews] Nano Banana 3: Editability is All You Need",
-   "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-   "How Web Time Travel Helps Post-Train Models in Forecasting"
+   "[AINews] Nano Banana 3: Editability is All You Need"
   ],
   "Interconnects": [
+   "Advice for new people in ML",
    "RSI's human factors",
    "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
    "My recent talks on the state of post-training & open models",
    "Open-source AI without Jensen",
-   "How big is the open model economy today?",
-   "Was I wrong about open models & cyber risks?"
+   "How big is the open model economy today?"
   ],
   "AI Snake Oil": [
    "Management consulting is not a thin wrapper on intelligence",
@@ -222,12 +241,12 @@
    "AI existential risk probabilities are (still) too unreliable to inform policy"
   ],
   "Stratechery": [
+   "2026.50: Apple, Apps, and AI",
    "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
    "An Interview With Mark Gurman About Covering Apple’s Past and Future",
    "iOS and AI, The App Inversion, AI Abstraction",
    "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-   "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-   "2026.49: Agent Questions"
+   "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization"
   ],
   "Noahpinion": [
    "Roundup #92: China, India, and more",
@@ -236,6 +255,14 @@
    "AI biosecurity: What can we do?",
    "Democrats must reject degrowth",
    "Humanity was hitting a wall before AI came"
+  ],
+  "Chartbook": [
+   "Top Links 1313 Dollar-stock market correlation. Big tech cash burn. The end of Ford in Germany & Herzog on Penguins.",
+   "Top Links 1312 Don’t count on oil prices. L’affaire Jensen. The analytical crisis of modern war & RIP Hannes Heer.",
+   "Top Links 1311 China’s Red Ink. Oracle bonds too big to fail. Max Weber in Silicon Valley & Evelyn Waugh.",
+   "Top Links 1310 Insurers in AI. CATL profit squeeze. Born Slippy & cruel optimism.",
+   "Introducing Surplus Media - Soft Launch December 8 2026",
+   "Top Links 1309 Buffett’s billions. Rupee sell off. Cheap pork & mammal heartbeats."
   ],
   "Net Interest": [
    "Zero Balance",
@@ -270,146 +297,146 @@
    "BookTalk: The Social History of the Machine Gun"
   ],
   "ScienceDaily": [
+   "Earth may owe its existence to giant magnetic storms on dying stars",
+   "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+   "Cannabis may be ruining your sleep without you even realizing it",
    "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-   "Our obsession with perfect sleep may be what’s keeping us awake",
-   "Astronomers discover the first known “disappearing planet”",
-   "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-   "A popular superfood could help fight vitamin B12 deficiency",
-   "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench"
+   "AI beats humans at creative writing but has one surprising weakness",
+   "Our obsession with perfect sleep may be what’s keeping us awake"
   ],
   "Nature": [
-   "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-   "The last famous astronaut",
-   "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-   "The maggot makes the Malbec",
-   "How to spot a sham scientific society — and protect your reputation",
-   "I work with an astronaut on Earth-bound research — perhaps you could, too"
+   "US lawmakers block controversial White House science overhaul",
+   "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+   "How humpback whales beat the heat in tropical waters",
+   "Briefing Chat: Live from the world’s biggest AI conference",
+   "Surge in delayed grant renewals at NIH linked to political screening",
+   "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes"
   ]
  },
  "youtube_latest": {
   "Veritasium": "What produces most of the oxygen on Earth?",
   "Two Minute Papers": "NVIDIA's AI Just Made Game Physics Insanely Fast",
   "Andrej Karpathy": "How I use LLMs",
-  "Fireship": "Anthropic's mathematician is hiding his work from OpenAI...",
-  "CNN": "Homeowner battles neighbors' association over 100,000-light Christmas display"
+  "Fireship": "The company that guards your secrets just lost its own...",
+  "CNN": "The mystery of Mount Everest’s ‘Green Boots’ | Meanwhile in Asia"
  },
  "hn_top": [
   {
-   "t": "Is your son an open source AI hacker?",
-   "s": 567,
-   "c": 0.2
+   "t": "Search smuggling: AI rigs its research to prove its point",
+   "s": 201,
+   "c": 0.29
   },
   {
-   "t": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-   "s": 99,
-   "c": 0.42
-  },
-  {
-   "t": "DeepSeek weighs $250B IPO, filing by February",
-   "s": 151,
-   "c": 1.99
-  },
-  {
-   "t": "Compromising Global Passport, Visa and Immigration Systems",
-   "s": 89,
-   "c": 0.25
-  },
-  {
-   "t": "I'm Back to Daily-Driving a BlackBerry Kind Of",
-   "s": 22,
-   "c": 0.09
-  },
-  {
-   "t": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-   "s": 270,
-   "c": 0.63
-  },
-  {
-   "t": "GitLab pushes a prompt injection to every instance",
-   "s": 673,
+   "t": "GPT-6.3 Astra",
+   "s": 1512,
    "c": 0.55
   },
   {
-   "t": "Evangelion UI",
-   "s": 817,
-   "c": 0.18
+   "t": "Notes on the TRACE Act",
+   "s": 157,
+   "c": 0.34
   },
   {
-   "t": "Bring back netbooks please",
-   "s": 457,
-   "c": 0.97
+   "t": "Show HN: Building a Peer to Peer \"Internet\"",
+   "s": 17,
+   "c": 0.24
   },
   {
-   "t": "Pretraining data can play a large role in misalignment",
-   "s": 196,
-   "c": 0.76
+   "t": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+   "s": 17,
+   "c": 0.41
   },
   {
-   "t": "How to Make Real Pixel Art Games with AI",
-   "s": 168,
-   "c": 0.49
+   "t": "How Diplomats See the World",
+   "s": 315,
+   "c": 0.23
   },
   {
-   "t": "Attention really is all you need",
-   "s": 648,
-   "c": 0.33
+   "t": "Cosmopolitan v5.0",
+   "s": 322,
+   "c": 0.24
   },
   {
-   "t": "OpenFace – a permanent archive for open-source AI models",
-   "s": 21,
-   "c": 0.0
+   "t": "Show HN: I built a retro game console for my kids",
+   "s": 284,
+   "c": 0.23
   },
   {
-   "t": "Tensordyne is making AI more efficient using logarithms",
-   "s": 22,
-   "c": 0.18
+   "t": "Portable Markdown – A PDF Alternative",
+   "s": 440,
+   "c": 0.45
   },
   {
-   "t": "Gemini Transcribe 1",
-   "s": 534,
+   "t": "Detecting unreported random number generation in scientific papers",
+   "s": 354,
+   "c": 0.24
+  },
+  {
+   "t": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+   "s": 14,
+   "c": 0.5
+  },
+  {
+   "t": "Continual Learning with Symbolic World Models",
+   "s": 20,
+   "c": 0.1
+  },
+  {
+   "t": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+   "s": 143,
+   "c": 0.96
+  },
+  {
+   "t": "Jank is being renamed to ClojureNative",
+   "s": 390,
+   "c": 0.19
+  },
+  {
+   "t": "Managing Ubuntu Desktops \"As Code\"",
+   "s": 47,
    "c": 0.53
   }
  ],
  "github_top": [
   {
    "n": "wrong-nebula/sculta",
-   "s": 17995
+   "s": 18841
   },
   {
    "n": "larpcity/larp",
-   "s": 15864
-  },
-  {
-   "n": "4lwayz/portwatch-vi",
-   "s": 9142
-  },
-  {
-   "n": "nvdriver/nvdriver",
-   "s": 7996
-  },
-  {
-   "n": "EL4CTEO/fast-anything",
-   "s": 7249
-  },
-  {
-   "n": "mxhm11cr/WSM",
-   "s": 7039
-  },
-  {
-   "n": "alesha-pro/llm.asm",
-   "s": 7030
-  },
-  {
-   "n": "nexu-io/opengame",
-   "s": 6680
+   "s": 16319
   },
   {
    "n": "tiann/iDroid",
-   "s": 6657
+   "s": 9214
+  },
+  {
+   "n": "nvdriver/nvdriver",
+   "s": 8166
+  },
+  {
+   "n": "mxhm11cr/WSM",
+   "s": 7158
+  },
+  {
+   "n": "alesha-pro/llm.asm",
+   "s": 7090
+  },
+  {
+   "n": "nexu-io/opengame",
+   "s": 6750
+  },
+  {
+   "n": "HKUDS/Game-Anything",
+   "s": 6368
   },
   {
    "n": "DeadInternetStudios/100x-engineer-skill",
-   "s": 6130
+   "s": 6305
+  },
+  {
+   "n": "51bodila/all-uncensored-ai",
+   "s": 5462
   }
  ],
  "quotes": {},
@@ -420,11 +447,7 @@
   },
   {
    "source": "rss:The Print",
-   "error": "unparseable feed: <unknown>:18:10: mismatched tag"
-  },
-  {
-   "source": "rss:Indian Express",
-   "error": "403 Client Error: Forbidden for url: https://indianexpress.com/section/business/feed/"
+   "error": "unparseable feed: <unknown>:2:0: syntax error"
   },
   {
    "source": "rss:Business Standard",
@@ -437,14 +460,6 @@
   {
    "source": "rss:Moneycontrol",
    "error": "403 Client Error: Forbidden for url: https://www.moneycontrol.com/rss/business.xml"
-  },
-  {
-   "source": "rss:Import AI",
-   "error": "403 Client Error: Forbidden for url: https://importai.substack.com/feed"
-  },
-  {
-   "source": "rss:Chartbook",
-   "error": "403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
   },
   {
    "source": "reddit:LocalLLaMA",
