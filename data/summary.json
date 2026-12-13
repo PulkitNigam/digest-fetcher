@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-12T12:26:53.623785Z",
+ "generated_utc": "2026-12-13T10:14:44.185383Z",
  "counts": {
   "youtube": 5,
-  "rss": 33,
+  "rss": 30,
   "reddit": 0,
   "hackernews": 25,
   "github": 20,
@@ -18,14 +18,11 @@
   "BBC Business",
   "BBC Technology",
   "BBC World",
-  "Chartbook",
   "ChinaTalk",
   "Deutsche Welle",
   "Hacker News best",
   "Huberman Lab",
-  "Import AI",
   "Inc42",
-  "Indian Express",
   "Interconnects",
   "Latent Space",
   "Livemint",
@@ -49,19 +46,19 @@
  "alive_reddit": [],
  "headlines": {
   "BBC World": [
-   "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-   "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-   "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-   "Gotye sues Doechii over sample from Somebody That I Used To Know",
-   "Napoleon sword sells for €3.16m but must remain permanently in France"
+   "Volunteers give mattresses and food to those displaced by Serbian blast",
+   "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "500 applications and no luck: A top student's battle to find a job in China",
+   "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+   "Escaped tiger recaptured alive in India after a week on loose"
   ],
   "BBC Business": [
+   "Palace warning over Andrew bankers' North Korea links",
+   "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "How to keep your parcels safe from thieves ahead of Christmas",
    "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "UK economy stalls in October but overall growth robust",
-   "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "From Christmas parties to leaving dos: Should you always go to work socials?",
    "Why packaging is becoming collectable"
   ],
   "BBC Technology": [
@@ -73,12 +70,12 @@
    "Oil price falls to lowest since August on US-Iran war peace hopes"
   ],
   "Al Jazeera": [
-   "Russia, Ukraine agree holiday ceasefire: Will it hold?",
-   "The daily struggle of Sudanese families to access safe drinking water",
-   "Exiled Catalan separatist leader returns to Spain",
-   "‘Why have they cut aid?’ Hungry Yemenis struggle to feed families amid war",
-   "Catalan separatist Puigdemont returns to Spain after nine years of exile",
-   "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain"
+   "Australia’s Carey and Cummins dig in to draw ‘tough’ first New Zealand Test",
+   "Australia’s Mitch Marsh quits lengthy IPL to play five-week PSL instead",
+   "Photos: Drought and war leave Darfur struggling for survival",
+   "Teen female driver targeting Formula 1 history",
+   "US’s Vance tells CEOs that ‘era of globalism is over’",
+   "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion"
   ],
   "The Guardian": [
    "Eritrea condemns UK’s visa ban after clash over migrant returns",
@@ -89,68 +86,60 @@
    "US shipped more than half a billion in cash to Venezuela after Maduro seizure"
   ],
   "NPR": [
-   "Data centers are eyesores. Better design could help more than just their looks",
-   "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-   "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-   "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-   "What we know about the Milwaukee Islamic center shooting",
-   "For nine days, millions of Americans have been locked out of their retirement accounts"
+   "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+   "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+   "He went to buy a couch; that's when he found out he could be sent back to prison",
+   "New law bans Japanese princess from becoming empress, prompting protests",
+   "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+   "How poetry can help you when you have a beauty emergency"
   ],
   "SCMP China": [
-   "China’s first dynasty rose from a climate shock that toppled ancient civilisations",
-   "Why first footage of No 3 catapult launch marks key milestone for China’s Fujian carrier",
-   "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
-   "China and Britain hold diplomatic and military talks as ties thaw ahead of G20",
-   "Why Niger is targeting China’s CNPC with sanctions in US$5 billion oil stand-off",
-   "From deep space to the deep seas, how China is exploring new diplomatic frontiers"
+   "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
+   "China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary",
+   "Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems",
+   "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
+   "Why African students are choosing China for degrees – but not for jobs",
+   "‘Globalism is over’, Vance says as vice-president sets tone for US hosting G20"
   ],
   "Nikkei Asia": [
-   "US-China AI safety talks falter under fresh chip export curbs",
-   "Hong Kong activist investor files $2.7bn suit against ex-Nidec executives",
-   "Takaichi's use of conspiracy YouTuber raises questions over democracy",
-   "BYD's Racco struggles to break into Japan's EV market",
-   "Viral Chinese app lets users crowdsource opinions on impulse buys",
-   "Five day trips from Kyoto to escape the crowds"
+   "Asia's policy rate decisions, G20 in Miami, Sara Duterte's verdict",
+   "US, China each have an Achilles' heel in the race to dominate AI",
+   "Pakistan seeks Africa-style zero-tariff with China; experts skeptical",
+   "Footloose in Chennai: A tour of my hometown",
+   "Yotel seeks further growth in Asia with its small but stylish rooms",
+   "Mazda touts climate push with toy car made from captured carbon"
   ],
   "Deutsche Welle": [
-   "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-   "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
-   "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-   "How Indian migration patterns are shaped by gender",
-   "How strong is Hamas in Gaza after years of war?",
-   "Myanmar genocide ruling exposes limits of international law"
+   "HAYI terror group, active in Europe, believed to be linked to Iran",
+   "Ukrainian steel town in dire straits as Russia's war grinds on",
+   "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+   "Serbia: Is the Balkans' arms powerhouse in trouble?",
+   "Why Indian men and women migrate to different places",
+   "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat"
   ],
   "Livemint": [
-   "OYO IPO: Siddharth Malhotra to Ashish Kacholia - Check star-studded investor club backing Ritesh Agarwal-led PRISM",
-   "Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels",
-   "After 58% wealth erosion in 2026 YTD: BofA Securities downgrades PI Industries | Check share price target, rationale",
-   "Airtel, SBI, ICICI Bank, L&amp;T to Sun Pharma: 10 stocks that turned into biggest wealth creators over five years",
-   "Stocks to buy: Sudarshan Chemical, ITC Hotels, SBI, more - ICICI Direct picks 9 shares with up to 27% potential gains",
-   "Dividend growth streak: Six stocks that raised DPS for 3 years in row - ITC, Wipro, NMDC, PFC to CyberTech"
+   "Bought gold at its peak in 2026? History shows how long you may have to wait for gold prices to reclaim record highs",
+   "Electromech's data-centre bet faces a test as it prepares for IPO",
+   "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+   "Rising dollar, 5% US bond yields challenge FPI flows: Can India's earnings growth keep foreign investors interested?",
+   "REC vs PFC vs NMDC: Which PSU dividend stock has delivered the biggest yield jump?",
+   "Bonus shares bonanza: Ranbir Kapoor's Ramayana producer to give extra shares - 100% return in 3 years - Do you own it?"
   ],
   "The Hindu Biz": [
+   "Russian crude imports plunge 41% in value; Jamnagar's fuel exports to Europe hit post-ban high",
    "What was behind the 13-year long RIL’s dispute with ONGC at KG Basin? | Explained",
-   "Women own just 15.8% of food enterprises in India, says study",
-   "India-Australia trade surges, but investment ties offer bigger opportunity: Philip Green",
-   "In Bihar, everyone feels the pinch of inflation",
-   "SEBI probes SpiceJet as airline fights for survival",
-   "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity"
-  ],
-  "Indian Express": [
-   "European aircraft manufacturer ATR wants to make planes in India, seeks regional aviation policy push",
-   "Tata Sons writes to RBI, says listing plan subject to shareholders’ approval",
-   "Government eases SIM-binding mandate amid pushback",
-   "India, UK working to resolve bulk Scotch dispute soon: Official",
-   "TVS assets case: Venu, Sudarshan decline mediation in Lakshmi Venu’s partition suit",
-   "Railways to bring piped gas to 3 lakh staff quarters after West Asia war scare"
+   "Hospitalisation cover expands, but routine healthcare remains unaffordable for many",
+   "It is a done deal: Goyal on conclusion of India-Canada trade pact",
+   "In a first, 2 Alang yards approved for inclusion on European recycling list",
+   "BPCL targets 3 lakh D-PNG connections under PNG 3.0"
   ],
   "Inc42": [
-   "Inside IPO-Bound Navi’s Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listing",
-   "Now, Cybersecurity Breach Hits Nazara Owned Learning App Kiddopia; User Data Exposed",
-   "InsuranceDekho Invokes Arbitration Against Go Digit, Seeks ₹204 Cr In Dues",
-   "Founders, Feuds And Fallout: Startup Controversies That Defined 2026",
-   "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
-   "Meesho’s Year Of New Tricks"
+   "Can FirstClub Beat The Quick Commerce Money Trap?",
+   "Indian Startup IPO Tracker 2026",
+   "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
+   "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
+   "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
+   "Marriott Invests ₹50 Cr In OYO Parent PRISM’s IPO"
   ],
   "MediaNama": [
    "MediaNama This Week: Top 10 Stories (5 December – 11 December 2026)",
@@ -161,12 +150,12 @@
    "Explained: What RBI’s voluntary AI guidance says about agentic AI, human oversight and customer protection"
   ],
   "TechCrunch": [
-   "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-   "Threads gets its own version of Instagram’s ‘Close Friends’",
-   "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "Sex, drugs, and security clearances: The trouble with nationalizing AI"
+   "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+   "Google may have paused its work with data labeling startup Mercor",
+   "Done obsessing over Spotify Wrapped? Meet the copycats",
+   "Can Rivian’s adventurous spirit survive the robotaxi era?",
+   "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "OpenAI reportedly sees major revenue slowdown"
   ],
   "Ars Technica": [
    "For sale: Custom space program, ready to launch",
@@ -177,12 +166,12 @@
    "VMware now requires “entitlement-verified logins” to access support articles"
   ],
   "The Verge": [
-   "AI fan films have none of their low-budget predecessors’ human charm",
-   "Google’s SynthID Detector is checking for C2PA metadata now",
-   "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-   "Matic is making a robot with arms",
-   "The Verge’s 2026 holiday gift guide",
-   "Resident Evil Requiem is half off for the first time for a few more hours"
+   "Researchers derailed AI cyberattacks with video games",
+   "I tested a bunch of Switch 2 screen protectors, and these are the best",
+   "OpenAI’s new water and power numbers are missing the big picture",
+   "Ledger tells Taproot users to move funds",
+   "Boys Noize on his tech obsessions and investing in yourself",
+   "Why the SpaceX-Tesla merger fell apart"
   ],
   "MIT Tech Review": [
    "Why dim software factories are the way forward",
@@ -193,28 +182,20 @@
    "The EV transition is coming. What happens to gas stations?"
   ],
   "Hacker News best": [
-   "Portable Markdown – A PDF Alternative",
-   "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-   "IBM banning communications about HashiCorp incident",
-   "GPT-6.3 Astra",
-   "Jank is being renamed to ClojureNative",
-   "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead"
+   "The extended Riemann hypothesis",
+   "I found re-used images in Alzheimer's papers",
+   "Cat Petting Simulator",
+   "The abc conjecture [pdf]",
+   "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "TableTop-Beamer: Atmospheric projection mapping for tabletop board games"
   ],
   "Simon Willison": [
+   "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "datasette-auth-atproto 0.1",
    "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
    "GPT-6.3 Astra",
    "datasette-graphql 3.2a0",
-   "Unpatched critical vulnerabilities in orjson",
-   "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-   "sqlite-utils 4.3"
-  ],
-  "Import AI": [
-   "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-   "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-   "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-   "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4"
+   "Unpatched critical vulnerabilities in orjson"
   ],
   "Latent Space": [
    "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
@@ -249,28 +230,20 @@
    "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization"
   ],
   "Noahpinion": [
+   "What’s the purpose of banning Chinese cars?",
    "Roundup #92: China, India, and more",
    "America needs safe subways",
    "A requiem for Bitcoin",
    "AI biosecurity: What can we do?",
-   "Democrats must reject degrowth",
-   "Humanity was hitting a wall before AI came"
-  ],
-  "Chartbook": [
-   "Top Links 1313 Dollar-stock market correlation. Big tech cash burn. The end of Ford in Germany & Herzog on Penguins.",
-   "Top Links 1312 Don’t count on oil prices. L’affaire Jensen. The analytical crisis of modern war & RIP Hannes Heer.",
-   "Top Links 1311 China’s Red Ink. Oracle bonds too big to fail. Max Weber in Silicon Valley & Evelyn Waugh.",
-   "Top Links 1310 Insurers in AI. CATL profit squeeze. Born Slippy & cruel optimism.",
-   "Introducing Surplus Media - Soft Launch December 8 2026",
-   "Top Links 1309 Buffett’s billions. Rupee sell off. Cheap pork & mammal heartbeats."
+   "Democrats must reject degrowth"
   ],
   "Net Interest": [
+   "Nvidia’s Unwind",
    "Zero Balance",
    "Bye Bye Buffett",
    "Supply and Demand",
    "A Banker’s Guide to Anthropic",
-   "The Insatiable Demand for Alpha",
-   "Follow the Money"
+   "The Insatiable Demand for Alpha"
   ],
   "Money & Macro": [
    "Who will pay for a 100 million Boomer pensions?",
@@ -297,12 +270,12 @@
    "BookTalk: The Social History of the Machine Gun"
   ],
   "ScienceDaily": [
-   "Earth may owe its existence to giant magnetic storms on dying stars",
-   "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-   "Cannabis may be ruining your sleep without you even realizing it",
-   "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-   "AI beats humans at creative writing but has one surprising weakness",
-   "Our obsession with perfect sleep may be what’s keeping us awake"
+   "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+   "Creatine may help build muscle and strength even without exercise",
+   "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+   "A forgotten part of the female body may hold clues to infertility and cancer",
+   "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+   "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image"
   ],
   "Nature": [
    "US lawmakers block controversial White House science overhaul",
@@ -318,125 +291,125 @@
   "Two Minute Papers": "NVIDIA's AI Just Made Game Physics Insanely Fast",
   "Andrej Karpathy": "How I use LLMs",
   "Fireship": "The company that guards your secrets just lost its own...",
-  "CNN": "The mystery of Mount Everest’s ‘Green Boots’ | Meanwhile in Asia"
+  "CNN": "Trump says Putin will participate virtually in G20, but not Zelensky"
  },
  "hn_top": [
   {
-   "t": "Search smuggling: AI rigs its research to prove its point",
-   "s": 201,
-   "c": 0.29
+   "t": "Memory safe C and C++, checked at compile time",
+   "s": 142,
+   "c": 0.47
   },
   {
-   "t": "GPT-6.3 Astra",
-   "s": 1512,
-   "c": 0.55
+   "t": "Ask HN: What are you optimistic about?",
+   "s": 102,
+   "c": 1.75
   },
   {
-   "t": "Notes on the TRACE Act",
-   "s": 157,
-   "c": 0.34
-  },
-  {
-   "t": "Show HN: Building a Peer to Peer \"Internet\"",
-   "s": 17,
-   "c": 0.24
-  },
-  {
-   "t": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-   "s": 17,
-   "c": 0.41
-  },
-  {
-   "t": "How Diplomats See the World",
-   "s": 315,
-   "c": 0.23
-  },
-  {
-   "t": "Cosmopolitan v5.0",
-   "s": 322,
-   "c": 0.24
-  },
-  {
-   "t": "Show HN: I built a retro game console for my kids",
-   "s": 284,
-   "c": 0.23
-  },
-  {
-   "t": "Portable Markdown – A PDF Alternative",
-   "s": 440,
+   "t": "I found re-used images in Alzheimer's papers",
+   "s": 536,
    "c": 0.45
   },
   {
-   "t": "Detecting unreported random number generation in scientific papers",
-   "s": 354,
-   "c": 0.24
+   "t": "The extended Riemann hypothesis",
+   "s": 372,
+   "c": 0.52
   },
   {
-   "t": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-   "s": 14,
-   "c": 0.5
+   "t": "Ace Music V1 Flash: Local open weight text to song",
+   "s": 8,
+   "c": 0.38
   },
   {
-   "t": "Continual Learning with Symbolic World Models",
-   "s": 20,
+   "t": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+   "s": 94,
+   "c": 0.07
+  },
+  {
+   "t": "The abc conjecture [pdf]",
+   "s": 558,
+   "c": 0.94
+  },
+  {
+   "t": "Oxford Handbooks",
+   "s": 33,
+   "c": 0.36
+  },
+  {
+   "t": "Installing PWA just became way easier",
+   "s": 193,
+   "c": 0.4
+  },
+  {
+   "t": "Cat Petting Simulator",
+   "s": 305,
+   "c": 0.32
+  },
+  {
+   "t": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+   "s": 84,
+   "c": 0.17
+  },
+  {
+   "t": "RScode: A VSCode Clone in Rust",
+   "s": 36,
+   "c": 0.22
+  },
+  {
+   "t": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "s": 343,
+   "c": 0.2
+  },
+  {
+   "t": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+   "s": 10,
+   "c": 0.0
+  },
+  {
+   "t": "OriDomi – fold the DOM like paper",
+   "s": 42,
    "c": 0.1
-  },
-  {
-   "t": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-   "s": 143,
-   "c": 0.96
-  },
-  {
-   "t": "Jank is being renamed to ClojureNative",
-   "s": 390,
-   "c": 0.19
-  },
-  {
-   "t": "Managing Ubuntu Desktops \"As Code\"",
-   "s": 47,
-   "c": 0.53
   }
  ],
  "github_top": [
   {
    "n": "wrong-nebula/sculta",
-   "s": 18841
+   "s": 21546
   },
   {
    "n": "larpcity/larp",
-   "s": 16319
+   "s": 16578
   },
   {
    "n": "tiann/iDroid",
-   "s": 9214
+   "s": 10746
   },
   {
    "n": "nvdriver/nvdriver",
-   "s": 8166
+   "s": 8434
   },
   {
    "n": "mxhm11cr/WSM",
-   "s": 7158
+   "s": 7253
   },
   {
    "n": "alesha-pro/llm.asm",
-   "s": 7090
+   "s": 7234
   },
   {
    "n": "nexu-io/opengame",
-   "s": 6750
+   "s": 6796
   },
   {
    "n": "HKUDS/Game-Anything",
-   "s": 6368
+   "s": 6730
+  },
+  {
+   "n": "skuza-oss/vodka",
+   "s": 6704
   },
   {
    "n": "DeadInternetStudios/100x-engineer-skill",
-   "s": 6305
-  },
-  {
-   "n": "51bodila/all-uncensored-ai",
-   "s": 5462
+   "s": 6642
   }
  ],
  "quotes": {},
@@ -450,6 +423,10 @@
    "error": "unparseable feed: <unknown>:2:0: syntax error"
   },
   {
+   "source": "rss:Indian Express",
+   "error": "403 Client Error: Forbidden for url: https://indianexpress.com/section/business/feed/"
+  },
+  {
    "source": "rss:Business Standard",
    "error": "403 Client Error: Forbidden for url: https://www.business-standard.com/rss/markets-106.rss"
   },
@@ -460,6 +437,14 @@
   {
    "source": "rss:Moneycontrol",
    "error": "403 Client Error: Forbidden for url: https://www.moneycontrol.com/rss/business.xml"
+  },
+  {
+   "source": "rss:Import AI",
+   "error": "403 Client Error: Forbidden for url: https://importai.substack.com/feed"
+  },
+  {
+   "source": "rss:Chartbook",
+   "error": "403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
   },
   {
    "source": "reddit:LocalLLaMA",
