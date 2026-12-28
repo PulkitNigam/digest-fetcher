@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-27T02:48:58.116350Z",
+ "generated_utc": "2026-12-28T03:14:29.215915Z",
  "counts": {
-  "youtube": 5,
-  "rss": 29,
+  "youtube": 3,
+  "rss": 32,
   "reddit": 0,
   "hackernews": 25,
   "github": 20,
@@ -18,11 +18,14 @@
   "BBC Business",
   "BBC Technology",
   "BBC World",
+  "Chartbook",
   "ChinaTalk",
   "Deutsche Welle",
   "Hacker News best",
   "Huberman Lab",
+  "Import AI",
   "Inc42",
+  "Indian Express",
   "Interconnects",
   "Latent Space",
   "Livemint",
@@ -45,100 +48,108 @@
  "alive_reddit": [],
  "headlines": {
   "BBC World": [
-   "Hezbollah's top military commander targeted in air strike, Israel says",
-   "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "Beirut suspends all flights as protests block roads again after Christmas pause"
+   "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "Serbia's student-led movement declares victory in presidential election",
+   "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "Funeral held for Hezbollah commander killed in Israeli strike"
   ],
   "BBC Business": [
+   "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "Boxing Day sales footfall down 11% year on year",
    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "China warns of global economic chaos over US chip law",
-   "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "Sale of Meta smart glasses banned in Netherlands",
-   "Demand for cash jumps in Canada after cyber-attack warning"
+   "Historic Paris BHV department store closes after 170 years"
   ],
   "BBC Technology": [
+   "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "Indian courts have more than 50 million pending cases - can AI help?",
    "German voice actors who fear being dubbed out of existence by AI",
    "China warns of global economic chaos over US chip law",
    "Sale of Meta smart glasses banned in Netherlands",
-   "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "Anthropic's internal AI agents could cheat safety controls, report says",
-   "Why new US chip controls will be all but impossible to enforce"
+   "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
   ],
   "Al Jazeera": [
-   "Could Sudan’s eastern front trigger a wider regional conflict?",
-   "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-   "Clashes erupt at anti-government protests in Israel",
-   "Arab bus driver attacked by group of yeshiva Jews",
-   "Dominican Republic seizes Cuba-bound fuel shipment",
-   "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert"
+   "Three explosions in Beirut’s southern suburbs",
+   "China’s economy is entering 2027 burdened by consumers who won’t spend",
+   "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+   "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+   "Third Christmas stampede in Nigeria kills 12",
+   "Key Malaysian political coalition heeds king, agrees to stay in government"
   ],
   "The Guardian": [
+   "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
    "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
    "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
    "Trump administration blocked from deporting Somali immigrants admitted as refugees",
    "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-   "US homeland security orders Somali refugees to leave country or be deported",
-   "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run"
+   "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers"
   ],
   "NPR": [
-   "Nor'easter could disrupt travel as millions head home after Christmas",
-   "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-   "Perspective: Another year, another chat with the man in the big red suit",
-   "Boko Haram attack kills dozens of Chadian soldiers",
-   "Ahead of 2028, Vance navigates the VP trap"
+   "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "Israel kills Hezbollah military chief in major attack in Lebanon",
+   "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+   "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+   "Quiz: It's our good news in global health exam! Please, no peeking at your phone!"
   ],
   "SCMP China": [
-   "Escaping to the Chinese countryside to feel we have arrived",
-   "In the final 2 years of Xi-Trump, what can they do for each other?",
-   "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
-   "Cousin of slain New York chef Jacky Liang to break news to his mother in China",
-   "Chinese robot lab raises hope of faster cancer drug tests using patients’ own tumour cells",
-   "Xi urges China’s Politburo to resist ‘corrosive influence’ at year-end meeting"
+   "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
+   "Anthropologist Xiang Biao on what young Chinese are really trying to escape",
+   "Iran war exposes the fragility of America’s encirclement of China",
+   "Just 10 pull-ups? US Navy Seal’s fitness test goes viral on Chinese social media",
+   "China rolls out unified PLA data-sharing system for joint drills to sharpen combat edge",
+   "Pulse device turns China’s artillery shells into smart guided warheads at low cost"
   ],
   "Nikkei Asia": [
-   "Japan must have immigration debate, not close its doors",
-   "In Focus: Thai-Cambodian border, a year after latest ceasefire",
-   "Footloose in north Bali: Taking the less-traveled path",
-   "Middle East LNG shipping recovers to 50% of precrisis level",
-   "Foreign buyers snap up Japan companies at record pace in 2026",
-   "NATO sounds out Japan on joint procurement pact for defense equipment"
+   "Human reason must prevail to keep AI under control",
+   "Japan education minister resigns, second to quit Takaichi cabinet",
+   "Trump says he will let China chip curb bill become law without signing it",
+   "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+   "A year since truce, Thai cluster bombs still threaten Cambodia",
+   "US popularity among Japanese falls to record low amid Iran war"
   ],
   "Deutsche Welle": [
+   "Serbia's student movement declares victory in presidential election",
+   "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
    "Mada Masr case puts press freedom on trial in Egypt",
    "Russians snap up new homes built on Ukraine 'graveyard'",
-   "Fact check: Did you fall for these viral fakes in 2026?",
-   "North Korea's Kim opens ski resort in tourism drive",
-   "Far right in power: How Europe's parties compare to AfD",
-   "DR Congo: Ebola outbreak death toll tops 7,000"
+   "Fact check: Did you fall for these viral fakes in 2026?"
   ],
   "Livemint": [
-   "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
-   "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
-   "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
-   "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-   "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained",
-   "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price"
+   "US markets today: Why Nvidia, AMD, Intel and other AI chip stocks will remain in focus amid AI-related cyberattacks buzz",
+   "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
+   "Indian shares likely to open higher on steady oil",
+   "US markets today: Lockheed Martin, Boeing, RTX Corp and other defence stocks in focus amid ease in US-Iran war",
+   "Nifty today: Index below 20-DMA; Sudeep Shah sees downside to 24,600 if 25,000 breaks; bullish on Pharma, Private Banks",
+   "Top stocks to watch today: Yes Bank, RVNL, IREDA shares in focus on Monday, Dec 28 | Full list here"
   ],
   "The Hindu Biz": [
-   "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
-   "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
-   "Chips are rolling out; now India has to build an industry",
-   "Call to harmonise economic progress with India’s cultural and spiritual heritage",
-   "Samsonite sharpens India’s export push as American Tourister demand rises",
-   "High waste cotton price hits open end spinning mills"
+   "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+   "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "PM Modi calls on States to tap into opportunities from recent FTAs",
+   "All about fixed income laddering",
+   "Chasing the ghost price trap",
+   "Car sale: Why must seller be at the buyer’s mercy?"
+  ],
+  "Indian Express": [
+   "Railways steps in with 7 specials as J-K snowfall hits air, road traffic",
+   "Social media platforms earn from users, must invest in their safety: Ashwini Vaishnaw",
+   "Japan’s Shinkansen only by 2034: Ashwini Vaishnaw on why India will run own Bullet train",
+   "India, Poland eye doubling trade by 2030:  Polish Envoy Piotr Antoni Switalski",
+   "Bullet train operations, linen theft penalty: Railways to change 37-year-old law",
+   "Offshoring not a ‘zero-sum game’: Nasscom on Trump’s review order"
   ],
   "Inc42": [
+   "Indian Startup IPO Tracker 2026",
+   "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+   "How AI Startups Are Turning Video Into Searchable, Actionable Data",
    "Ola’s Financial Troubles Are Coming Full Circle",
    "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
-   "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
-   "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
-   "Startup Profitability: Who Turned The Corner In 2026?",
-   "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More"
+   "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030"
   ],
   "MediaNama": [
    "MediaNama This Week: Top 10 Stories (19 December – 25 December 2026)",
@@ -149,12 +160,12 @@
    "Acko flags IRDAI’s insurance reforms as potential business risk"
   ],
   "TechCrunch": [
-   "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "It’s a tough time for influencers",
-   "Study finds AI chatbots abandon safe medical advice when users push back",
-   "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-   "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-   "A look back at the European unicorns of 2026"
+   "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "Tired of doomscrolling? Try these apps instead",
+   "Elizabeth Holmes has a new legal team",
+   "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "Vodafone says cyberattack affected ‘limited information about some customers’",
+   "Asia-Pacific ends 2026 on high cyber alert"
   ],
   "Ars Technica": [
    "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -165,12 +176,12 @@
    "In Memoriam: Our top 12 Clint Eastwood films"
   ],
   "The Verge": [
+   "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "How China’s EVs became an existential threat to the US",
    "One company says Congress just gave it a green light for deep-sea mining",
    "Europe finally builds world-class EVs — but will Americans pay the price?",
    "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-   "Jensen Huang and the dark side of the founder myth",
-   "Volkswagen is the canary in China’s automotive coal mine",
-   "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
+   "Jensen Huang and the dark side of the founder myth"
   ],
   "MIT Tech Review": [
    "Tiny trackers are unlocking the lives of insects",
@@ -181,20 +192,28 @@
    "The Download: Science’s existential AI crisis and the right to know"
   ],
   "Hacker News best": [
-   "Ask HN: What is with the whole stop reading code posts?",
-   "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "If using Opus 5.6, check your projects and skills with a different provider",
-   "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-   "Tell HN: Everyone is building something and no one is using anything",
-   "The bitter lesson of biology: Compute doesn’t always win"
+   "New stool test detects 90% of colorectal cancer cases",
+   "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "Model_Citizens: 40th Chaos Communication Congress",
+   "Pulling up the ladder, locking down the future",
+   "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
   ],
   "Simon Willison": [
+   "Publishing Git repos with a static site generator",
+   "Endings and Beginnings",
+   "You Can't Force People to Fix Things: An Interview with Colin Percival",
    "Quoting Sholto Douglas, Anthropic",
    "Pelican brass band Christmas carols",
-   "How I build and release Datasette plugins (Datasette Advent Day 25)",
-   "datasette-sparklines 0.1",
-   "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-   "Datasette Edit (Datasette Advent Day 23)"
+   "How I build and release Datasette plugins (Datasette Advent Day 25)"
+  ],
+  "Import AI": [
+   "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+   "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+   "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+   "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4"
   ],
   "Latent Space": [
    "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -229,12 +248,20 @@
    "Skydive, The Transition Period, Claude Widgets"
   ],
   "Noahpinion": [
+   "Japan, Inc. can thrive in the age of AI",
    "Export controls can help prevent war in Asia",
    "Noah and Arvind Subramanian talk about India",
    "What does JD Vance have to offer our country?",
    "The Universe has memory now",
-   "The internet failed as a social technology",
-   "America, the adaptable nation"
+   "The internet failed as a social technology"
+  ],
+  "Chartbook": [
+   "Top Links 1326 The monetarist theory of xmas. Lagging minimum wages. More on the even bigger war on the Horn of Africa. Speer & Bruckner.",
+   "Chartbook 490 Happy Xmas from Age of Extremes Raceway",
+   "Top Links 1325 Buybacks hit records. NYC migration. Bach’s handwriting & where the Frankfurt School lived.",
+   "Chartbook 489 Partisan Bookshop-Bar NYC Kickstarter - Last Minute Xmas Present Idea #2",
+   "Chartbook 488 Carbon for Christmas",
+   "Top Links 1324 Oracle-OpenAI doom loop? MERS in Xinjiang. Class realignment in German politics. Venizelos flirts with the camera."
   ],
   "Net Interest": [
    "Net Interest 2026 Year in Review",
@@ -273,138 +300,144 @@
    "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
    "A bizarre contagious cancer is spreading from fish to fish",
    "Scientists discover a surprisingly human trait in baboons",
-   "UNESCO warns that a Mediterranean tsunami is inevitable",
-   "Boosting one protein helps the brain clear its own Alzheimer’s plaques"
+   "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+   "UNESCO warns that a Mediterranean tsunami is inevitable"
   ]
  },
  "youtube_latest": {
   "Veritasium": "Why does everything important run on Linux?",
   "Two Minute Papers": "This is what AI should be doing",
-  "Andrej Karpathy": "How I use LLMs",
-  "Fireship": "Anthropic's best model now comes with a very long naughty list...",
-  "CNN": "First responders find multiple stabbing victims in Florida apartment"
+  "CNN": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline"
  },
  "hn_top": [
   {
-   "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "s": 813,
+   "t": "M4 Max on Linux: up to 2.8× the battery life",
+   "s": 171,
    "c": 0.42
   },
   {
-   "t": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "s": 124,
-   "c": 0.22
+   "t": "Pulling up the ladder, locking down the future",
+   "s": 1134,
+   "c": 0.45
   },
   {
-   "t": "UK Pirate Radio – Archive of British pirate radio stations",
-   "s": 136,
-   "c": 0.3
-  },
-  {
-   "t": "Tell HN: Everyone is building something and no one is using anything",
-   "s": 1374,
-   "c": 0.72
-  },
-  {
-   "t": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "s": 266,
-   "c": 0.23
-  },
-  {
-   "t": "The Art of the Holzhausen",
-   "s": 36,
-   "c": 0.17
-  },
-  {
-   "t": "Rethinking the Linux desktop as a terminal multiplexer",
-   "s": 32,
-   "c": 0.25
-  },
-  {
-   "t": "Nvidia GPUs and foundation models are obsolete",
-   "s": 5,
-   "c": 0.0
-  },
-  {
-   "t": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-   "s": 179,
+   "t": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "s": 68,
    "c": 0.26
   },
   {
-   "t": "The bitter lesson of biology: Compute doesn’t always win",
-   "s": 290,
-   "c": 1.13
+   "t": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "s": 485,
+   "c": 0.19
   },
   {
-   "t": "Proxmox VE flaw lets container console users run commands as root on the host",
-   "s": 152,
-   "c": 0.49
+   "t": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "s": 74,
+   "c": 0.23
   },
   {
-   "t": "Roughly Here: Finds where you are from network delay alone",
-   "s": 234,
-   "c": 0.43
+   "t": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "s": 31,
+   "c": 0.35
   },
   {
-   "t": "We Built the Saturn V",
-   "s": 128,
-   "c": 0.34
+   "t": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "s": 233,
+   "c": 0.23
   },
   {
-   "t": "How BART Works",
-   "s": 10,
-   "c": 0.6
+   "t": "AI in 2050: Three obsessions and a utopia",
+   "s": 35,
+   "c": 0.31
   },
   {
-   "t": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "s": 9,
+   "t": "New Collision Attacks on SHA-512",
+   "s": 560,
+   "c": 0.31
+  },
+  {
+   "t": "Everything I know about arithmetic tensor geometry",
+   "s": 138,
+   "c": 0.26
+  },
+  {
+   "t": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "s": 344,
+   "c": 0.2
+  },
+  {
+   "t": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "s": 368,
+   "c": 0.79
+  },
+  {
+   "t": "Model_Citizens: 40th Chaos Communication Congress",
+   "s": 231,
+   "c": 0.45
+  },
+  {
+   "t": "Ove-the-Air Computation Uses Interference to Crunch Data",
+   "s": 8,
    "c": 0.0
+  },
+  {
+   "t": "Open Source Is Broken",
+   "s": 35,
+   "c": 0.91
   }
  ],
  "github_top": [
   {
    "n": "walidboulanouar/freefall",
-   "s": 44631
+   "s": 45509
   },
   {
    "n": "anthropics/rattle",
-   "s": 33570
+   "s": 33858
   },
   {
    "n": "the-shop/mitnc",
-   "s": 25210
+   "s": 25567
   },
   {
    "n": "tiann/iDroid",
-   "s": 21632
+   "s": 22129
   },
   {
    "n": "anomalyco/blood",
-   "s": 13896
+   "s": 16827
   },
   {
    "n": "jonathanmuller/NoModem",
-   "s": 11926
+   "s": 12100
   },
   {
    "n": "saadkamal/opensky",
-   "s": 8904
+   "s": 9225
+  },
+  {
+   "n": "fursonek/smooth",
+   "s": 8996
   },
   {
    "n": "51bodila/all-uncensored-ai",
-   "s": 8799
+   "s": 8904
   },
   {
    "n": "ACE-Music/ACE-Music-V1-Flash",
-   "s": 8226
-  },
-  {
-   "n": "azakhary/humanoit",
-   "s": 8074
+   "s": 8390
   }
  ],
  "quotes": {},
  "errors": [
+  {
+   "source": "youtube:Andrej Karpathy",
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ"
+  },
+  {
+   "source": "youtube:Fireship",
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA"
+  },
   {
    "source": "rss:AP Top",
    "error": "403 Client Error: Forbidden for url: https://rsshub.app/apnews/topics/apf-topnews"
@@ -412,10 +445,6 @@
   {
    "source": "rss:The Print",
    "error": "unparseable feed: <unknown>:18:10: mismatched tag"
-  },
-  {
-   "source": "rss:Indian Express",
-   "error": "403 Client Error: Forbidden for url: https://indianexpress.com/section/business/feed/"
   },
   {
    "source": "rss:Business Standard",
@@ -428,14 +457,6 @@
   {
    "source": "rss:Moneycontrol",
    "error": "403 Client Error: Forbidden for url: https://www.moneycontrol.com/rss/business.xml"
-  },
-  {
-   "source": "rss:Import AI",
-   "error": "403 Client Error: Forbidden for url: https://importai.substack.com/feed"
-  },
-  {
-   "source": "rss:Chartbook",
-   "error": "403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
   },
   {
    "source": "rss:Nature",
