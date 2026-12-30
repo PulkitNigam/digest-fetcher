@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-29T04:54:21.052409Z",
+ "generated_utc": "2026-12-30T03:42:31.673762Z",
  "counts": {
   "youtube": 2,
-  "rss": 29,
+  "rss": 30,
   "reddit": 0,
   "hackernews": 25,
   "github": 20,
   "quotes": 0
  },
  "fx": {
-  "INR": 93.5
+  "INR": 93.58
  },
  "alive_rss": [
   "AI Snake Oil",
@@ -30,6 +30,7 @@
   "MediaNama",
   "Money & Macro",
   "NPR",
+  "Nature",
   "Net Interest",
   "Nikkei Asia",
   "Noahpinion",
@@ -45,36 +46,36 @@
  "alive_reddit": [],
  "headlines": {
   "BBC World": [
-   "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-   "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "Serbia's student-led movement declares victory in presidential election",
-   "Organisers detained after 21 die at Tiakola concert crush in Cameroon"
+   "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "Cuba backlash puts distance between US and European allies",
+   "Cubans tell of anxiety and fears over what could follow US strikes",
+   "Google says cutting-edge AI code stolen in Christmas hack",
+   "Adoption rights campaigner Philomena Lee dies aged 93",
+   "The end of the world? Why some experts are worried - and others aren't"
   ],
   "BBC Business": [
+   "Discount retailer Poundstretcher on brink of administration",
+   "Google says cutting-edge AI code stolen in Christmas hack",
+   "India's biggest corporate feuds that went public in 2026",
    "'I'm not a size 10!' - Your rights to return Christmas presents",
    "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "Boxing Day sales footfall down 11% year on year",
-   "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents"
+   "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
   ],
   "BBC Technology": [
+   "Google says cutting-edge AI code stolen in Christmas hack",
    "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "Indian courts have more than 50 million pending cases - can AI help?",
    "German voice actors who fear being dubbed out of existence by AI",
-   "China warns of global economic chaos over US chip law",
-   "Sale of Meta smart glasses banned in Netherlands"
+   "China warns of global economic chaos over US chip law"
   ],
   "Al Jazeera": [
-   "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-   "UK watchdog warns consumers against sharing bank logins with AI agents",
-   "At least two dead, several missing in western Germany building collapse",
-   "Asia’s stock markets climb, shrugging off US strikes on Cuba",
-   "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-   "Eastern Libya’s new military commander Saddam Haftar takes oath"
+   "Trump says Rubio holding daily talks with Cuba after US strikes",
+   "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "Nigerian presidential candidate pledges to restore fuel subsidies",
+   "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "Muslims in German town to lose prayer space after AfD resolution",
+   "‘Keeps hope alive’: A year of seeking accountability for US foreign policy"
   ],
   "The Guardian": [
    "‘It never ended’: former imperial powers accused of perpetuating colonialism",
@@ -82,135 +83,135 @@
    "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
    "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
    "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-   "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba"
+   "US isolated as UN security council members condemn attack on Cuba"
   ],
   "NPR": [
-   "Cubans in Florida rejoice, see glimmer of hope in US strike",
-   "Cuba vows defiance after U.S. military strikes",
-   "Military analyst calls U.S. strikes on Cuba 'reckless'",
-   "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-   "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-   "Photos: See the aftermath and reaction to U.S. strikes on Cuba"
+   "UN Condemns U.S. Strikes while Miami cheers",
+   "Report says New Jersey organ transplant organization's practices put patients at risk",
+   "Texas Landowners push back against the Trump administration's border wall plans",
+   "The last working day for Link, the hospital dog",
+   "Life goes on in Havana the day after",
+   "Spacewalk to replace faulty pump on ISS successful"
   ],
   "SCMP China": [
-   "What happens to US diplomats in Havana after Cuba cut ties?",
-   "China says it supports Cuba in ‘defending its national sovereignty and dignity’",
-   "Why China still uses WWII T-34/85 tanks and Cold War J-8 jets in training drills",
-   "China boosts Pakistan’s satellite positioning accuracy to 0.4 metres amid India rivalry",
-   "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
-   "Did China’s mineral dominance play a role in Trump’s Cuba strikes?"
+   "From Tung Chee-hwa to Zhu Rongji: a year of losses for Hong Kong, mainland China",
+   "Cuba, Iran and Venezuela: 3 US attacks and what it means for China",
+   "China’s military build-up raises crisis risk with US and allies, Pentagon warns",
+   "Young Chinese officials warned to put party and country ahead of career ambitions",
+   "US Congress talked tough on China but passed few bills",
+   "Musk, Zuckerberg, Altman and others to face US Congress AI hearing"
   ],
   "Nikkei Asia": [
-   "China Vanke shares hit record low on $1.9bn debt restructuring plan",
-   "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
-   "Japan tech's corporate gender balance trails South Korea and Taiwan",
-   "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
-   "Where will oil prices go? Asia could determine 2027 direction",
-   "Thailand raises barriers to cheap imports in e-commerce shake-up"
+   "India extends free e-visas to all visitors from ASEAN countries",
+   "Huawei to expand AI market share in 2027 amid geopolitical uncertainty",
+   "From eggs to toilet paper, Japan's claw machine arcades tap new demand",
+   "Private credit manager Benefit Street sees no AI bubble contagion risk",
+   "2026 saw short AI dramas capture China's attention, BTS make a comeback",
+   "Japan automakers set to sell more cars in India than China for 1st time"
   ],
   "Deutsche Welle": [
-   "Why South Korea's students have lost faith in another leader",
-   "Why Cuba's economy is collapsing",
-   "Are Kurdish gains unraveling across the Middle East?",
-   "Egypt: Mada Masr case highlights press freedom crackdown",
-   "Mukbang: The psychology of watching strangers eat",
-   "Serbia's student movement declares victory in presidential election"
+   "By attacking Cuba, what is Trump trying to achieve?",
+   "After sweeping victories, Serbia's Student List must now get to work",
+   "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+   "More than just doner: 65 years of Turkish cuisine in Germany",
+   "What did Hasina achieve by trying to enter Bangladesh?",
+   "Who decides which African stories gain global visibility?"
   ],
   "Livemint": [
-   "Cupid shares: 304% returns in 1 yr, stock price jumps 5% ahead of F&amp;O entry; what's next for this multibagger stock",
-   "Cyient DLM shares crash 42% in 3 days;  ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",
-   "US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions",
-   "NSE F&amp;O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List",
-   "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
-   "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained"
+   "Dividend, stock split, rights issue record date today: Indian Oil, Hypersoft Technologies, Avio Smart Market - Details",
+   "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+   "Oil Declines as Stockpile Surge Helps Counter Mideast Tensions",
+   "Four growth themes to watch in 2027",
+   "Stocks to buy today for short term: Sudeep Shah recommends 360 ONE WAM, Phoenix Mills; check targets",
+   "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained"
   ],
   "The Hindu Biz": [
-   "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
-   "Health and education as job creators",
-   "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
-   "SpiceJet will not shut down: CMD Ajay Singh",
-   "FinMin asks public sector banks to step up cyber vigilance, review response plans",
-   "Kandla port signs 30-year pact with Essar for ₹2,276-crore cargo terminal"
+   "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+   "RBI issues issues amended directions to curb digital frauds",
+   "PM e-Drive scheme: Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers",
+   "India’s financial sector faces 3,697 weekly cyberattacks per organisation, says Check Point",
+   "Jio Allianz General Insurance gets IRDAI approval for business",
+   "U.S. attack on Cuba may have indirect impact on India, say analysts"
   ],
   "Inc42": [
-   "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
-   "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
-   "KleeNest Raises $2.4 Mn To Expand Homecare Portfolio",
-   "2027 Startup Hiring Reset: From Headcount To Skill Count",
-   "Beyond WhatsApp: Can India Make Cross-App Messaging Work?",
-   "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem"
+   "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+   "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+   "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+   "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+   "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+   "Telangana Extends EV Road Tax Exemption By A Year"
   ],
   "MediaNama": [
-   "Risk assessments for companies, human review for people: MeitY’s AI paper on obligations and rights",
-   "AI cyberattacks pummel Indian banks; Axis Bank, Saraswat Co-operative report fresh incidents",
-   "MeitY seeks views on mandatory pre-release safety and security evaluations for frontier AI models",
-   "UPI transactions fell 3.0% to 24.72 billion in Nov 2026, but daily average continued to rise",
-   "Groceries made up 25.7% of UPI merchant transactions in November 2026",
-   "NPCI leaves 42.4% UPI transactions ‘unclassified’ in November, down 7.2% from October"
+   "MeitY’s online safety paper proposes a new law but doesn’t speak of the IT Rules",
+   "Age verification, parental controls safety audits: MeitY’s plan for online child protection",
+   "MeitY proposes fair listing, transparent billing rules for app stores, but leaves competition questions open",
+   "How India’s proposed online safety rules could change the way messaging apps work",
+   "Will SIM binding disrupt WhatsApp access? Raghav Chadha seeks clarity in Parliament",
+   "Indian Express hit by data breach, phone numbers and email IDs of users exposed"
   ],
   "TechCrunch": [
-   "AI’s gift to workers in 2027 could be more security holes to patch",
-   "Can a word-guessing game keep AI under control?",
-   "Megaspeed now faces criminal charges in Singapore",
-   "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-   "How Hinge is courting an AI-wary Gen Z"
+   "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "We dug, we pestered, we published: our favorite scoops of 2026",
+   "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+   "Why nuclear startups are supersizing their small modular reactors",
+   "Nvidia’s biggest startup bets since 2023, from AI labs to robots"
   ],
   "Ars Technica": [
+   "Politics overrules personal experience: partisanship and antidepressants",
+   "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+   "Film Technica: Our top picks for the best films of 2026",
    "Trump's attempts to prop up coal aren't working",
-   "Scientists turned fish cells into lasers",
-   "Why zombie-ant corpses linger longer",
-   "Big scientific publisher down for five days due to cybersecurity incident",
-   "Pigeons in mo-cap gear show how attention spreads predator alerts",
-   "2026 was the year that AI changed security forever"
+   "Scientists turned fish cells into lasers"
   ],
   "The Verge": [
-   "The Apple Watch Series 12 is back to its best price ahead of the new year",
-   "Springer Nature’s websites have been offline for days after a cyberattack",
-   "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-   "I’m ready to hand my inbox over to AI",
-   "The year AI broke our faith in the written world"
+   "Trump’s strikes on Cuba put key energy shipping routes at risk",
+   "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+   "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+   "The Aeon Pro is an elite controller for the gamer who has everything else",
+   "A new app tries to redefine your relationship with phone calls"
   ],
   "MIT Tech Review": [
+   "How will we know when we’ve found life beyond Earth?",
+   "Four predictions for cybersecurity in 2027",
    "This invisible light could make indoor air safer",
    "What’s next in space for 2027",
    "Tiny trackers are unlocking the lives of insects",
-   "AI is giving people an extreme case of future shock",
-   "The problem with crop-based jet fuel",
-   "See the data behind our investigation of deaths at the border"
+   "AI is giving people an extreme case of future shock"
   ],
   "Hacker News best": [
-   "Fraude – Anthropic Wall of Shame",
-   "Check if Claude Desktop's hidden device check ran on your computer",
-   "Time to DeClaude",
-   "Linux man-pages are no longer maintained due to lack of funding",
-   "The Mind of a DeepSeek Engineer",
-   "What will enter the public domain in 2027?"
+   "A 26-year-old glibc bug that gives you root without a password",
+   "Why Anthropic is a bad company",
+   "Europe's Electricity, Live",
+   "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "1700 rave tapes uploaded to the Internet Archive",
+   "I'm starting to feel like I need a lawyer present when talking to Claude"
   ],
   "Simon Willison": [
+   "Jarvis",
+   "Quoting Amos Wenger",
+   "Datasette video advent calendar retrospective",
    "Publishing Git repos with a static site generator",
    "Endings and Beginnings",
-   "You Can't Force People to Fix Things: An Interview with Colin Percival",
-   "Quoting Sholto Douglas, Anthropic",
-   "Pelican brass band Christmas carols",
-   "How I build and release Datasette plugins (Datasette Advent Day 25)"
+   "You Can't Force People to Fix Things: An Interview with Colin Percival"
   ],
   "Latent Space": [
+   "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
    "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
    "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
    "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-   "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-   "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-   "[AINews] The $100M market for your company's data"
+   "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines"
   ],
   "Interconnects": [
+   "2026 Interconnects year in review",
    "Anthropic’s guardrails against open science will rapidly increase AI risk",
    "Can you trust Hugging Face downloads as a metric of success?",
    "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
    "Advice for new people in ML",
-   "RSI's human factors",
-   "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions"
+   "RSI's human factors"
   ],
   "AI Snake Oil": [
    "Management consulting is not a thin wrapper on intelligence",
@@ -261,147 +262,159 @@
    "Essentials: The Science of Meditation & Effective Meditation Practices"
   ],
   "ChinaTalk": [
+   "Tibet, 1976-Today",
    "52 Fun Facts We Learned Making ChinaTalk in 2026",
    "Tibet",
    "The LARP Gap",
    "WarTalk with Colin Kahl on AI",
-   "China’s New Age Conspiracy Theories and AI",
-   "Chromatography for Rare Earths"
+   "China’s New Age Conspiracy Theories and AI"
   ],
   "ScienceDaily": [
+   "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
    "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
    "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
    "A bizarre contagious cancer is spreading from fish to fish",
    "Strange distortions in cosmic light could unmask dark matter",
-   "Scientists discover a surprisingly human trait in baboons",
-   "A common eye health supplement could supercharge cancer treatments"
+   "Scientists discover a surprisingly human trait in baboons"
+  ],
+  "Nature": [
+   "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
+   "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+   "Defective human somitogenesis in the absence of <i>HOX</i> genes",
+   "Ancient teeth in southern China are from an unresolved hominin lineage",
+   "Robotic telesurgery brings surgical expertise across continents",
+   "Improving our historical record"
   ]
  },
  "youtube_latest": {
-  "Veritasium": "Why does everything important run on Linux?",
-  "Fireship": "Anthropic's best model now comes with a very long naughty list..."
+  "Fireship": "Anthropic's best model now comes with a very long naughty list...",
+  "CNN": "Panamanian president corrects Trump’s comment on Panama Canal"
  },
  "hn_top": [
   {
-   "t": "Removing a fraud prevention test from Claude",
-   "s": 179,
-   "c": 0.8
+   "t": "A 26-year-old glibc bug that gives you root without a password",
+   "s": 834,
+   "c": 0.4
   },
   {
-   "t": "Humane",
-   "s": 106,
-   "c": 0.37
+   "t": "Ask HN: Best short but information dense books?",
+   "s": 363,
+   "c": 0.75
   },
   {
-   "t": "Claymation with Three.js",
-   "s": 726,
+   "t": "Happy 17th Birthday to Krebsonsecurity.com",
+   "s": 172,
+   "c": 0.08
+  },
+  {
+   "t": "Unauthorized exfiltration from a testing environment",
+   "s": 1567,
+   "c": 0.5
+  },
+  {
+   "t": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "s": 207,
+   "c": 0.12
+  },
+  {
+   "t": "Europe's Electricity, Live",
+   "s": 616,
+   "c": 0.41
+  },
+  {
+   "t": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "s": 24,
+   "c": 0.79
+  },
+  {
+   "t": "Why is everyone making the same game?",
+   "s": 365,
+   "c": 0.68
+  },
+  {
+   "t": "The next wave of software innovation will come from removing layers",
+   "s": 149,
+   "c": 0.47
+  },
+  {
+   "t": "A £6 radar motion sensor that detects people through a closed door",
+   "s": 101,
+   "c": 0.14
+  },
+  {
+   "t": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "s": 176,
    "c": 0.17
   },
   {
-   "t": "A rare look inside the shuttered San Francisco Centre mall",
-   "s": 33,
-   "c": 0.61
+   "t": "We have forgotten that privacy is a means, not a goal [video]",
+   "s": 164,
+   "c": 0.5
   },
   {
-   "t": "What will enter the public domain in 2027?",
-   "s": 369,
-   "c": 0.31
+   "t": "1700 rave tapes uploaded to the Internet Archive",
+   "s": 394,
+   "c": 0.33
   },
   {
-   "t": "The Mind of a DeepSeek Engineer",
-   "s": 391,
-   "c": 0.54
+   "t": "ChatGPT is not your friend",
+   "s": 105,
+   "c": 1.1
   },
   {
-   "t": "Major breach of Ansible's official registry",
-   "s": 503,
+   "t": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "s": 468,
    "c": 0.26
-  },
-  {
-   "t": "The recovery of the Morris Worm's original source code, after 38 years",
-   "s": 161,
-   "c": 0.17
-  },
-  {
-   "t": "OpenRouter for Uncensored Models",
-   "s": 60,
-   "c": 0.63
-  },
-  {
-   "t": "Time to DeClaude",
-   "s": 1434,
-   "c": 0.22
-  },
-  {
-   "t": "Check if Claude Desktop's hidden device check ran on your computer",
-   "s": 801,
-   "c": 0.36
-  },
-  {
-   "t": "Linux man-pages are no longer maintained due to lack of funding",
-   "s": 697,
-   "c": 0.49
-  },
-  {
-   "t": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-   "s": 4,
-   "c": 0.0
-  },
-  {
-   "t": "OpenSSH 10.7",
-   "s": 545,
-   "c": 0.27
-  },
-  {
-   "t": "Lockfree Programming: A Mental Model",
-   "s": 96,
-   "c": 0.19
   }
  ],
  "github_top": [
   {
    "n": "walidboulanouar/freefall",
-   "s": 46414
+   "s": 47127
   },
   {
    "n": "anthropics/rattle",
-   "s": 34155
+   "s": 34386
   },
   {
    "n": "the-shop/mitnc",
-   "s": 25877
-  },
-  {
-   "n": "tiann/iDroid",
-   "s": 22809
+   "s": 26137
   },
   {
    "n": "anomalyco/blood",
-   "s": 20492
+   "s": 23956
   },
   {
    "n": "jonathanmuller/NoModem",
-   "s": 12262
+   "s": 12358
   },
   {
    "n": "fursonek/smooth",
-   "s": 10916
+   "s": 12219
   },
   {
    "n": "saadkamal/opensky",
-   "s": 9530
+   "s": 9751
   },
   {
    "n": "51bodila/all-uncensored-ai",
-   "s": 9437
+   "s": 9686
   },
   {
    "n": "azakhary/humanoit",
-   "s": 8625
+   "s": 8895
+  },
+  {
+   "n": "ACE-Music/ACE-Music-V1-Flash",
+   "s": 8355
   }
  ],
  "quotes": {},
  "errors": [
+  {
+   "source": "youtube:Veritasium",
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHnyfMqiRRG1u-2MsSQLbXA"
+  },
   {
    "source": "youtube:Two Minute Papers",
    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg"
@@ -409,10 +422,6 @@
   {
    "source": "youtube:Andrej Karpathy",
    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ"
-  },
-  {
-   "source": "youtube:CNN",
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCupvZG-5ko_eiXAupbDfxWw"
   },
   {
    "source": "rss:AP Top",
@@ -445,10 +454,6 @@
   {
    "source": "rss:Chartbook",
    "error": "403 Client Error: Forbidden for url: https://adamtooze.substack.com/feed"
-  },
-  {
-   "source": "rss:Nature",
-   "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/nature.rss"
   },
   {
    "source": "reddit:LocalLLaMA",
