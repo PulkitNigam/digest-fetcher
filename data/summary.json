@@ -1,11 +1,11 @@
 {
- "generated_utc": "2027-01-01T03:59:14.142404Z",
+ "generated_utc": "2027-01-02T03:40:11.733507Z",
  "counts": {
-  "youtube": 3,
+  "youtube": 1,
   "rss": 30,
   "reddit": 0,
   "hackernews": 25,
-  "github": 0,
+  "github": 20,
   "quotes": 0
  },
  "fx": {
@@ -46,18 +46,18 @@
  "alive_reddit": [],
  "headlines": {
   "BBC World": [
-   "At least 60 dead after avalanche buries Kashmir village",
-   "Trump raises US auto tariffs on Canada in trade war escalation",
-   "'The toughest year for Cubans' - BBC reports from Havana",
-   "Trump says US working to get stranded Americans out of Cuba",
-   "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
+   "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "Inside Havana shipyard targeted by US strikes",
+   "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "Burnham urged alternative to Iran strikes in Trump call, No 10 says"
   ],
   "BBC Business": [
+   "Energy bills rise for millions as price cap jumps by 26%",
    "Trump raises US auto tariffs on Canada in trade war escalation",
    "Why has the US banned Chinese cars?",
    "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "Household energy bills forecast to fall in spring - but by just 1%",
    "Trump signs legislation to ban Chinese cars from US market",
    "Bet365 boss gets £276m payout but profits fall"
   ],
@@ -70,132 +70,132 @@
    "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027"
   ],
   "Al Jazeera": [
-   "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-   "Gaza families live in dire conditions as world ushers in New Year",
-   "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-   "Trump announces 15 percent tariff on copper imports to US",
-   "Nigeria recalls UN ambassador over Cuba remarks",
-   "European leaders address war, economic challenges in New Year messages"
+   "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "California hit by flash floods on New Year’s Day"
   ],
   "The Guardian": [
+   "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
    "After 30 years, is the ANC’s domination of South African politics fading?",
    "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
    "‘It never ended’: former imperial powers accused of perpetuating colonialism",
    "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-   "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-   "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government"
+   "Trump lashes out with madness and fire in Iran as his power grows weaker at home"
   ],
   "NPR": [
-   "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-   "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
-   "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-   "2026 was the year that AI became impossible to ignore",
-   "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "California storm disrupts New Year's plans. And, missed chances to investigate Epstein"
+   "Rose Bowl Game postponed as severe weather pummels Southern California",
+   "The U.S. and Israel have launched new strikes against Iran",
+   "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+   "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+   "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "Pope urges peace and salvation for world dominated by 'worship of power'"
   ],
   "SCMP China": [
-   "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
-   "The future of AI is in China, says computational psychologist Michal Kosinski",
-   "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
-   "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
-   "What do the US military’s 2026 advances mean for its arms race with China?",
-   "In New Year’s speech, Xi focuses China on key Communist Party congress"
+   "Beijing’s South China Sea outpost reports rising number of pupils in only school",
+   "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
+   "Why Donald Trump’s White House revolving door is expected to keep on spinning",
+   "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
+   "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
+   "China to keep up energy aid to Cuba in aftermath of US air strikes"
   ],
   "Nikkei Asia": [
-   "Japan opens door to robotaxis, but can they save aging communities?",
-   "Asian chain restaurants in Germany see room for growth",
-   "Editor's Choice: My predictions for Asia in 2027",
-   "Sara Duterte ouster revives Philippines' 'revenge politics'",
-   "Japan's top banks rethink customer data retention as AI threats grow",
-   "Global plastic waste treaty could exclude manufacturing curbs"
+   "'Conservatism no longer exists in Japan,' political scientist Katayama says",
+   "Indian educator known for his 'Super 30' program takes math crusade online",
+   "China's BYD relies on foreign markets to notch 6th straight year of growth",
+   "Sony, Hitachi, others join to nurture Japanese chip design engineers",
+   "CVC Capital expects Japan's private equity market to grow up to 10% a year",
+   "Walmart faces critical year in India with new Flipkart leadership"
   ],
   "Deutsche Welle": [
+   "Murder of 9-year-old Roma girl shocks Hungary",
+   "Europe's crucial elections: What to expect in 2027",
+   "Can Japan break China's grip on rare earths?",
+   "Turkey: LGBTQ+ community under pressure expects worse in 2027",
    "Pakistan: Dozens killed as Baloch rebels target army post",
-   "India's space start-ups struggle to lift off commercially",
-   "After US airstrikes, an uneasy calm in Havana",
-   "Ban on Czech beer? Government looks to restrict alcohol sales",
-   "Emirati business women hit new record in 2026 ― despite gender bias",
-   "India's astrologers losing customers to AI apps"
+   "India's space start-ups struggle to lift off commercially"
   ],
   "Livemint": [
-   "Dividend, buyback record date today, 1st January 2027: IRCTC, Kama Holdings; check details, history",
-   "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
-   "US markets today: Why did Nasdaq, Dow Jones, S&amp;P 500 end 2026 in the red? 3 key factors for Wall Street's sell-off",
-   "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
-   "Indian shares to open lower as Mideast worries push oil above $90",
-   "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?"
+   "Bitcoin Stalls Below $50,000 as Geopolitical Tensions Escalate",
+   "The Iran war reignites. Markets face a rocky start to 2027.",
+   "Five defence stocks to watch ahead of Budget 2027",
+   "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+   "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
+   "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise  ₹1,500 cr; key details of both issues"
   ],
   "The Hindu Biz": [
-   "ATF price cut by ₹19.68 per litre; no change in LPG rates",
-   "New RBI rules from January 1: Key changes for bank customers and borrowers",
-   "Bima Sugam launches motor insurance renewal facility for existing car, two-wheeler owners",
-   "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%",
-   "Regulatory resets mark India’s pursuit of insurance for all",
-   "Centre extends cotton import duty exemption by six months"
+   "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+   "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+   "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+   "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
+   "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+   "IRDAI proposes product, claim, grievance redressal reforms"
   ],
   "Inc42": [
+   "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+   "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+   "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+   "From 3one4 To Antler: Who Backed The Most Startups In 2026",
    "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
-   "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
-   "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
-   "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
-   "Electric Two-Wheeler Registrations Fall 21% In Dec, Ola Electric Slips To Eighth Spot",
-   "2026 In 10 Charts: The Year AI Took Over Everything"
+   "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy"
   ],
   "MediaNama": [
+   "MediaNama This Week: Top 10 Stories (26 December – 1 January 2027)",
    "MediaNama in December 2026: the top 20 stories",
    "Parliamentary panel flags Rs 47,000 cr CoinSwitch FEMA probe, seeks clarity on cross-border crypto flows",
    "Online Safety paper proposes barring e-commerce platforms and directories from listing banned or unlicensed goods",
    "Special Newsletter: 4 Talking Points—December Edition",
-   "US govt names algorithms to replace for post-quantum cryptography migration",
-   "Anthropic ran a hidden device check on some Claude users for nearly two weeks. How many were in India?"
+   "US govt names algorithms to replace for post-quantum cryptography migration"
   ],
   "TechCrunch": [
+   "How to regain control of your feed if you’re sticking with social media",
+   "SPACs are back, and robot makers are lining up to use them",
    "The government squeezes in one more startup stake before 2027",
    "AI is coming up with math that even experts find strange",
    "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "Elizabeth Holmes heads into 2027 still fighting her conviction",
-   "The next wave of fusion power startups promises to do it cheaper and faster",
-   "Nearly 190 new unicorns were minted in 2026 — here they are"
+   "Elizabeth Holmes heads into 2027 still fighting her conviction"
   ],
   "Ars Technica": [
-   "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-   "The best cars Ars Technica drove in 2026",
-   "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-   "The Trump Administration doesn't have a science policy; it has four",
-   "Customers paid the price for smart gadget companies’ growing pains in 2026",
-   "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do."
+   "Exotic quantum vortexes can be modeled with soap bubbles",
+   "Bacterial debris can reset cells' internal clocks",
+   "Meet the NSA's top secret hidden figures: the Queens of Code",
+   "Disney rings in the new year with full trailer for Ahsoka S2",
+   "Strange prehistoric squid was the chunkiest of its kind",
+   "Physical AI’s big year came with warning signs of a possible slowdown"
   ],
   "The Verge": [
-   "What made California storms bad enough to postpone the Rose Parade",
-   "2026: a year in art on The Verge",
-   "2026’s biggest power play",
-   "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-   "The EPA won’t pull the plug on its online archive just yet",
-   "Trump signs ban on prediction market gambling involving war and death"
+   "Plaud says a hacker may have accessed your private recordings and conversations",
+   "Google raises Pixel 11 prices by up to $350",
+   "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "Meet the new tech laws of 2027",
+   "What to expect at CES 2027"
   ],
   "MIT Tech Review": [
+   "Until breathing feels good",
    "How Copenhagen charts a path forward for clean shipping",
    "Job titles of the future: Neural implant trainer",
    "Here are the climate highs and lows of 2026",
    "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-   "How will we know when we’ve found life beyond Earth?",
-   "Four predictions for cybersecurity in 2027"
+   "How will we know when we’ve found life beyond Earth?"
   ],
   "Hacker News best": [
-   "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-   "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-   "Grok 5",
-   "Every new Democrat in the House has campaign money from people at Anthropic",
-   "River-1-Base: 2.66T-parameter open-weight model",
-   "Most frontier labs are tracking you, and you cannot stop them"
+   "Tell HN: Travis CI shutting down by July 2027",
+   "TRELLIS.3",
+   "What if the bottleneck is software demand, not supply?",
+   "The frustrations of Show HN in the AI age",
+   "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "Ask HN: What tools are you using to avoid AI lock in?"
   ],
   "Simon Willison": [
+   "2026 in LLMs: The year of tools in a loop",
    "Quoting Ben Collins",
    "unkernel",
    "Grok 5 and River-1-Base",
    "Quoting Helen Toner",
-   "Jarvis",
-   "Quoting Amos Wenger"
+   "Jarvis"
   ],
   "Latent Space": [
    "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
@@ -230,20 +230,20 @@
    "Skydive, The Transition Period, Claude Widgets"
   ],
   "Noahpinion": [
+   "Is time on America’s side in the Taiwan Strait?",
    "Let people write with AI",
    "“Medicare for All” is still just a slogan, not a plan",
    "Japan, Inc. can thrive in the age of AI",
    "Export controls can help prevent war in Asia",
-   "Noah and Arvind Subramanian talk about India",
-   "What does JD Vance have to offer our country?"
+   "Noah and Arvind Subramanian talk about India"
   ],
   "Net Interest": [
+   "Net Interest Survey",
    "Net Interest 2026 Year in Review",
    "2027: Some Things That Could Happen",
    "Nvidia’s Unwind",
    "Zero Balance",
-   "Bye Bye Buffett",
-   "Supply and Demand"
+   "Bye Bye Buffett"
   ],
   "Money & Macro": [
    "Who will pay for a 100 million Boomer pensions?",
@@ -287,97 +287,144 @@
   ]
  },
  "youtube_latest": {
-  "Veritasium": "Radon is a bigger problem than we thought",
-  "Two Minute Papers": "What Anthropic Just Slipped Onto Your Computer",
-  "Fireship": "Anthropic's best model now comes with a very long naughty list..."
+  "CNN": "JetBlue plane lands with front landing gear up in Florida"
  },
  "hn_top": [
   {
-   "t": "Chat titles and location data erroneously shared with fraud prevention provider",
-   "s": 88,
-   "c": 0.36
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "s": 363,
+   "c": 0.9
   },
   {
-   "t": "River-1-Base: 2.66T-parameter open-weight model",
-   "s": 663,
+   "t": "2026 in LLMs: The year of tools in a loop",
+   "s": 69,
+   "c": 0.28
+  },
+  {
+   "t": "TRELLIS.3",
+   "s": 717,
+   "c": 0.33
+  },
+  {
+   "t": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "s": 183,
+   "c": 0.54
+  },
+  {
+   "t": "Vim flaw allows Linux, macOS command execution when opening files",
+   "s": 146,
    "c": 0.25
   },
   {
-   "t": "Claude Sift Beacon Evidence",
-   "s": 725,
-   "c": 0.75
+   "t": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "s": 174,
+   "c": 0.33
   },
   {
-   "t": "The $25B Eigenvector [pdf]",
-   "s": 64,
-   "c": 0.38
+   "t": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "s": 124,
+   "c": 0.42
   },
   {
-   "t": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-   "s": 346,
-   "c": 0.77
+   "t": "OpenAudible has been discontinued",
+   "s": 51,
+   "c": 0.45
   },
   {
-   "t": "Open Problems in History",
-   "s": 103,
-   "c": 0.36
+   "t": "localhost has automatic subdomains",
+   "s": 913,
+   "c": 0.22
   },
   {
-   "t": "Grok 5 and River-1-Base",
-   "s": 107,
-   "c": 0.27
+   "t": "What if the bottleneck is software demand, not supply?",
+   "s": 508,
+   "c": 0.93
   },
   {
-   "t": "Grok 5",
-   "s": 790,
-   "c": 0.71
+   "t": "Detecting speech without AI in just 18 KiB of C",
+   "s": 163,
+   "c": 0.19
   },
   {
-   "t": "Fil-C Forks",
-   "s": 112,
-   "c": 0.04
+   "t": "Turn your Mermaid architecture into claymotion",
+   "s": 35,
+   "c": 0.17
   },
   {
-   "t": "What Do People Do All Day?",
-   "s": 267,
-   "c": 0.83
+   "t": "Is there anything left in the dream of cold fusion?",
+   "s": 74,
+   "c": 1.64
   },
   {
-   "t": "BeanDeck: A Z80 Cyberdeck",
-   "s": 9,
-   "c": 0.11
+   "t": "Ask HN: What hidden gems did you ship in 2026?",
+   "s": 110,
+   "c": 2.36
   },
   {
-   "t": "Ask HN: Good Alternatives to Claude?",
-   "s": 186,
-   "c": 0.73
-  },
-  {
-   "t": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-   "s": 147,
-   "c": 0.77
-  },
-  {
-   "t": "Tell HN: Today I have some hope about programming",
-   "s": 57,
-   "c": 0.37
-  },
-  {
-   "t": "AI isn't out of control. Its CEOs are",
-   "s": 133,
-   "c": 0.2
+   "t": "The frustrations of Show HN in the AI age",
+   "s": 315,
+   "c": 0.62
   }
  ],
- "github_top": [],
+ "github_top": [
+  {
+   "n": "walidboulanouar/freefall",
+   "s": 48810
+  },
+  {
+   "n": "anthropics/rattle",
+   "s": 34871
+  },
+  {
+   "n": "the-shop/mitnc",
+   "s": 26811
+  },
+  {
+   "n": "fursonek/smooth",
+   "s": 15593
+  },
+  {
+   "n": "jonathanmuller/NoModem",
+   "s": 12591
+  },
+  {
+   "n": "saadkamal/opensky",
+   "s": 10328
+  },
+  {
+   "n": "azakhary/humanoit",
+   "s": 9471
+  },
+  {
+   "n": "anomalyco/bloodshot",
+   "s": 9213
+  },
+  {
+   "n": "yetone/alma",
+   "s": 8620
+  },
+  {
+   "n": "lymvista/DeskDive",
+   "s": 7617
+  }
+ ],
  "quotes": {},
  "errors": [
+  {
+   "source": "youtube:Veritasium",
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHnyfMqiRRG1u-2MsSQLbXA"
+  },
+  {
+   "source": "youtube:Two Minute Papers",
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg"
+  },
   {
    "source": "youtube:Andrej Karpathy",
    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ"
   },
   {
-   "source": "youtube:CNN",
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCupvZG-5ko_eiXAupbDfxWw"
+   "source": "youtube:Fireship",
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA"
   },
   {
    "source": "rss:AP Top",
@@ -470,10 +517,6 @@
   {
    "source": "reddit:ValueInvesting",
    "error": "403 Client Error: Blocked for url: https://old.reddit.com/r/ValueInvesting/top.json?t=day&limit=10 (datacenter-IP block likely; fix=OAuth script app)"
-  },
-  {
-   "source": "github",
-   "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=created%3A%3E2026-12-11+stars%3A%3E300&sort=stars&order=desc&per_page=20"
   },
   {
    "source": "quotes",
